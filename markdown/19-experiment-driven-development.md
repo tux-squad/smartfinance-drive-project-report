@@ -8,7 +8,7 @@ En esta sección se define **qué se investigará, por qué importa y qué exper
 
 ### 8.1.1. As-Is Summary
 
-SmartFinance Drive es un marketplace B2B2C de vehículos nuevos y usados con financiamiento, que conecta a clientes, concesionarias y entidades financieras. La aplicación web ya cubre el flujo principal para los cuatro roles de la plataforma: registro y solicitud de rol validando el RUC, catálogo con búsqueda, filtros y comparador de vehículos, comparador de entidades financieras, pre-evaluación de riesgo crediticio (score, DTI y Risk Tier), simulación de crédito con método francés (cuota, TCEA, TIR y VAN), comparación de cotizaciones multi-banco, proyección de depreciación, evaluación oficial de las simulaciones por la entidad financiera, membresías B2B y panel de estadísticas para la concesionaria. La aplicación móvil Android cubre el inicio y cierre de sesión, la exploración del catálogo vehicular con fichas técnicas, la simulación de créditos y el perfil del comprador.
+SmartFinance Drive es un marketplace B2B2C de vehículos nuevos y usados con financiamiento, que conecta a clientes, concesionarias y entidades financieras. La aplicación web ya cubre el flujo principal para los cuatro roles de la plataforma: registro y solicitud de rol validando el RUC, catálogo con búsqueda, filtros y comparador de vehículos, comparador de entidades financieras, pre-evaluación de riesgo crediticio (score, DTI y Risk Tier), simulación de crédito con método francés (cuota, TCEA, TIR y VAN), comparación de cotizaciones multi-banco, proyección de depreciación, evaluación oficial de las simulaciones por la entidad financiera, agendamiento de pruebas de manejo (*test drive*), gestión de prospectos de la concesionaria (CRM con estados, notas y línea de tiempo), asistente de consulta con IA sobre crédito vehicular, membresías B2B y panel de estadísticas para la concesionaria. La aplicación móvil cubre el inicio y cierre de sesión, la exploración del catálogo vehicular con fichas técnicas, la simulación de créditos y el perfil del comprador.
 
 No obstante, la plataforma aún no ha medido el comportamiento real de sus usuarios ni ha validado con ellos las funciones que la diferencian de NeoAuto y Autocosmos, por lo que la decisión de qué mejorar o ampliar descansa en suposiciones.
 
@@ -20,6 +20,11 @@ No obstante, la plataforma aún no ha medido el comportamiento real de sus usuar
 * **Valor de la membresía sin validar (Web):** Las concesionarias deben seleccionar un plan antes de operar, pero no existe evidencia de que estén dispuestas a pagar ni de que usen las estadísticas y los datos de contacto de los clientes que simularon.
 * **Gestión del inventario sin validar (Web):** Las concesionarias cuentan con funcionalidades para publicar, consultar, editar y eliminar vehículos, pero no se ha evaluado si pueden completar estas operaciones de forma autónoma, sencilla y sin errores.
 * **Adopción móvil sin medir (Mobile):** La app móvil cubre catálogo y simulación para compradores, pero aún no se mide la retención ni la tasa de conversión desde la búsqueda móvil hacia el guardado de simulaciones; las cuentas de concesionaria y entidad financiera se gestionan desde la web.
+* **Conversión del catálogo a la simulación sin medir (Web y Mobile):** La ficha del vehículo muestra una cuota estimada y permite simular, pero no se conoce qué proporción de las fichas vistas termina en una simulación ni si el smartphone convierte distinto que la web.
+* **Uso de la proyección de depreciación sin evidencia (Web):** La proyección de depreciación (gráfico, tabla e historial) es un diferenciador frente a NeoAuto y Autocosmos, pero no se sabe si los compradores la abren desde la ficha ni si les ayuda a avanzar hacia una simulación.
+* **Pruebas de manejo sin medir (Web):** El comprador puede agendar un *test drive* desde la ficha y consultarlo o cancelarlo después, pero no se mide cuántos lo agendan ni cuántos lo completan, dato clave para la concesionaria que busca reducir su costo de prospección.
+* **Efecto del asistente IA desconocido (Web):** El asistente responde dudas sobre cuota inicial, seguros y requisitos, pero no se sabe si sus respuestas resuelven la duda y conducen al comprador a la pre-evaluación o a la simulación.
+* **Perfil del comprador subutilizado (Web y Mobile):** El perfil guarda DNI e ingresos y la pre-evaluación puede precargarlos, pero se desconoce cuántos compradores completan su perfil antes de pre-evaluarse y si esa precarga reduce el abandono.
 
 **Objetivos de mejora:**
 
@@ -28,7 +33,12 @@ No obstante, la plataforma aún no ha medido el comportamiento real de sus usuar
 * **Validar la monetización B2B:** Confirmar que las concesionarias pagan y renuevan la membresía (retención ≥ 80% y churn mensual < 5%).
 * **Demostrar valor a la concesionaria:** Medir si las estadísticas por vehículo y los datos de contacto de los clientes se traducen en acciones (ajuste de precio y contacto).
 * **Facilitar la gestión del inventario:** Lograr que al menos el 80% de las tareas de publicación, consulta, edición y eliminación de vehículos se completen correctamente y sin asistencia.
-  
+* **Convertir la exploración en simulación:** Lograr que al menos 40% de las sesiones que ven la ficha de un vehículo inicien una simulación, con una brecha máxima de 10 puntos porcentuales entre web y móvil.
+* **Activar la proyección de depreciación:** Alcanzar que al menos 30% de los compradores que ven una ficha abran la proyección y que la mitad de quienes la generan avance a simular.
+* **Generar citas de prueba de manejo:** Lograr que al menos 25% de los compradores que ven una ficha agenden un *test drive* y que 60% de las citas se completen.
+* **Convertir las dudas en avance:** Conseguir que al menos 50% de las sesiones con consulta al asistente IA continúen hacia la pre-evaluación o la simulación.
+* **Aprovechar el perfil del comprador:** Lograr que al menos 70% de los compradores con perfil completo terminen la pre-evaluación y que su tiempo se reduzca 30%.
+
 ### 8.1.2. Raw Material: Assumptions, Knowledge Gaps, Ideas, Claims
 
 **Assumptions (Suposiciones):**
@@ -39,6 +49,11 @@ No obstante, la plataforma aún no ha medido el comportamiento real de sus usuar
 * **Uso de las estadísticas:** Se asume que las concesionarias ajustarán precios y contactarán a los clientes a partir de las vistas y simulaciones por vehículo.
 * **Autonomía en la gestión del inventario:** Se asume que las concesionarias podrán administrar sus publicaciones desde el panel web sin depender del soporte del equipo de SmartFinance Drive.
 * **Uso móvil para simulación:** Se asume que los compradores valoran explorar el catálogo y calcular cuotas desde el smartphone antes de visitar la concesionaria.
+* **Cuota estimada como gatillo:** Se asume que ver una cuota estimada en la ficha del vehículo motiva al comprador a simular su crédito, tanto en web como en móvil.
+* **Valor de la depreciación:** Se asume que conocer cuánto valor perderá el vehículo ayuda al comprador, sobre todo al de usados, a decidir con más seguridad.
+* **Test drive como señal de intención:** Se asume que los compradores agendarán una prueba de manejo desde la plataforma y asistirán a la cita.
+* **Utilidad del asistente IA:** Se asume que las respuestas del asistente reducen la incertidumbre del comprador y lo impulsan a pre-evaluarse.
+* **Perfil completo como atajo:** Se asume que los compradores dejarán su DNI e ingresos en el perfil si luego se les precargan en la pre-evaluación.
 
 **Knowledge Gaps (Brechas de conocimiento):**
 
@@ -46,6 +61,11 @@ No obstante, la plataforma aún no ha medido el comportamiento real de sus usuar
 * Carecemos de evidencia sobre la disposición de pago y el precio aceptable de la membresía, ya que las entrevistas no exploraron este punto.
 * No sabemos si el Risk Tier calculado por la plataforma anticipa la evaluación oficial de la entidad financiera.
 * Se desconoce si las concesionarias pueden publicar, consultar, editar y eliminar vehículos de manera autónoma, cuánto tiempo les toma cada operación y qué errores encuentran durante el proceso.
+* No existe una línea base de cuántas fichas vistas terminan en simulación ni de la diferencia de conversión entre web y móvil.
+* Se desconoce qué proporción de compradores abre la proyección de depreciación y si la comprende.
+* No sabemos cuántas pruebas de manejo agendadas se completan ni cuántas se cancelan.
+* Se ignora si las respuestas del asistente IA conducen a una acción concreta o solo se leen y se abandonan.
+* Se desconoce cuántos compradores completan su perfil y si la precarga acelera la pre-evaluación.
 
 **Ideas:**
 
@@ -54,6 +74,11 @@ No obstante, la plataforma aún no ha medido el comportamiento real de sus usuar
 * **Piloto de membresía:** Ofrecer un periodo de prueba de 30 días y un botón "Solicitar demo" en la sección de planes de la Landing Page.
 * **Resumen de estadísticas:** Enviar a la concesionaria un resumen semanal de vistas, simulaciones y clientes interesados por vehículo.
 * **Prueba de gestión del inventario:** Evaluar con concesionarias las tareas de publicación, consulta, edición y eliminación de vehículos desde el panel web.
+* **Simulación en un clic:** Mantener la cuota estimada visible en la ficha y llevar al simulador con el vehículo ya seleccionado, en web y móvil.
+* **Depreciación desde la ficha:** Destacar el acceso a la proyección de depreciación dentro de la ficha del vehículo.
+* **Test drive con seguimiento:** Medir el agendamiento desde la ficha y el cierre de la cita (completada o cancelada) durante el piloto de concesionarias.
+* **Siguiente paso desde el asistente:** Añadir un botón "Hacer mi pre-evaluación" y una valoración de utilidad al final de cada respuesta del asistente.
+* **Perfil que precarga:** Invitar al comprador a completar su perfil (DNI e ingresos) para que la pre-evaluación se precargue.
 
 ### 8.1.3. Experiment-Ready Questions
 
@@ -61,9 +86,14 @@ No obstante, la plataforma aún no ha medido el comportamiento real de sus usuar
 | --- | --- | --- | --- | --- | --- |
 | ¿Aumentará la cantidad de clientes que guardan una simulación si ven su **capacidad máxima de endeudamiento (pre-evaluación)** antes de simular? | 7 | 8 | 9 | 8 | **32** |
 | ¿Aumentarán los envíos a evaluación de la entidad financiera si el cliente puede **comparar cotizaciones multi-banco** y enviar la oferta elegida desde el mismo cuadro? | 7 | 7 | 9 | 8 | **31** |
+| ¿Iniciarán más compradores una **simulación desde la ficha del vehículo** al ver la cuota estimada, tanto en web como en móvil? | 7 | 7 | 9 | 8 | **31** |
 | ¿Están las concesionarias dispuestas a **pagar una membresía mensual** y a iniciar un piloto con la propuesta actual? | 5 | 9 | 9 | 7 | **30** |
 | ¿Podrán las concesionarias **gestionar autónomamente sus vehículos publicados** (publicar, consultar, editar y eliminar) desde el panel web? | 7 | 6 | 8 | 8 | **29** |
+| ¿Agendarán los compradores una **prueba de manejo (test drive)** desde la ficha del vehículo y la completarán? | 6 | 7 | 8 | 8 | **29** |
 | ¿Actuarán las concesionarias sobre las **estadísticas por vehículo y los datos de contacto** de los clientes que simularon, ajustando precios y contactándolos? | 6 | 7 | 8 | 7 | **28** |
+| ¿Terminarán más compradores la pre-evaluación, y más rápido, si ya tienen su **perfil completo (DNI e ingresos)** que se precarga en web y móvil? | 7 | 6 | 8 | 7 | **28** |
+| ¿Avanzarán los compradores a la pre-evaluación o a la simulación después de consultar al **asistente IA** sobre crédito vehicular? | 6 | 6 | 7 | 8 | **27** |
+| ¿Abrirán los compradores la **proyección de depreciación** desde la ficha y avanzarán a simular después de verla? | 5 | 5 | 7 | 6 | **23** |
 
 ### 8.1.4. Question Backlog
 
@@ -71,15 +101,23 @@ No obstante, la plataforma aún no ha medido el comportamiento real de sus usuar
 | --- | --- |
 | 8 | ¿Aumentará la cantidad de clientes que guardan una simulación si ven su capacidad máxima de endeudamiento (pre-evaluación) antes de simular? |
 | 5 | ¿Aumentarán los envíos a evaluación de la entidad financiera si el cliente puede comparar cotizaciones multi-banco y enviar la oferta elegida desde el mismo cuadro? |
+| 5 | ¿Iniciarán más compradores una simulación desde la ficha del vehículo al ver la cuota estimada, tanto en web como en móvil? |
 | 5 | ¿Están las concesionarias dispuestas a pagar una membresía mensual y a iniciar un piloto con la propuesta actual? |
 | 3 | ¿Actuarán las concesionarias sobre las estadísticas por vehículo y los datos de contacto de los clientes que simularon, ajustando precios y contactándolos? |
 | 3 | ¿Podrán las concesionarias gestionar autónomamente sus vehículos publicados (publicar, consultar, editar y eliminar) desde el panel web? |
+| 3 | ¿Agendarán los compradores una prueba de manejo (test drive) desde la ficha del vehículo y la completarán? |
+| 3 | ¿Terminarán más compradores la pre-evaluación, y más rápido, si ya tienen su perfil completo (DNI e ingresos) que se precarga en web y móvil? |
+| 2 | ¿Avanzarán los compradores a la pre-evaluación o a la simulación después de consultar al asistente IA sobre crédito vehicular? |
+| 1 | ¿Abrirán los compradores la proyección de depreciación desde la ficha y avanzarán a simular después de verla? |
 
 **Claims (Afirmaciones):**
 
 * Una pre-evaluación previa reducirá el abandono y permitirá que al menos 50% de los clientes que la inician guarden una simulación.
 * Las concesionarias pagarán la membresía solo si las estadísticas y los contactos les permiten reducir el tiempo de rotación de su inventario.
 * Un panel web claro y consistente permitirá que las concesionarias administren sus publicaciones de vehículos sin asistencia y mantengan actualizado el catálogo.
+* Una ficha con cuota estimada y acceso directo al simulador convertirá la exploración en simulaciones de forma similar en web y en móvil.
+* El comprador que agenda una prueba de manejo muestra una intención de compra más alta y genera un prospecto de mejor calidad para la concesionaria.
+* Un perfil completo reduce el esfuerzo de la pre-evaluación y, por tanto, su abandono.
 
 ### 8.1.5. Experiment Cards
 
@@ -112,6 +150,36 @@ No obstante, la plataforma aún no ha medido el comportamiento real de sus usuar
 | **Why** | Las concesionarias necesitan mantener actualizado su inventario para ofrecer vehículos disponibles a los clientes. SmartFinance Drive contempla las operaciones de publicación (US-13), consulta del inventario (US-11), edición (US-14) y eliminación (US-15), pero aún no se ha validado si los concesionarios pueden completar estas tareas de forma autónoma, sencilla y sin errores. Una experiencia poco intuitiva podría dificultar la actualización del catálogo y provocar que los clientes encuentren información desactualizada. |
 | **What** | Realizar una prueba de usabilidad moderada con entre 6 y 8 concesionarias. Cada participante deberá publicar un vehículo, consultar sus vehículos publicados, modificar el precio de uno de ellos y eliminar un vehículo propio. Se registrará si cada tarea se completa correctamente y sin asistencia, el tiempo empleado y los errores cometidos durante cada operación. |
 | **Hypothesis** | Se espera que al menos el 80% de las tareas asignadas se completen correctamente y sin asistencia del moderador, y que al menos el 70% de las concesionarias participantes complete las cuatro operaciones del flujo de gestión de inventario. |
+
+| Question | ¿Iniciarán más compradores una simulación desde la ficha del vehículo al ver la cuota estimada, tanto en web como en móvil? (Web y Mobile) |
+| --- | --- |
+| **Why** | El catálogo con filtros por marca, condición, precio y año, y la ficha con cuota estimada y botón de simulación ya existen en la web, y la app móvil ofrece el catálogo con fichas técnicas y la simulación de créditos. Sin embargo, no se sabe cuántas fichas vistas terminan en una simulación ni si el comprador convierte igual desde el smartphone, que es donde se asume que explora antes de visitar la concesionaria. |
+| **What** | Realizar sesiones moderadas con 12 a 16 compradores, la mitad en web y la mitad en móvil (con orden de plataforma alternado). La tarea es encontrar un vehículo dentro de un presupuesto dado y averiguar cuánto pagaría al mes. Se registran las búsquedas y filtros usados, las fichas vistas, el clic en "Simular" y el tiempo desde el catálogo hasta iniciar la simulación. Durante las dos semanas previas se mide la línea base con los eventos del catálogo en ambas plataformas. |
+| **Hypothesis** | Se espera que al menos el 40% de las sesiones que ven la ficha de un vehículo inicien una simulación en esa misma sesión, y que la diferencia de conversión entre web y móvil sea de 10 puntos porcentuales o menos. |
+
+| Question | ¿Abrirán los compradores la proyección de depreciación desde la ficha y avanzarán a simular después de verla? (Web) |
+| --- | --- |
+| **Why** | La proyección de depreciación (gráfico por año, tabla e historial de cálculos) es una función que NeoAuto y Autocosmos no ofrecen, pero se desconoce si los compradores la encuentran desde la ficha, la entienden y la usan para decidir, en especial quienes evalúan vehículos usados. |
+| **What** | Realizar sesiones moderadas con 8 a 10 compradores (la mitad interesados en usados) que revisan la ficha de un vehículo con libertad de acción, sin pedirles abrir la proyección. Se registra quién abre la proyección desde la ficha, qué datos ingresa, si avanza a simular después y, al cierre, cuánto la comprendió en una escala de 1 a 5. |
+| **Hypothesis** | Se espera que al menos el 30% de los compradores que ven una ficha abran la proyección de depreciación y que al menos el 50% de quienes generan una proyección inicien después una simulación. |
+
+| Question | ¿Agendarán los compradores una prueba de manejo (test drive) desde la ficha del vehículo y la completarán? (Web) |
+| --- | --- |
+| **Why** | Las concesionarias de nuevos buscan reducir su costo de prospección y una prueba de manejo es una señal de intención más fuerte que una simulación. La web permite agendar una cita con fecha y notas desde la ficha, ver su confirmación y cancelarla después, pero no se mide cuántos compradores la agendan ni cuántas citas terminan en *test drive* realizado. |
+| **What** | Habilitar durante 3 semanas, junto con el piloto del Experimento 4, el agendamiento de pruebas de manejo para los vehículos de 4 a 6 concesionarias, e invitar a 15 a 20 compradores a explorar el catálogo con total libertad (sin pedirles agendar). Se registran los compradores que ven una ficha, las citas agendadas y su estado final (programada, completada o cancelada). |
+| **Hypothesis** | Se espera que al menos el 25% de los compradores que ven la ficha de un vehículo habilitado agenden una prueba de manejo y que al menos el 60% de las citas agendadas se completen. |
+
+| Question | ¿Avanzarán los compradores a la pre-evaluación o a la simulación después de consultar al asistente IA sobre crédito vehicular? (Web) |
+| --- | --- |
+| **Why** | El asistente responde dudas frecuentes sobre cuota inicial, seguro de desgravamen, pagos anticipados y requisitos, y devuelve una recomendación con la cuota máxima estimada. Si resuelve la duda, debería empujar al comprador hacia la pre-evaluación, pero hoy no se sabe si lo hace o si la conversación termina sin una acción. |
+| **What** | Realizar sesiones moderadas con 10 a 12 compradores que usan el asistente para resolver sus dudas antes de decidir. Se registra si formulan preguntas sugeridas o libres, cuántas formulan, si después abren la pre-evaluación o el simulador en la misma sesión y qué tan útil les pareció la respuesta (1 a 5). Los textos de las consultas no se almacenan en la analítica. |
+| **Hypothesis** | Se espera que al menos el 50% de las sesiones con una consulta al asistente continúen hacia la pre-evaluación o la simulación y que al menos el 70% de las respuestas valoradas obtengan 4 o 5 de utilidad. |
+
+| Question | ¿Terminarán más compradores la pre-evaluación, y más rápido, si ya tienen su perfil completo (DNI e ingresos) que se precarga en web y móvil? (Web y Mobile) |
+| --- | --- |
+| **Why** | El perfil del comprador existe en web y móvil y guarda DNI e ingreso mensual, y la pre-evaluación precarga esos datos cuando existen. Como el ingreso es el dato que más desconfianza genera (Experimento 1), conviene saber si pedirlo una sola vez en el perfil reduce el esfuerzo y el abandono frente a pedirlo dentro de la pre-evaluación. |
+| **What** | Comparar con 12 a 16 compradores, en sesión moderada y con orden alternado, la pre-evaluación con perfil vacío (el comprador escribe DNI e ingresos) frente a la pre-evaluación con el perfil ya completado previamente, la mitad en web y la mitad en móvil. Se registra quién completa la pre-evaluación, cuánto tarda y qué campos corrige. |
+| **Hypothesis** | Se espera que al menos el 70% de los compradores con perfil completo terminen la pre-evaluación y que el tiempo para completarla se reduzca en 30% frente al recorrido con perfil vacío. |
 
 ## 8.2. Experiment Design
 
@@ -151,6 +219,42 @@ No obstante, la plataforma aún no ha medido el comportamiento real de sus usuar
 | **Belief** | Creemos que un panel web claro y consistente permitirá a las concesionarias administrar sus publicaciones sin depender del soporte del equipo de SmartFinance Drive, manteniendo actualizado el catálogo para los clientes. |
 | **Hypothesis** | Al menos el 80% de las tareas asignadas se completarán correctamente y sin asistencia del moderador, y al menos el 70% de las concesionarias participantes completará las cuatro operaciones del flujo de gestión de inventario. |
 | **Null Hypothesis** | Menos del 80% de las tareas asignadas se completarán correctamente y sin asistencia, o menos del 70% de las concesionarias participantes completará las cuatro operaciones de gestión de inventario. |
+
+| Atributo | Detalle de la Hipótesis: Experimento 6 (De la ficha del vehículo a la simulación, web y móvil) |
+| --- | --- |
+| **Question** | ¿Iniciarán más compradores una simulación desde la ficha del vehículo al ver la cuota estimada, tanto en web como en móvil? |
+| **Belief** | Creemos que mostrar una cuota estimada en la ficha del vehículo y llevar al comprador al simulador con el vehículo ya seleccionado lo convence de simular su crédito sin importar si explora desde la computadora o desde el smartphone. |
+| **Hypothesis** | Al menos el 40% de las sesiones que ven la ficha de un vehículo iniciarán una simulación en la misma sesión, y la diferencia de conversión entre web y móvil será de 10 puntos porcentuales o menos. |
+| **Null Hypothesis** | Menos del 40% de las sesiones que ven la ficha de un vehículo iniciarán una simulación, o la diferencia de conversión entre web y móvil superará los 10 puntos porcentuales, ya sea porque la cuota estimada no motiva a simular o porque el recorrido móvil tiene más fricción. |
+
+| Atributo | Detalle de la Hipótesis: Experimento 7 (Proyección de depreciación desde la ficha) |
+| --- | --- |
+| **Question** | ¿Abrirán los compradores la proyección de depreciación desde la ficha y avanzarán a simular después de verla? |
+| **Belief** | Creemos que saber cuánto valor perderá el vehículo cada año da al comprador más seguridad para decidir, y que esa seguridad lo lleva a simular el financiamiento del vehículo que está evaluando. |
+| **Hypothesis** | Al menos el 30% de los compradores que ven una ficha abrirán la proyección de depreciación, y al menos el 50% de quienes generan una proyección iniciarán después una simulación. |
+| **Null Hypothesis** | Menos del 30% de los compradores que ven una ficha abrirán la proyección, o menos del 50% de quienes la generan iniciarán una simulación, ya sea porque no la encuentran o porque no la perciben útil para decidir. |
+
+| Atributo | Detalle de la Hipótesis: Experimento 8 (Agendamiento de pruebas de manejo) |
+| --- | --- |
+| **Question** | ¿Agendarán los compradores una prueba de manejo (test drive) desde la ficha del vehículo y la completarán? |
+| **Belief** | Creemos que permitir agendar la prueba de manejo desde la misma ficha, con confirmación inmediata, convierte el interés del comprador en una cita real con la concesionaria y genera prospectos de mayor intención de compra. |
+| **Hypothesis** | Al menos el 25% de los compradores que ven la ficha de un vehículo habilitado agendarán una prueba de manejo, y al menos el 60% de las citas agendadas se completarán. |
+| **Null Hypothesis** | Menos del 25% de los compradores que ven la ficha agendarán una prueba de manejo, o menos del 60% de las citas agendadas se completarán, ya sea porque el comprador no ve valor en agendar en línea o porque no asiste a la cita. |
+
+| Atributo | Detalle de la Hipótesis: Experimento 9 (Asistente IA de consulta crediticia) |
+| --- | --- |
+| **Question** | ¿Avanzarán los compradores a la pre-evaluación o a la simulación después de consultar al asistente IA sobre crédito vehicular? |
+| **Belief** | Creemos que resolver dudas sobre cuota inicial, seguros y requisitos con el asistente reduce la incertidumbre del comprador y lo anima a dar el siguiente paso del recorrido de financiamiento. |
+| **Hypothesis** | Al menos el 50% de las sesiones con una consulta al asistente continuarán hacia la pre-evaluación o la simulación, y al menos el 70% de las respuestas valoradas obtendrán 4 o 5 puntos de utilidad. |
+| **Null Hypothesis** | Menos del 50% de las sesiones con consulta continuarán hacia la pre-evaluación o la simulación, o menos del 70% de las respuestas valoradas obtendrán 4 o 5 puntos, ya sea porque las respuestas no resuelven la duda o porque el asistente no conduce a una acción. |
+
+| Atributo | Detalle de la Hipótesis: Experimento 10 (Perfil completo y precarga de la pre-evaluación) |
+| --- | --- |
+| **Question** | ¿Terminarán más compradores la pre-evaluación, y más rápido, si ya tienen su perfil completo (DNI e ingresos) que se precarga en web y móvil? |
+| **Belief** | Creemos que pedir el DNI y los ingresos una sola vez en el perfil, y precargarlos después en la pre-evaluación, reduce el esfuerzo y la desconfianza del comprador y evita que abandone el formulario. |
+| **Hypothesis** | Al menos el 70% de los compradores con perfil completo terminarán la pre-evaluación, y el tiempo para completarla se reducirá en 30% frente al recorrido con perfil vacío. |
+| **Null Hypothesis** | Menos del 70% de los compradores con perfil completo terminarán la pre-evaluación, o el tiempo para completarla no se reducirá en 30% frente al recorrido con perfil vacío, ya sea porque el comprador no completa su perfil o porque la precarga no simplifica el formulario. |
+
 ### 8.2.2. Domain Business Metrics
 
 Para evitar que las decisiones sobre SmartFinance Drive se fundamenten en métricas irrelevantes o de vanidad, cada hipótesis de 8.2.1 se vincula con una métrica primaria (P) y, cuando corresponde, una secundaria (S), que miden decisiones concretas del cliente o de la concesionaria (guardar, enviar, aceptar, actuar o responder). Las métricas aquí definidas constituyen los únicos indicadores autorizados para evaluar las condiciones de las *Experiment Cards*.
@@ -167,6 +271,16 @@ Para evitar que las decisiones sobre SmartFinance Drive se fundamenten en métri
 | **4 (S)** | **Variación de Simulaciones por Vehículo Publicado** | Mide si las acciones de la concesionaria se traducen en mayor interés del cliente en sus unidades. | `((Simulaciones por vehículo en semana de piloto − Simulaciones por vehículo en semana previa) / Simulaciones por vehículo en semana previa) * 100` | Conteo de simulaciones por vehículo desde el panel de métricas de la concesionaria (US-11), comparando la semana previa con cada semana del piloto. | **≥ +20.0%** |
 | **5 (P)** | **Tasa de Tareas Completadas sin Asistencia** | Mide la proporción de operaciones de inventario que las concesionarias completan correctamente sin intervención del moderador. | `(Tareas completadas correctamente y sin asistencia / Total de tareas asignadas) * 100` | Lista de verificación completada durante las sesiones moderadas; se registra el resultado de las cuatro tareas de cada participante. | **≥ 80.0%** |
 | **5 (S)** | **Tasa de Concesionarias que Completan el Flujo Completo** | Mide qué proporción de participantes logra publicar, consultar, editar y eliminar un vehículo sin asistencia. | `(Concesionarias que completan las cuatro tareas / Total de concesionarias participantes) * 100` | Registro de resultados por participante en las sesiones de usabilidad moderadas. | **≥ 70.0%** |
+| **6 (P)** | **Tasa de Ficha a Simulación** | Mide qué proporción de las sesiones que ven la ficha de un vehículo inicia una simulación. Es la conversión central del catálogo y no existe línea base. | `(Sesiones con ficha vista y simulación iniciada / Sesiones con ficha vista) * 100`, calculada por plataforma | Eventos `vehicle_detail_viewed` y `simulation_started` registrados en web y móvil y consolidados desde la base de datos; observación moderada. | **≥ 40.0%** |
+| **6 (S)** | **Brecha de Conversión Web vs. Móvil** | Detecta si el recorrido móvil convierte menos que el web. Una brecha alta indica fricción propia del smartphone. | `Tasa_web − Tasa_móvil` (en puntos porcentuales, valor absoluto) | Misma fuente que la métrica primaria, segmentada por `platform`. | **≤ 10.0 pp** |
+| **7 (P)** | **Tasa de Apertura de la Proyección de Depreciación** | Mide si el comprador encuentra y abre la proyección desde la ficha, condición previa para que aporte valor. | `(Sesiones con proyección abierta desde la ficha / Sesiones con ficha vista) * 100` | Eventos `depreciation_opened` (con `origin = detail`) y `vehicle_detail_viewed` en la web; observación moderada. | **≥ 30.0%** |
+| **7 (S)** | **Tasa de Continuación a Simulación tras la Proyección** | Mide si ver la depreciación impulsa al comprador a simular el financiamiento. | `(Sesiones con proyección generada seguida de simulación iniciada / Sesiones con proyección generada) * 100` | Eventos `depreciation_calculated` y `simulation_started` ordenados por `occurred_at` dentro de la misma sesión. | **≥ 50.0%** |
+| **8 (P)** | **Tasa de Agendamiento de Test Drive** | Mide qué proporción de los compradores que ven un vehículo habilitado agenda una prueba de manejo, señal de intención de compra. | `(Compradores únicos con test drive agendado / Compradores únicos con ficha vista de un vehículo habilitado) * 100` | Registros de `testdrive_scheduled` y `vehicle_detail_viewed` en la base de datos durante las 3 semanas del piloto. | **≥ 25.0%** |
+| **8 (S)** | **Tasa de Cumplimiento de Test Drive** | Mide cuántas citas agendadas terminan realizadas, es decir, el valor real para la concesionaria. | `(Test drives con estado COMPLETED / Test drives agendados y cerrados) * 100`, donde cerrado = COMPLETED o CANCELLED | Estado de cada cita en la base de datos (SCHEDULED, COMPLETED, CANCELLED) al cierre de la tercera semana. | **≥ 60.0%** |
+| **9 (P)** | **Tasa de Continuación tras Consulta IA** | Mide si la consulta al asistente conduce a una acción del recorrido de financiamiento. | `(Sesiones con consulta y avance a pre-evaluación o simulación / Sesiones con consulta al asistente) * 100` | Eventos `ai_consultation_sent` y `ai_next_step_clicked`, más `preeval_started` o `simulation_started` en la misma sesión; observación moderada. | **≥ 50.0%** |
+| **9 (S)** | **Utilidad Percibida de la Respuesta IA** | Mide si el comprador considera útil la respuesta recibida. | `(Respuestas valoradas con 4 o 5 / Respuestas valoradas) * 100` | Evento `ai_usefulness_rated` (escala 1 a 5) y cuestionario breve al cierre de la sesión. | **≥ 70.0%** |
+| **10 (P)** | **Tasa de Pre-evaluación Completada con Perfil Completo** | Mide si la precarga desde el perfil evita que el comprador abandone el formulario. | `(Pre-evaluaciones completadas con datos precargados / Pre-evaluaciones iniciadas con datos precargados) * 100` | Eventos `preeval_started` (con `prefilled = true`) y `preeval_completed`, comparados con el grupo de control (perfil vacío). | **≥ 70.0%** |
+| **10 (S)** | **Reducción del Tiempo de Pre-evaluación** | Cuantifica el esfuerzo ahorrado gracias a la precarga. | `((T_vacío − T_completo) / T_vacío) * 100`, con T = promedio de `elapsed_seconds` en `preeval_completed` | Marcas de tiempo por sesión moderada, con orden alternado y segmentación por plataforma. | **Reducción ≥ 30.0%** |
 
 ### 8.2.3. Measures
 
@@ -177,11 +291,16 @@ Las variables cuantitativas empleadas para contrastar las hipótesis corresponde
 * **Concesionarias entrevistadas, que aceptan el piloto y que dejan solicitud de demo tras ver el precio:** Datos para la Tasa de Aceptación del Piloto y la Tasa de Solicitud de Demo o Contratación.
 * **Acciones semanales por concesionaria (ajuste de precio, contacto, vehículo vendido) y simulaciones por vehículo publicado:** Datos para la Tasa de Acción Semanal y la variación de simulaciones por vehículo.
 * **Tareas de publicación, consulta, edición y eliminación completadas, asistencia requerida, errores y tiempos por tarea:** Datos para la Tasa de Tareas Completadas sin Asistencia y la Tasa de Concesionarias que Completan el Flujo Completo.
+* **Sesiones con ficha vista, sesiones con simulación iniciada y plataforma de origen (web o móvil):** Datos para la Tasa de Ficha a Simulación y la Brecha de Conversión Web vs. Móvil.
+* **Sesiones con proyección de depreciación abierta y generada, y sesiones que luego inician una simulación:** Datos para la Tasa de Apertura de la Proyección y la Tasa de Continuación a Simulación.
+* **Compradores que ven un vehículo habilitado, pruebas de manejo agendadas y su estado final (programada, completada o cancelada):** Datos para la Tasa de Agendamiento y la Tasa de Cumplimiento de Test Drive.
+* **Sesiones con consulta al asistente, avances a pre-evaluación o simulación y valoraciones de utilidad (1 a 5):** Datos para la Tasa de Continuación tras Consulta IA y la Utilidad Percibida.
+* **Pre-evaluaciones iniciadas y completadas con y sin datos precargados, y tiempo de completado por grupo:** Datos para la Tasa de Pre-evaluación Completada con Perfil Completo y la reducción del tiempo.
 
 ### 8.2.4. Conditions
 
-* **Condición Experimental (Grupo Expuesto):** Segmento de clientes y concesionarias que usa las funcionalidades nuevas de SmartFinance Drive: la pre-evaluación previa a la simulación con cuota máxima precargada, el envío a evaluación desde el cuadro multi-banco, el piloto de membresía con el botón "Solicitar demo", y el resumen semanal de estadísticas por vehículo. Para el experimento 5, concesionarias que realizan las cuatro tareas de gestión de inventario desde el panel web: publicar un vehículo (US-13), consultar sus vehículos publicados (US-11), editar el precio de un vehículo propio (US-14) y eliminar un vehículo propio (US-15). Para los experimentos 1 a 4, se mantienen las condiciones experimentales descritas en sus respectivas hipótesis.
-* **Condición de Control (Grupo Base):** Segmento que usa la versión actual de la plataforma, en la que el cliente simula directamente sin pre-evaluación, debe volver a simular para enviar su oferta desde el cuadro multi-banco, la concesionaria opera sin resumen de estadísticas (línea base de la semana previa) y no existe un piloto de membresía. En los experimentos 3 y 5, que son pruebas de validación sin control paralelo, el resultado se compara contra el umbral definido en sus respectivas hipótesis.
+* **Condición Experimental (Grupo Expuesto):** Segmento de clientes y concesionarias que usa las funcionalidades nuevas de SmartFinance Drive: la pre-evaluación previa a la simulación con cuota máxima precargada, el envío a evaluación desde el cuadro multi-banco, el piloto de membresía con el botón "Solicitar demo", y el resumen semanal de estadísticas por vehículo. Para el experimento 5, concesionarias que realizan las cuatro tareas de gestión de inventario desde el panel web: publicar un vehículo (US-13), consultar sus vehículos publicados (US-11), editar el precio de un vehículo propio (US-14) y eliminar un vehículo propio (US-15). Para el experimento 6, compradores que exploran el catálogo y la ficha del vehículo en web o en móvil. Para el experimento 7, compradores que acceden a la proyección de depreciación desde la ficha. Para el experimento 8, compradores que pueden agendar una prueba de manejo en los vehículos de las concesionarias del piloto. Para el experimento 9, compradores que consultan al asistente IA con el botón de siguiente paso y la valoración de utilidad. Para el experimento 10, compradores cuyo perfil ya tiene DNI e ingresos completos antes de la pre-evaluación. Para los experimentos 1 a 4, se mantienen las condiciones experimentales descritas en sus respectivas hipótesis.
+* **Condición de Control (Grupo Base):** Segmento que usa la versión actual de la plataforma, en la que el cliente simula directamente sin pre-evaluación, debe volver a simular para enviar su oferta desde el cuadro multi-banco, la concesionaria opera sin resumen de estadísticas (línea base de la semana previa) y no existe un piloto de membresía. Para el experimento 10, el grupo de control es el comprador con perfil vacío que escribe sus datos dentro de la pre-evaluación. En los experimentos 3 y 5, que son pruebas de validación sin control paralelo, el resultado se compara contra el umbral definido en sus respectivas hipótesis; lo mismo ocurre en los experimentos 6 a 9, que miden funciones ya disponibles y se comparan contra el umbral de su hipótesis y contra la línea base de la Etapa 1 del plan de seguimiento (8.2.8).
 
 ### 8.2.5. Scale Calculations and Decisions
 
@@ -198,14 +317,20 @@ Para controlar el azar en la evaluación de los experimentos, se establecen los 
 | **Experimento 3: Disposición de pago de la membresía** | Creemos que las concesionarias pagarán por la membresía si perciben visibilidad y clientes interesados. Sabremos que esto es cierto cuando el 50% acepte el piloto de 30 días. | Menos de 2 de 6 (< 33%). | 2 de 6 (33%). | **3 de 6 (50%).** | 4 o más de 6 (≥ 67%). (X) |
 | **Experimento 4: Uso de estadísticas y datos de contacto** | Creemos que el resumen semanal llevará a las concesionarias a actuar sobre sus vehículos. Sabremos que esto es cierto cuando el 70% actúe cada semana. | Menos del 40%. | Entre 40% y 69%. | **70%.** | Más del 85%. (X) |
 | **Experimento 5: Gestión autónoma del inventario de vehículos** | Creemos que las concesionarias podrán administrar sus publicaciones sin asistencia. Sabremos que esto es cierto cuando al menos el 80% de las tareas se complete correctamente y sin ayuda. | Menos del 60%. | Entre 60% y 79%. | **80%.** | Más del 90%. (X) |
+| **Experimento 6: De la ficha a la simulación (web y móvil)** | Creemos que la cuota estimada y el acceso directo al simulador convertirán la exploración en simulaciones. Sabremos que esto es cierto cuando el 40% de las sesiones con ficha vista inicien una simulación, con una brecha web–móvil de 10 pp o menos. | Menos del 20%. | Entre 20% y 39%. | **40%.** | Más del 55%. (X) |
+| **Experimento 7: Proyección de depreciación** | Creemos que la proyección de depreciación ayuda a decidir. Sabremos que esto es cierto cuando el 30% de quienes ven una ficha abran la proyección. | Menos del 15%. | Entre 15% y 29%. | **30%.** | Más del 45%. (X) |
+| **Experimento 8: Prueba de manejo (test drive)** | Creemos que agendar desde la ficha genera citas reales. Sabremos que esto es cierto cuando el 25% de quienes ven una ficha habilitada agenden una prueba de manejo. | Menos del 10%. | Entre 10% y 24%. | **25%.** | Más del 40%. (X) |
+| **Experimento 9: Asistente IA de consulta** | Creemos que el asistente impulsa el avance del comprador. Sabremos que esto es cierto cuando el 50% de las sesiones con consulta continúen a la pre-evaluación o la simulación. | Menos del 30%. | Entre 30% y 49%. | **50%.** | Más del 65%. (X) |
+| **Experimento 10: Perfil completo y precarga** | Creemos que la precarga desde el perfil reduce el abandono de la pre-evaluación. Sabremos que esto es cierto cuando el 70% de quienes tienen perfil completo terminen la pre-evaluación. | Menos del 50%. | Entre 50% y 69%. | **70%.** | Más del 85%. (X) |
 
 ### 8.2.6. Methods Selection
 
 | Herramienta | Precio | Capacidad de Análisis | Sencillez | Ventajas para SmartFinance Drive |
 | --- | --- | --- | --- | --- |
-| **Google Lighthouse** | Acceso gratuito. | Auditorías automatizadas de rendimiento, accesibilidad y buenas prácticas de la versión web. | Ejecución sencilla desde Chrome DevTools. | Verifica que la pre-evaluación, el simulador y el cuadro multi-banco carguen con rapidez en el celular, para que la lentitud técnica no se confunda con abandono por desconfianza. |
-| **Google Analytics 4** | Acceso gratuito. | Rastreo de eventos personalizados y de embudos de conversión en la web. | Nivel de aprendizaje moderado. | Permite medir el recorrido del cliente (pre-evaluación, simulación guardada y envío a evaluación) y calcular la Tasa de Guardado y la Tasa de Envío a Evaluación. |
-| **Registros del backend (base de datos propia)** | Incluido en la infraestructura existente. | Conteo exacto de simulaciones, envíos a evaluación, acciones de concesionarias y registros de cambios en publicaciones. | Consultas directas sin configuración adicional. | Es la fuente más confiable para las métricas de los experimentos 2, 4 y 5, incluidos los registros de publicación, edición y eliminación de vehículos. |
+| **Google Lighthouse** | Acceso gratuito. | Auditorías automatizadas de rendimiento, accesibilidad y buenas prácticas de la versión web. | Ejecución sencilla desde Chrome DevTools. | Verifica que la pre-evaluación, el simulador, el cuadro multi-banco, el catálogo y la ficha carguen con rapidez en el celular, para que la lentitud técnica no se confunda con abandono por desconfianza. |
+| **Google Analytics 4** | Acceso gratuito. | Rastreo de eventos personalizados y de embudos de conversión en la web. | Nivel de aprendizaje moderado. | Permite medir el recorrido del cliente (catálogo, ficha, pre-evaluación, simulación guardada y envío a evaluación) y calcular la Tasa de Guardado, la Tasa de Envío a Evaluación y la Tasa de Ficha a Simulación. |
+| **Registros del backend (base de datos propia)** | Incluido en la infraestructura existente. | Conteo exacto de simulaciones, envíos a evaluación, acciones de concesionarias, registros de cambios en publicaciones y estados de las pruebas de manejo. | Consultas directas sin configuración adicional. | Es la fuente más confiable para las métricas de los experimentos 2, 4, 5 y 8, incluidos los registros de publicación, edición y eliminación de vehículos y el estado de cada test drive. |
+| **Cuestionario breve post-sesión (Google Forms)** | Acceso gratuito. | Recoge valoraciones en escala de 1 a 5 y comentarios cortos de cada participante. | Se completa en menos de un minuto al terminar la tarea. | Aporta la Utilidad Percibida del asistente IA (Experimento 9) y la comprensión de la proyección de depreciación (Experimento 7), que los eventos de navegación no capturan. |
 
 ### 8.2.7. Data Analytics: Goals, KPIs and Metrics Selection
 
@@ -219,20 +344,20 @@ Dado que SmartFinance Drive se usa principalmente desde el celular, la calidad t
 
 ### 8.2.8. Web and Mobile Tracking Plan.
 
-Para SmartFinance Drive, el objetivo del plan de seguimiento es medir el comportamiento real de compradores y concesionarias en la aplicación web (Vue.js), la Landing Page y la aplicación móvil Android, de modo que las cinco hipótesis de 8.2.1 se evalúen con datos y no con suposiciones. Hoy solo existen estadísticas por vehículo para la concesionaria; no se mide el recorrido del cliente entre búsqueda, detalle, pre-evaluación, simulación y envío a evaluación (ver 8.1.1). Este plan cubre ese vacío.
+Para SmartFinance Drive, el objetivo del plan de seguimiento es medir el comportamiento real de compradores y concesionarias en la aplicación web (Vue.js), la Landing Page y la aplicación móvil, de modo que las diez hipótesis de 8.2.1 se evalúen con datos y no con suposiciones. Hoy solo existen estadísticas por vehículo para la concesionaria; no se mide el recorrido del cliente entre búsqueda, detalle, pre-evaluación, simulación y envío a evaluación (ver 8.1.1). Este plan cubre ese vacío.
 
 El plan se ejecuta en dos etapas, igual que las condiciones de 8.2.4:
 
-1. **Implementación inicial (línea base):** se instrumenta la plataforma *antes* de activar las funcionalidades nuevas, para obtener la línea base (recorrido directo sin pre-evaluación, cuadro multi-banco actual y semana previa al piloto de concesionarias).
+1. **Implementación inicial (línea base):** se instrumenta la plataforma *antes* de activar las funcionalidades nuevas, para obtener la línea base (recorrido directo sin pre-evaluación, cuadro multi-banco actual, semana previa al piloto de concesionarias, conversión actual de ficha a simulación en web y móvil, y uso actual de la proyección de depreciación, las pruebas de manejo y el asistente IA).
 2. **Seguimiento continuo:** se activan las funcionalidades experimentales y se compara contra la línea base con los mismos eventos, las mismas fórmulas y la misma fuente de datos.
 
 **Principios del plan**
 
 - **Una sola definición por métrica.** Cada evento se vincula con una métrica de 8.2.2 (P = primaria, S = secundaria). Si un evento no alimenta ninguna métrica, no se registra (se evitan métricas de vanidad).
 - **Doble fuente.** Los eventos de producto se guardan en la base de datos propia (fuente oficial, tabla `experiment_events`) y los eventos de navegación web se espejan en Google Analytics 4. Si ambas fuentes difieren, prevalece la base de datos.
-- **Sin datos sensibles en analítica.** Los ingresos, deudas, DNI, RUC y correos **nunca** se envían como parámetros de eventos ni a GA4. Solo se envían categorías derivadas (por ejemplo, `risk_tier` y rango de DTI). Esto respeta la Ley N.° 29733 de Protección de Datos Personales y la responsabilidad ética declarada en el Student Outcome 4.
+- **Sin datos sensibles en analítica.** Los ingresos, deudas, DNI, RUC y correos **nunca** se envían como parámetros de eventos ni a GA4. Solo se envían categorías derivadas (por ejemplo, `risk_tier` y rango de DTI). El texto de las consultas al asistente IA tampoco se registra, porque el texto libre puede contener datos personales. Esto respeta la Ley N.° 29733 de Protección de Datos Personales y la responsabilidad ética declarada en el Student Outcome 4.
 - **Identificadores seudonimizados.** `user_hash` es un hash con sal del `userId`; los eventos de visitantes anónimos usan `anonymous_id` (cookie de primera parte) y solo se activan tras aceptar el aviso de cookies.
-- **Variante explícita.** Cada evento de los experimentos 1 y 2 lleva `variant` (`control` o `treatment`), asignada por el moderador o por paridad del código de participante, con orden alternado.
+- **Variante explícita.** Cada evento de los experimentos 1, 2 y 10 lleva `variant` (`control` o `treatment`), asignada por el moderador o por paridad del código de participante, con orden alternado.
 
 **Herramientas**
 
@@ -240,10 +365,11 @@ El plan se ejecuta en dos etapas, igual que las condiciones de 8.2.4:
 |---|---|---|
 | Google Analytics 4 | Web y Landing Page | Embudos de navegación, eventos personalizados, DebugView para validar la instrumentación. |
 | Tabla `experiment_events` (PostgreSQL en Aiven) | Backend | Fuente oficial de eventos de producto; se llena desde `POST /api/v1/analytics/events` y desde los servicios del backend. |
-| Capa `EventTracker` (Kotlin) | Android | Envía los eventos móviles al mismo endpoint del backend (sin SDK de terceros, para mantener un solo almacén). |
+| Capa `EventTracker` | App móvil | Envía los eventos móviles al mismo endpoint del backend (sin SDK de terceros, para mantener un solo almacén). |
 | Brevo | Backend | Registro de envío del resumen semanal (Experimento 4). |
 | Google Lighthouse | Web | Verifica que la lentitud técnica no se confunda con abandono (ver 8.2.7). |
-| Hoja de verificación de sesiones moderadas | Manual | Registro de tareas, asistencia y errores del Experimento 5, y marcas de tiempo del Experimento 1. |
+| Hoja de verificación de sesiones moderadas | Manual | Registro de tareas, asistencia y errores del Experimento 5, y marcas de tiempo de los experimentos 1 y 10. |
+| Cuestionario breve post-sesión (Google Forms) | Manual | Valoración de utilidad del asistente IA (Experimento 9) y comprensión de la proyección de depreciación (Experimento 7). |
 
 **Estructura común de todo evento**
 
@@ -251,7 +377,7 @@ El plan se ejecuta en dos etapas, igual que las condiciones de 8.2.4:
 |---|---|
 | `event_name` | Nombre en `snake_case` (catálogo siguiente). |
 | `occurred_at` | Marca de tiempo UTC. |
-| `platform` | `web`, `landing` o `android`. |
+| `platform` | `web`, `landing` o `mobile`. |
 | `user_hash` / `anonymous_id` | Identificador seudonimizado. |
 | `role` | `buyer`, `dealer`, `financial_entity` o `visitor`. |
 | `session_id` | Identificador de sesión o de recorrido. |
@@ -265,11 +391,11 @@ El plan se ejecuta en dos etapas, igual que las condiciones de 8.2.4:
 | Evento | Plataforma | Se dispara cuando | Parámetros | Métrica |
 |---|---|---|---|---|
 | `journey_started` | web | El comprador abre el simulador o la pre-evaluación desde una ficha de vehículo. | `vehicle_id`, `entry_point` | 1 (S) línea de inicio |
-| `preeval_started` | web | El comprador abre el formulario de pre-evaluación. | `vehicle_id` | 1 (P) denominador |
-| `preeval_completed` | web | La pre-evaluación devuelve score y capacidad máxima. | `risk_tier`, `dti_bucket` (≤30 / 30–45 / >45), `elapsed_seconds` | 1 (P) |
+| `preeval_started` | web | El comprador abre el formulario de pre-evaluación. | `vehicle_id`, `prefilled` (bool) | 1 (P) denominador, 10 (P) |
+| `preeval_completed` | web | La pre-evaluación devuelve score y capacidad máxima. | `risk_tier`, `dti_bucket` (≤30 / 30–45 / >45), `elapsed_seconds` | 1 (P), 10 (P), 10 (S) |
 | `preeval_abandoned` | web | El comprador sale del formulario sin completarlo. | `last_field_touched` (solo nombre del campo) | 1 (P) diagnóstico |
-| `simulation_started` | web, android | El comprador inicia una simulación. | `vehicle_id`, `prefilled_max_installment` (bool) | 1 (S) |
-| `simulation_saved` | web, android | El comprador guarda una simulación. | `simulation_id`, `term_months`, `elapsed_seconds` desde `journey_started` | 1 (P) numerador, 1 (S), 2 (P) denominador |
+| `simulation_started` | web, mobile | El comprador inicia una simulación. | `vehicle_id`, `prefilled_max_installment` (bool) | 1 (S), 6 (P), 7 (S), 9 (P) |
+| `simulation_saved` | web, mobile | El comprador guarda una simulación. | `simulation_id`, `term_months`, `elapsed_seconds` desde `journey_started` | 1 (P) numerador, 1 (S), 2 (P) denominador |
 
 **Experimento 2: Envío desde el comparador multi-banco**
 
@@ -277,7 +403,7 @@ El plan se ejecuta en dos etapas, igual que las condiciones de 8.2.4:
 |---|---|---|---|---|
 | `comparison_viewed` | web | Se muestra el cuadro de cotizaciones multi-banco. | `bank_count`, `simulation_id` | 2 (S) |
 | `simulation_submitted` | web | La simulación se envía a evaluación de una entidad financiera. | `simulation_id`, `financial_entity_id`, `origin` (`comparison_table` o `simulation_detail`), `elapsed_seconds` | 2 (P) numerador, 2 (S) |
-| `evaluation_result_viewed` | web, android | El comprador ve el resultado oficial. | `status` (`approved` o `rejected`) | Seguimiento |
+| `evaluation_result_viewed` | web, mobile | El comprador ve el resultado oficial. | `status` (`approved` o `rejected`) | Seguimiento |
 
 **Experimento 3: Disposición de pago de la membresía**
 
@@ -306,13 +432,53 @@ El plan se ejecuta en dos etapas, igual que las condiciones de 8.2.4:
 | `inventory_task_error` | web | El backend o la validación rechazan la operación. | `task`, `error_code` | 5 (P) diagnóstico |
 | `inventory_task_assisted` | manual | El moderador interviene (registro en la hoja de verificación). | `task`, `reason` | 5 (P), 5 (S) |
 
+**Experimento 6: De la ficha del vehículo a la simulación (web y móvil)**
+
+| Evento | Plataforma | Se dispara cuando | Parámetros | Métrica |
+|---|---|---|---|---|
+| `catalog_searched` | web, mobile | Se aplica una búsqueda, filtro u orden en el catálogo. | `filters_used` (lista de nombres de filtro), `result_count` | 6 (P) diagnóstico |
+| `vehicle_detail_viewed` | web, mobile | Se abre la ficha de un vehículo. | `vehicle_id`, `source` (`catalog`, `compare`, `dealer_page`) | 6 (P) denominador, 7 (P), 8 (P) |
+| `simulate_clicked` | web, mobile | El comprador presiona "Simular" en la ficha o en el comparador. | `vehicle_id`, `origin` (`detail` o `compare`) | 6 (P) |
+
+**Experimento 7: Proyección de depreciación**
+
+| Evento | Plataforma | Se dispara cuando | Parámetros | Métrica |
+|---|---|---|---|---|
+| `depreciation_opened` | web | El comprador abre la proyección. | `vehicle_id`, `origin` (`detail` o `sidebar`) | 7 (P) |
+| `depreciation_calculated` | web | La plataforma genera la proyección. | `vehicle_condition` (`new` o `used`), `horizon_years` | 7 (S) denominador |
+
+**Experimento 8: Prueba de manejo (test drive)**
+
+| Evento | Plataforma | Se dispara cuando | Parámetros | Métrica |
+|---|---|---|---|---|
+| `testdrive_modal_opened` | web | El comprador abre el formulario de agendamiento. | `vehicle_id` | 8 (P) diagnóstico |
+| `testdrive_scheduled` | web | La cita queda registrada y confirmada. | `vehicle_id`, `dealership_id_hash`, `lead_days` | 8 (P) numerador |
+| `testdrive_status_changed` | backend | La cita pasa a completada o cancelada. | `testdrive_id`, `status` (`completed` o `cancelled`) | 8 (S) |
+
+**Experimento 9: Asistente IA de consulta**
+
+| Evento | Plataforma | Se dispara cuando | Parámetros | Métrica |
+|---|---|---|---|---|
+| `ai_consultation_sent` | web | El comprador envía una pregunta al asistente. | `input_type` (`suggested` o `free`), `message_index` (sin el texto de la pregunta) | 9 (P) denominador |
+| `ai_response_received` | web | El asistente devuelve su respuesta. | `has_fee_estimate` (bool), `latency_ms` | 9 (P) diagnóstico |
+| `ai_next_step_clicked` | web | El comprador presiona el botón de siguiente paso bajo la respuesta. | `target` (`preevaluation`, `simulation` o `catalog`) | 9 (P) numerador |
+| `ai_usefulness_rated` | web | El comprador valora la respuesta. | `rating` (1 a 5) | 9 (S) |
+
+**Experimento 10: Perfil completo y precarga**
+
+| Evento | Plataforma | Se dispara cuando | Parámetros | Métrica |
+|---|---|---|---|---|
+| `profile_completed` | web, mobile | El perfil queda con DNI e ingreso mensual guardados. | `fields_completed_count` (sin los valores), `platform_origin` | 10 (P) segmentación |
+
+Los eventos `preeval_started` y `preeval_completed` del Experimento 1 alimentan también las métricas 10 (P) y 10 (S) mediante el parámetro `prefilled`.
+
 **Eventos transversales móviles (adopción móvil, brecha de 8.1.1)**
 
 | Evento | Plataforma | Se dispara cuando | Parámetros |
 |---|---|---|---|
-| `app_opened` | android | Se abre la aplicación. | `app_version`, `is_returning` |
-| `catalog_searched` | android | Se aplica una búsqueda o filtro. | `filters_used` (lista de nombres de filtro) |
-| `vehicle_detail_viewed` | android | Se abre la ficha de un vehículo. | `vehicle_id` |
+| `app_opened` | mobile | Se abre la aplicación. | `app_version`, `is_returning` |
+
+Los eventos `catalog_searched` y `vehicle_detail_viewed`, antes exclusivos del móvil, pasan a registrarse en ambas plataformas porque alimentan la métrica 6.
 
 **Fórmulas de cálculo desde los eventos**
 
@@ -328,17 +494,28 @@ El plan se ejecuta en dos etapas, igual que las condiciones de 8.2.4:
 | 4 (S) Variación de simulaciones por vehículo | (Sim/veh. semana de piloto − Sim/veh. semana previa) ÷ semana previa × 100 |
 | 5 (P) Tareas sin asistencia | Tareas con `inventory_task_completed` y sin `inventory_task_assisted` ÷ tareas asignadas × 100 |
 | 5 (S) Flujo completo | Concesionarias con las 4 tareas completadas sin asistencia ÷ participantes × 100 |
+| 6 (P) Tasa de Ficha a Simulación | `COUNT(DISTINCT session_id)` con `vehicle_detail_viewed` y `simulation_started` posterior ÷ `COUNT(DISTINCT session_id)` con `vehicle_detail_viewed` × 100, por `platform` |
+| 6 (S) Brecha Web vs. Móvil | `ABS(Tasa_web − Tasa_mobile)` en puntos porcentuales |
+| 7 (P) Tasa de Apertura de la Proyección | `COUNT(DISTINCT session_id)` con `depreciation_opened` (`origin = detail`) ÷ `COUNT(DISTINCT session_id)` con `vehicle_detail_viewed` × 100 |
+| 7 (S) Continuación a Simulación | `COUNT(DISTINCT session_id)` con `depreciation_calculated` seguido de `simulation_started` ÷ `COUNT(DISTINCT session_id)` con `depreciation_calculated` × 100 |
+| 8 (P) Tasa de Agendamiento | Compradores únicos con `testdrive_scheduled` ÷ compradores únicos con `vehicle_detail_viewed` de vehículos habilitados × 100 |
+| 8 (S) Tasa de Cumplimiento | `testdrive_status_changed` con `status = completed` ÷ (completadas + canceladas) × 100 |
+| 9 (P) Continuación tras Consulta IA | `COUNT(DISTINCT session_id)` con `ai_consultation_sent` y (`ai_next_step_clicked` con `target` en `preevaluation` o `simulation`, o `preeval_started` o `simulation_started` posterior) ÷ `COUNT(DISTINCT session_id)` con `ai_consultation_sent` × 100 |
+| 9 (S) Utilidad Percibida | `COUNT(ai_usefulness_rated con rating ≥ 4)` ÷ `COUNT(ai_usefulness_rated)` × 100 |
+| 10 (P) Pre-evaluación completada con perfil completo | `COUNT(DISTINCT session_id)` con `preeval_completed` y `prefilled = true` ÷ `COUNT(DISTINCT session_id)` con `preeval_started` y `prefilled = true` × 100 |
+| 10 (S) Reducción del tiempo de pre-evaluación | (T_control − T_treatment) ÷ T_control × 100, con T = promedio de `elapsed_seconds` en `preeval_completed`, por `variant` |
 
 **Etapa 1: Implementación inicial**
 
 - **Recopilación:** número de usuarios activos, duración de sesión, recorrido búsqueda → detalle → simulación → guardado, y uso actual del cuadro multi-banco (versión de control).
 - **Línea base de concesionarias:** simulaciones por vehículo de la semana previa al piloto, tomadas del panel de métricas (US-11).
+- **Línea base del comprador:** conversión actual de ficha a simulación por plataforma (web y móvil), aperturas actuales de la proyección de depreciación, pruebas de manejo ya agendadas y consultas ya realizadas al asistente IA, durante las dos semanas previas a la activación de los experimentos 6 a 10.
 - **Validación de la instrumentación (criterio de salida):** antes de abrir las sesiones con participantes se ejecutan 5 recorridos internos completos y se comprueba en GA4 DebugView y en `experiment_events` que cada evento del catálogo aparece una sola vez, con sus parámetros y sin datos sensibles.
 
 **Etapa 2: Seguimiento continuo**
 
 - **Métricas casi en tiempo real:** consultas sobre `experiment_events` (vista `v_experiment_funnel`) y reportes de GA4.
-- **Segmentación:** por rol (comprador, concesionaria de nuevos, concesionaria de usados), por plataforma (web o Android) y por variante.
+- **Segmentación:** por rol (comprador, concesionaria de nuevos, concesionaria de usados), por plataforma (web o móvil) y por variante.
 - **Retención:** el comprador que vuelve a la app móvil en 7 días (`app_opened` con `is_returning = true`) y la concesionaria que mantiene acciones semanales durante las 3 semanas del piloto.
 - **Informes:** un reporte semanal del equipo con las métricas primarias y secundarias, contrastadas con la escala de 8.2.5, y las decisiones (escalar, iterar o descartar) alimentan la toma de decisiones del equipo y la evolución del backlog de experimentos.
 
@@ -347,9 +524,11 @@ El plan se ejecuta en dos etapas, igual que las condiciones de 8.2.4:
 | Riesgo | Control |
 |---|---|
 | Eventos duplicados por recargas del navegador | Idempotencia por `session_id` + `event_name` + `occurred_at` (segundo) en el backend. |
-| Fuga de datos personales | Lista blanca de propiedades en el endpoint; todo campo fuera de la lista se descarta y se registra una advertencia. |
+| Fuga de datos personales | Lista blanca de propiedades en el endpoint; todo campo fuera de la lista se descarta y se registra una advertencia. El texto de las consultas al asistente IA y los valores del perfil nunca se almacenan en la analítica. |
 | Muestras pequeñas (6 a 20 participantes) | Los resultados se tratan como exploratorios (ver 8.2.5); se reportan conteos absolutos junto con los porcentajes. |
 | Lentitud técnica confundida con abandono | Auditoría Lighthouse antes y durante el experimento (8.2.7). |
+| Comparar web y móvil con sesiones de distinta duración o contexto | Se alterna el orden de plataforma entre participantes y se reporta cada plataforma por separado antes de calcular la brecha (Experimento 6). |
+| Citas de prueba de manejo sin cerrar al terminar el piloto | Se excluyen del cálculo de cumplimiento las citas aún programadas y se reporta su número aparte (Experimento 8). |
 
 ---
 
@@ -357,7 +536,7 @@ El plan se ejecuta en dos etapas, igual que las condiciones de 8.2.4:
 
 ### 8.3.1. To-Be User Stories.
 
-Las To-Be User Stories traducen los cinco experimentos de 8.2.1 en funcionalidades concretas y en la instrumentación necesaria para medirlos. Para no colisionar con el Capítulo III (US-01 a US-22), usan el prefijo **UA** (*user stories de aprendizaje*), igual que el proyecto de referencia. Los escenarios usan el mismo formato Dado/Cuando/Entonces del Capítulo III. **Cabe señalar que todas las User Stories planteadas para los experimentos están dirigidas a la versión Web de la plataforma (Landing Page y Aplicación Web Vue.js soportadas por el backend RESTful en Spring Boot)**, concentrando la validación experimental y las interacciones de los usuarios en el ecosistema web.
+Las To-Be User Stories traducen los diez experimentos de 8.2.1 en funcionalidades concretas y en la instrumentación necesaria para medirlos. Para no colisionar con el Capítulo III (US-01 a US-22), usan el prefijo **UA** (*user stories de aprendizaje*), igual que el proyecto de referencia. Los escenarios usan el mismo formato Dado/Cuando/Entonces del Capítulo III. **Cabe señalar que las User Stories planteadas para los experimentos están dirigidas principalmente a la versión Web de la plataforma (Landing Page y Aplicación Web Vue.js soportadas por el backend RESTful en Spring Boot)**; las excepciones son UA-13 (instrumentación móvil) y las historias UA-15 y UA-21, que cubren tanto la web como la aplicación móvil porque los experimentos 6 y 10 comparan ambas plataformas.
 
 | Epic ID | Epic | Experimento | Historias |
 |---|---|---|---|
@@ -366,7 +545,12 @@ Las To-Be User Stories traducen los cinco experimentos de 8.2.1 en funcionalidad
 | EX03 | Validación de la membresía B2B | 3 | UA-06 |
 | EX04 | Insights accionables para concesionarias | 4 | UA-07, UA-08, UA-09 |
 | EX05 | Gestión autónoma del inventario | 5 | UA-10 |
-| EX06 | Instrumentación y analítica | 1 a 5 | UA-11, UA-12, UA-13, UA-14 |
+| EX06 | Instrumentación y analítica | 1 a 10 | UA-11, UA-12, UA-13, UA-14 |
+| EX07 | Del catálogo a la simulación (web y móvil) | 6 | UA-15 |
+| EX08 | Proyección de depreciación desde la ficha | 7 | UA-16 |
+| EX09 | Pruebas de manejo (test drive) | 8 | UA-17, UA-18 |
+| EX10 | Asistente IA orientado a la acción | 9 | UA-19, UA-20 |
+| EX11 | Perfil del comprador y precarga | 10 | UA-21 |
 
 **UA-01 — Ver la capacidad máxima de endeudamiento antes de simular**
 
@@ -476,7 +660,7 @@ Las To-Be User Stories traducen los cinco experimentos de 8.2.1 en funcionalidad
 | Priority | Alta |
 | Epic | EX06 |
 | Description | Como Developer, quiero registrar los eventos del catálogo definido en 8.2.8 en la web y la Landing Page, para calcular los embudos de los experimentos. |
-| Acceptance Criteria | **Escenario 1 — Evento enviado.** Dado que el usuario aceptó el aviso de cookies, cuando realiza una acción del catálogo, entonces se envía el evento con sus parámetros a GA4 y al backend. <br> **Escenario 2 — Sin consentimiento.** Dado que el usuario no aceptó el aviso, cuando navega, entonces no se envían eventos de visitantes anónimos. <br> **Escenario 3 — Sin datos sensibles.** Dado que el evento incluye parámetros, cuando se envía, entonces no contiene ingresos, deudas, DNI, RUC ni correos. |
+| Acceptance Criteria | **Escenario 1 — Evento enviado.** Dado que el usuario aceptó el aviso de cookies, cuando realiza una acción del catálogo, entonces se envía el evento con sus parámetros a GA4 y al backend. <br> **Escenario 2 — Sin consentimiento.** Dado que el usuario no aceptó el aviso, cuando navega, entonces no se envían eventos de visitantes anónimos. <br> **Escenario 3 — Sin datos sensibles.** Dado que el evento incluye parámetros, cuando se envía, entonces no contiene ingresos, deudas, DNI, RUC ni correos, ni el texto de las consultas al asistente IA. |
 
 **UA-12 — Almacenar los eventos del experimento en el backend**
 
@@ -495,8 +679,8 @@ Las To-Be User Stories traducen los cinco experimentos de 8.2.1 en funcionalidad
 | User | Developer |
 | Priority | Media |
 | Epic | EX06 |
-| Description | Como Developer, quiero que la aplicación Android registre los eventos móviles del catálogo, para medir retención y conversión desde la búsqueda móvil hasta el guardado de simulaciones. |
-| Acceptance Criteria | **Escenario 1 — Evento móvil.** Dado que el comprador usa la app, cuando abre el catálogo, ve un vehículo o guarda una simulación, entonces la app envía el evento correspondiente al backend. <br> **Escenario 2 — Sin conexión.** Dado que el dispositivo no tiene conexión, cuando ocurre un evento, entonces la app lo guarda localmente y lo envía al recuperar la conexión. |
+| Description | Como Developer, quiero que la aplicación móvil registre los eventos móviles del catálogo, para medir retención y conversión desde la búsqueda móvil hasta el guardado de simulaciones. |
+| Acceptance Criteria | **Escenario 1 — Evento móvil.** Dado que el comprador usa la app, cuando abre el catálogo, ve un vehículo, presiona "Simular" o guarda una simulación, entonces la app envía el evento correspondiente al backend. <br> **Escenario 2 — Sin conexión.** Dado que el dispositivo no tiene conexión, cuando ocurre un evento, entonces la app lo guarda localmente y lo envía al recuperar la conexión. |
 
 **UA-14 — Consultar y exportar las métricas del experimento**
 
@@ -506,7 +690,77 @@ Las To-Be User Stories traducen los cinco experimentos de 8.2.1 en funcionalidad
 | Priority | Media |
 | Epic | EX06 |
 | Description | Como integrante del equipo, quiero consultar y exportar las métricas de 8.2.2 desde los eventos almacenados, para analizar los resultados y preparar la sesión de shareback. |
-| Acceptance Criteria | **Escenario 1 — Consulta del embudo.** Dado que existen eventos almacenados, cuando se ejecuta la consulta del experimento, entonces se obtienen los conteos y porcentajes por variante. <br> **Escenario 2 — Exportación.** Dado que se requiere el análisis, cuando se exporta, entonces se genera un archivo CSV sin identificadores personales. |
+| Acceptance Criteria | **Escenario 1 — Consulta del embudo.** Dado que existen eventos almacenados, cuando se ejecuta la consulta del experimento, entonces se obtienen los conteos y porcentajes por variante y por plataforma. <br> **Escenario 2 — Exportación.** Dado que se requiere el análisis, cuando se exporta, entonces se genera un archivo CSV sin identificadores personales. |
+
+**UA-15 — Simular desde la ficha del vehículo con la cuota estimada (web y móvil)**
+
+| Campo | Detalle |
+|---|---|
+| User | Comprador |
+| Priority | Alta |
+| Epic | EX07 |
+| Description | Como Comprador, quiero ver una cuota estimada en la ficha del vehículo y pasar al simulador con ese vehículo ya seleccionado, para saber cuánto pagaría al mes sin volver a buscarlo. |
+| Acceptance Criteria | **Escenario 1 — Cuota estimada visible.** Dado que el comprador abre la ficha de un vehículo en la web o en la app móvil, cuando se muestra el precio, entonces ve una cuota mensual estimada con la aclaración de que es referencial. <br> **Escenario 2 — Simulación en un paso.** Dado que el comprador ve la ficha, cuando presiona "Simular", entonces se abre el simulador con el vehículo y su precio ya cargados. <br> **Escenario 3 — Medición de la conversión.** Dado que el comprador abre la ficha y presiona "Simular", cuando el sistema registra los eventos, entonces guarda `vehicle_detail_viewed`, `simulate_clicked` y `simulation_started` con la plataforma, sin datos personales. |
+
+**UA-16 — Acceder a la proyección de depreciación desde la ficha**
+
+| Campo | Detalle |
+|---|---|
+| User | Comprador |
+| Priority | Media |
+| Epic | EX08 |
+| Description | Como Comprador, quiero abrir la proyección de depreciación del vehículo que estoy viendo desde su ficha, para saber cuánto valor perderá con los años antes de decidir. |
+| Acceptance Criteria | **Escenario 1 — Acceso desde la ficha.** Dado que el comprador está en la ficha de un vehículo, cuando presiona "Proyección de depreciación", entonces se abre la proyección con el vehículo ya seleccionado. <br> **Escenario 2 — Resultado comprensible.** Dado que el comprador genera la proyección, cuando se muestra el resultado, entonces ve el gráfico y la tabla por año junto con una explicación breve de cómo leerlos. <br> **Escenario 3 — Medición del uso.** Dado que el comprador abre y genera la proyección, cuando el sistema registra los eventos, entonces guarda `depreciation_opened` (con su origen) y `depreciation_calculated` sin datos personales. |
+
+**UA-17 — Agendar una prueba de manejo desde la ficha**
+
+| Campo | Detalle |
+|---|---|
+| User | Comprador |
+| Priority | Alta |
+| Epic | EX09 |
+| Description | Como Comprador, quiero agendar una prueba de manejo desde la ficha del vehículo, para conocerlo en persona sin llamar a la concesionaria. |
+| Acceptance Criteria | **Escenario 1 — Agendamiento exitoso.** Dado que el comprador tiene sesión activa y está en la ficha de un vehículo habilitado, cuando elige fecha y hora y confirma, entonces la plataforma registra la cita y muestra su confirmación con la concesionaria y la fecha. <br> **Escenario 2 — Datos inválidos.** Dado que el comprador completa el formulario, cuando elige una fecha pasada, entonces la plataforma indica el error y no registra la cita. <br> **Escenario 3 — Consulta y cancelación.** Dado que existe una cita programada, cuando el comprador abre su reporte de solicitudes, entonces ve el estado de la cita y puede cancelarla. <br> **Escenario 4 — Medición.** Dado que la cita se registró, cuando el sistema guarda el evento, entonces incluye el vehículo y la concesionaria seudonimizada, sin datos personales. |
+
+**UA-18 — Cerrar el estado de las pruebas de manejo desde la concesionaria**
+
+| Campo | Detalle |
+|---|---|
+| User | Concesionaria |
+| Priority | Media |
+| Epic | EX09 |
+| Description | Como Concesionaria, quiero marcar una prueba de manejo como completada o cancelada, para que el seguimiento de mis prospectos refleje lo que realmente ocurrió. |
+| Acceptance Criteria | **Escenario 1 — Marcar como completada.** Dado que existe una cita programada, cuando la concesionaria la marca como completada, entonces la cita cambia de estado y se registra el cambio. <br> **Escenario 2 — Cancelación.** Dado que el cliente no asistirá, cuando la concesionaria la marca como cancelada, entonces la cita cambia de estado y deja de figurar como pendiente. <br> **Escenario 3 — Reporte de cumplimiento.** Dado que hay citas cerradas, cuando se consulta la métrica 8 (S), entonces se calcula el cumplimiento solo con citas completadas y canceladas. |
+
+**UA-19 — Continuar a la pre-evaluación desde la respuesta del asistente IA**
+
+| Campo | Detalle |
+|---|---|
+| User | Comprador |
+| Priority | Alta |
+| Epic | EX10 |
+| Description | Como Comprador, quiero un botón de siguiente paso bajo la respuesta del asistente, para pasar de resolver mi duda a pre-evaluarme o simular sin buscar el siguiente paso. |
+| Acceptance Criteria | **Escenario 1 — Siguiente paso visible.** Dado que el asistente respondió con una recomendación de cuota o de categoría de vehículo, cuando se muestra la respuesta, entonces aparece un botón "Hacer mi pre-evaluación" o "Simular". <br> **Escenario 2 — Navegación.** Dado que el comprador presiona el botón, cuando se abre la siguiente pantalla, entonces llega al paso elegido con la cuota recomendada como referencia. <br> **Escenario 3 — Privacidad.** Dado que el comprador envía una pregunta, cuando el sistema registra el evento, entonces no almacena el texto de la pregunta ni de la respuesta. |
+
+**UA-20 — Valorar la utilidad de la respuesta del asistente IA**
+
+| Campo | Detalle |
+|---|---|
+| User | Comprador |
+| Priority | Media |
+| Epic | EX10 |
+| Description | Como Comprador, quiero valorar si la respuesta del asistente me sirvió, para que el equipo mejore las respuestas que no resuelven mi duda. |
+| Acceptance Criteria | **Escenario 1 — Valoración.** Dado que el asistente respondió, cuando el comprador elige una valoración de 1 a 5, entonces la plataforma la registra y agradece. <br> **Escenario 2 — Opcional.** Dado que el comprador no valora, cuando continúa la conversación, entonces puede seguir sin que se le exija responder. |
+
+**UA-21 — Completar el perfil financiero para precargar la pre-evaluación (web y móvil)**
+
+| Campo | Detalle |
+|---|---|
+| User | Comprador |
+| Priority | Media |
+| Epic | EX11 |
+| Description | Como Comprador, quiero completar mi DNI y mis ingresos una sola vez en mi perfil, para que la pre-evaluación aparezca precargada. |
+| Acceptance Criteria | **Escenario 1 — Perfil completo.** Dado que el comprador abre su perfil en la web o en la app móvil, cuando guarda su DNI e ingreso mensual, entonces el perfil queda marcado como completo. <br> **Escenario 2 — Precarga.** Dado que el comprador tiene el perfil completo, cuando abre la pre-evaluación, entonces el DNI y los ingresos aparecen precargados y editables. <br> **Escenario 3 — Perfil vacío.** Dado que el comprador no completó su perfil, cuando abre la pre-evaluación, entonces el formulario funciona como la versión actual (grupo de control). <br> **Escenario 4 — Privacidad.** Dado que el comprador guarda su perfil, cuando el sistema registra el evento, entonces no incluye el DNI ni los ingresos, solo la cantidad de campos completados. |
 
 ---
 
@@ -516,20 +770,29 @@ El orden prioriza primero la instrumentación (sin ella no hay línea base), lue
 
 | # Orden | User Story ID | Título | Experimento | Story Points |
 |---|---|---|---|---|
-| 1 | UA-12 | Almacenar los eventos del experimento en el backend | 1 a 5 | 5 |
-| 2 | UA-11 | Registrar eventos de navegación en la web y la Landing Page | 1 a 5 | 3 |
+| 1 | UA-12 | Almacenar los eventos del experimento en el backend | 1 a 10 | 5 |
+| 2 | UA-11 | Registrar eventos de navegación en la web y la Landing Page | 1 a 10 | 3 |
 | 3 | UA-01 | Ver la capacidad máxima de endeudamiento antes de simular | 1 | 5 |
 | 4 | UA-02 | Precargar la cuota máxima en el simulador | 1 | 3 |
 | 5 | UA-03 | Guardar la simulación y registrar el recorrido | 1 | 3 |
 | 6 | UA-04 | Enviar a evaluación desde el cuadro multi-banco | 2 | 5 |
 | 7 | UA-05 | Confirmación y estado de la solicitud enviada | 2 | 2 |
 | 8 | UA-06 | Solicitar una demo desde los planes de membresía | 3 | 3 |
-| 9 | UA-08 | Registrar las acciones de la concesionaria sobre un vehículo | 4 | 5 |
-| 10 | UA-07 | Recibir un resumen semanal de estadísticas por vehículo | 4 | 5 |
-| 11 | UA-09 | Contactar a un cliente que simuló sobre un vehículo | 4 | 3 |
-| 12 | UA-10 | Gestionar el inventario con confirmaciones y mensajes claros | 5 | 3 |
-| 13 | UA-13 | Registrar eventos en la aplicación móvil | 1 a 5 | 3 |
-| 14 | UA-14 | Consultar y exportar las métricas del experimento | 1 a 5 | 2 |
-| | | **Total** | | **50** |
+| 9 | UA-15 | Simular desde la ficha del vehículo con la cuota estimada (web y móvil) | 6 | 3 |
+| 10 | UA-17 | Agendar una prueba de manejo desde la ficha | 8 | 3 |
+| 11 | UA-08 | Registrar las acciones de la concesionaria sobre un vehículo | 4 | 5 |
+| 12 | UA-07 | Recibir un resumen semanal de estadísticas por vehículo | 4 | 5 |
+| 13 | UA-09 | Contactar a un cliente que simuló sobre un vehículo | 4 | 3 |
+| 14 | UA-10 | Gestionar el inventario con confirmaciones y mensajes claros | 5 | 3 |
+| 15 | UA-13 | Registrar eventos en la aplicación móvil | 1 a 10 | 3 |
+| 16 | UA-14 | Consultar y exportar las métricas del experimento | 1 a 10 | 2 |
+| 17 | UA-21 | Completar el perfil financiero para precargar la pre-evaluación (web y móvil) | 10 | 3 |
+| 18 | UA-19 | Continuar a la pre-evaluación desde la respuesta del asistente IA | 9 | 3 |
+| 19 | UA-20 | Valorar la utilidad de la respuesta del asistente IA | 9 | 2 |
+| 20 | UA-18 | Cerrar el estado de las pruebas de manejo desde la concesionaria | 8 | 3 |
+| 21 | UA-16 | Acceder a la proyección de depreciación desde la ficha | 7 | 3 |
+| | | **Total** | | **70** |
 
-Distribución por Sprint: el Sprint 3 (instrumentación, Experimentos 1, 2 y 3) suma **29 Story Points**, igual que la velocidad del Sprint 1; el Sprint 4 (Experimentos 4 y 5, móvil y análisis) suma **21 Story Points**.
+Distribución por Sprint: el Sprint 3 (instrumentación, Experimentos 1, 2 y 3) suma **29 Story Points**, igual que la velocidad del Sprint 1; el Sprint 4 (Experimentos 4 y 5, ficha a simulación, test drive, móvil y análisis) suma **27 Story Points**; y el Sprint 5 (perfil y precarga, asistente IA, cierre de test drive y proyección de depreciación) suma **14 Story Points**.
+
+Estimación de la capacidad por experimento: los experimentos 6 a 10 reutilizan funciones que ya existen en la web (catálogo, ficha, agendamiento de test drive, asistente IA, proyección de depreciación y perfil), por lo que sus historias son de bajo esfuerzo y se concentran en conectar los pasos del recorrido y en medirlos.
