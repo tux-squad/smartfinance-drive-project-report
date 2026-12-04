@@ -814,6 +814,7 @@ En esta sección se definen los requisitos funcionales, no funcionales y técnic
 +---------------------------+--------------------------------------------------------------------------------------+
 
 <br>
+
 ## 3.3. Product Backlog
 
 En esta sección se presenta el Product Backlog priorizado del proyecto. Siguiendo las directrices del curso, el orden de los elementos se ha determinado por el valor que aportan al negocio, colocando en las primeras posiciones las historias relacionadas con el sitio web estático (Landing Page) para asegurar su inclusión desde el primer sprint. Asimismo, se prioriza la visualización del catálogo y la propuesta de valor antes de las historias de autenticación. **Se recalca que la totalidad de las historias de usuario de este backlog van dirigidas y corresponden a la versión Web de la plataforma.**
