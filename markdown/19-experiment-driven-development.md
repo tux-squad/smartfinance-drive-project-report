@@ -1011,3 +1011,12 @@ entrevista y para la prueba.
 ### 8.6.1. About-the-Product Intro Video
 
 ### 8.6.2. Resumen usando GEES Framework
+
+**Matriz de Resumen del Sistema Informático (Framework GEES)**
+
+| Lente GEES | Indicador / Criterio Clave | Hallazgo / Estado del Sistema | Estándar Internacional de Referencia |
+| :--- | :--- | :--- | :--- |
+| **Global** | Interoperabilidad, soberanía de datos y cadena de suministro tecnológica. | Arquitectura en la nube con API RESTful documentada con OpenAPI, autenticación JWT y servicios gestionados (Vercel, Render y Aiven PostgreSQL) en las regiones por defecto de cada proveedor (por ejemplo, US West); analítica sin datos personales, en línea con la Ley N.° 29733 de Protección de Datos Personales. | **ISO/IEC 27001** (Seguridad de la Información) / **ISO/IEC 27701** (Privacidad) |
+| **Economic** | Costo total de propiedad (TCO), eficiencia operativa y retorno de la inversión (ROI). | Sin servidores propios: servicios gestionados con costo por uso y despliegue automatizado con GitHub Actions; modelo de ingresos por membresía B2B, cuya disposición de pago se valida con el piloto de 30 días del Experimento 3. | **ISO/IEC 25010** (Calidad del Software y de los Sistemas) / Marcos de Gestión Financiera TI |
+| **Environmental** | Huella de carbono, eficiencia energética (PUE) y gestión de residuos electrónicos. | Alojamiento en centros de datos de proveedores de nube, sin hardware propio ni residuos electrónicos del equipo; aplicación web de una sola página (SPA) ligera, que reduce el consumo de datos y de procesamiento en el dispositivo del usuario. | **ISO 14001** (Gestión Ambiental) / **GHG Protocol** (Alcance 1, 2 y 3) |
+| **Social** | Accesibilidad (UX/UI), equidad y protección del usuario. | Interfaz web con accesibilidad en mejora: Lighthouse da entre 79 y 88 sobre 100, con botones y enlaces sin nombre accesible, campos sin etiqueta y contraste por corregir; el cliente consiente compartir su contacto y el uso de cookies, y la pre-evaluación es referencial, porque la decisión crediticia la toma la entidad financiera. | **ISO 26000** (Responsabilidad Social) / **WCAG 2.2** (Accesibilidad Web) / Principios ODS de la ONU |
