@@ -149,7 +149,7 @@ Los commits siguen **Conventional Commits** para mantener un historial organizad
 
 En esta sección, establecemos las convenciones y reglas para el estilo del código y convenciones de programación que usamos para la creación de la landing page y la plataforma web de SmartFinance Drive. Aplicamos estas prácticas con el fin de garantizar la coherencia, legibilidad y calidad del código durante el desarrollo del ecosistema digital.
 
-En este proyecto, empleamos HTML5, CSS3 y Vanilla JavaScript puro para desarrollar la landing page estática, utilizando una arquitectura CSS basada en variables y metodología BEM para el diseño responsivo sin depender de frameworks pesados. Por otro lado, utilizamos **Vue.js** (junto con TypeScript) para la aplicación web principal (el portal B2C y B2B). Utilizamos Gherkin para los casos de prueba del proyecto.
+En este proyecto, empleamos HTML5, CSS3 y Vanilla JavaScript puro para desarrollar la landing page estática, utilizando una arquitectura CSS basada en variables y convención BEM para el diseño responsivo sin depender de frameworks pesados. Por otro lado, utilizamos **Vue.js** (junto con TypeScript) para la aplicación web principal (el portal B2C y B2B). Utilizamos Gherkin para los casos de prueba del proyecto.
 
 **Nomenclatura y Convenciones Generales**
 Los nombres asignados a variables, funciones, clases y elementos se definirán en idioma inglés, procurando que tengan relación directa con las secciones y funcionalidades de la plataforma. Se evitará el uso inconsistente de mayúsculas y minúsculas, priorizando:
@@ -328,7 +328,7 @@ Para el despliegue de la aplicación web principal (el portal B2C y B2B desarrol
 
 ## 5.2. Product Implementation & Deployment
 
-En esta sección se documenta la gestión del tiempo, tareas y recursos mediante la metodología Scrum para el desarrollo del ecosistema SmartFinance Drive. **Cabe resaltar que todas las User Stories abordadas, desarrolladas y verificadas a lo largo de los Sprints van dirigidas a la versión Web del producto (Landing Page promocional y Aplicación Web desarrollada en Vue.js con soporte del backend RESTful en Spring Boot).**
+En esta sección se documenta la gestión del tiempo, tareas y recursos mediante el marco de trabajo Scrum para el desarrollo del ecosistema SmartFinance Drive. **Cabe resaltar que todas las User Stories abordadas, desarrolladas y verificadas a lo largo de los Sprints van dirigidas a la versión Web del producto (Landing Page promocional y Aplicación Web desarrollada en Vue.js con soporte del backend RESTful en Spring Boot).**
 
 ### 5.2.1. Sprint Backlogs
 
@@ -373,7 +373,7 @@ Se estableció la matriz **LACX (Leader, Assistant, Collaborator, Executive)** p
 | :--- | :--- | :--- | :--- | ---: | :--- | :--- |
 | US-01 | Visualizar información de la plataforma | TS1-01 | Maquetar estructura HTML5/CSS3 del Hero y sección Solución de la Landing Page | 4 | Castillo Yataco, Mauricio | Done |
 | US-02 | Conocer beneficios de la plataforma | TS1-02 | Construir componente interactivo de acordeón de problemas y beneficios | 3 | Castillo Yataco, Mauricio | Done |
-| US-03 | Conocer beneficios de los planes para concesionarias | TS1-03 | Construir componente de Pricing Cards con metodología BEM para planes B2B | 3 | Castillo Yataco, Mauricio | Done |
+| US-03 | Conocer beneficios de los planes para concesionarias | TS1-03 | Construir componente de Pricing Cards con convención BEM para planes B2B | 3 | Castillo Yataco, Mauricio | Done |
 | US-04 | Acceder al registro | TS1-04 | Implementar script Vanilla JS para Sticky Navbar, Smooth Scroll y acceso al registro | 3 | Castillo Yataco, Mauricio | Done |
 | US-16 | Buscar y filtrar vehículos por precio máximo, año de fabricación, condición y marca | TS1-05 | Desarrollar catálogo base de vehículos con filtros iniciales en la Web App (Vue) | 5 | Machacca Soto, Aldo | Done |
 | US-16 | Buscar y filtrar vehículos por precio máximo, año de fabricación, condición y marca | TS1-06 | Implementar servicio de consulta y filtrado de catálogo en el backend (Spring Boot) | 4 | Machacca Soto, Aldo | Done |
@@ -515,7 +515,7 @@ El tablero de control del Sprint 2 se encuentra disponible de manera pública en
 
 ### 5.2.2. Implemented Landing Page Evidence
 
-Durante el Sprint 1, se implementó exitosamente la **Landing Page de SmartFinance Drive** utilizando **HTML5, CSS3 y JavaScript (Vanilla)**, cumpliendo estrictamente con el diseño previamente definido y los requerimientos del proyecto. Este sitio web representa la cara pública del proyecto, desplegado eficientemente a través de **Vercel** para garantizar una alta disponibilidad y tiempos de carga rápidos.
+Durante el Sprint 1, se implementó exitosamente la **Landing Page de SmartFinance Drive** utilizando **HTML5, CSS3 y JavaScript (Vanilla)**, cumpliendo estrictamente con el diseño previamente definido y los requisitos del proyecto. Este sitio web representa la cara pública del proyecto, desplegado eficientemente a través de **Vercel** para garantizar una alta disponibilidad y tiempos de carga rápidos.
 
 La landing page funciona como el punto de entrada principal, presentando la identidad visual de la marca y explicando de forma interactiva el valor del ecosistema para conectar a compradores con concesionarias de vehículos en un solo lugar.
 
@@ -545,7 +545,7 @@ Se implementó un carrusel interactivo estructurado con botones de navegación q
 **4. Membresías B2B (Pricing)**
 
 
-Se desarrolló una grilla de planes estructurada con **CSS Grid** y metodología **BEM**. Esta sección muestra claramente el modelo de negocio para las concesionarias, resaltando visualmente en el centro la tarjeta del **"Panel de gestión B2B"**, aplicable a ambos planes de venta (**Nueva** y **Usada**).
+Se desarrolló una grilla de planes estructurada con **CSS Grid** y convención **BEM**. Esta sección muestra claramente el modelo de negocio para las concesionarias, resaltando visualmente en el centro la tarjeta del **"Panel de gestión B2B"**, aplicable a ambos planes de venta (**Nueva** y **Usada**).
 
 ![Landing Page 4](assets/Chapter-5/LandingPage-4.png)
 
