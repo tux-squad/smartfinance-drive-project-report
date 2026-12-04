@@ -534,6 +534,6 @@ El orden prioriza primero la instrumentación (sin ella no hay línea base), lue
 
 Distribución por Sprint: el Sprint 3 (instrumentación, Experimentos 1, 2 y 3) suma **29 Story Points**, igual que la velocidad del Sprint 1; el Sprint 4 (Experimentos 4 y 5, móvil y análisis) suma **21 Story Points**.
 
-`{=typst}
+```{=typst}
 #pagebreak()
-`
+```
