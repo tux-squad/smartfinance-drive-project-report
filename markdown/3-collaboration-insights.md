@@ -4,7 +4,7 @@
 
 El Project Report se encuentra disponible en el siguiente repositorio de GitHub:
 
-**Repositorio:** [URL del repositorio del Project Report](https://github.com/tux-squad/smartfinance-drive-project-report)
+**Repositorio:** [https://github.com/tux-squad/smartfinance-drive-project-report](https://github.com/tux-squad/smartfinance-drive-project-report)
 
 **Avance 1 (AV1)**
 
