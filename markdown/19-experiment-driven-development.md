@@ -842,32 +842,37 @@ Se mantiene la matriz **LACX (Leader, Assistant, Collaborator, Executive)** defi
 
 **Sprint Backlog 4**
 
-| User Story Id | Title | Work-Item / Task Id | Title / Description | Estimation (Hours) | Assigned To | Status |
-| :--- | :--- | :--- | :--- | ---: | :--- | :--- |
-| UA-15 | Ajustar plazo y cuota inicial en la ficha y simular con esos valores (web y móvil) | TS4-01 | Agregar a la ficha web los controles de plazo y cuota inicial con recálculo instantáneo de la cuota y la aclaración de que es referencial (condición experimental). | 4 | Por asignar | To Do |
-| UA-15 |  | TS4-02 | Agregar los mismos controles a la ficha de la aplicación móvil (Kotlin, Jetpack Compose). | 4 | Por asignar | To Do |
-| UA-15 |  | TS4-03 | Implementar «Simular con estos valores» para abrir el simulador con el vehículo, el precio, el plazo y la cuota inicial cargados y editables, en web y móvil. | 4 | Por asignar | To Do |
-| UA-15 |  | TS4-04 | Mantener la ficha actual para el grupo de control y registrar `fee_estimator_adjusted`, `simulate_clicked` y `simulation_started` con la plataforma y la variante. | 3 | Por asignar | To Do |
-| UA-17 |  |  |  |  |  |  |
-| UA-08 | Registrar las acciones de la concesionaria sobre un vehículo | TS4-05 | Permitir ajustar el precio desde las estadísticas del vehículo, con rechazo de valores fuera de rango. | 4 | Por asignar | To Do |
-| UA-08 |  | TS4-06 | Implementar «Marcar como vendido» que retire el vehículo del catálogo público y calcule los días en patio. | 4 | Por asignar | To Do |
-| UA-08 |  | TS4-07 | Registrar `dealer_price_changed` y `dealer_vehicle_marked_sold`. | 2 | Por asignar | To Do |
-| UA-08 |  | TS4-08 | Pruebas de los escenarios de UA-08. | 3 | Por asignar | To Do |
-| UA-07 | Recibir un resumen semanal de estadísticas por vehículo | TS4-09 | Crear el corte semanal con vistas, simulaciones y clientes interesados por vehículo, e indicar «sin actividad». | 5 | Por asignar | To Do |
-| UA-07 |  | TS4-10 | Diseñar la plantilla del correo y enviarla con Brevo; registrar `weekly_summary_sent`. | 4 | Por asignar | To Do |
-| UA-07 |  | TS4-11 | Registrar el error de envío y permitir el reenvío. | 3 | Por asignar | To Do |
-| UA-07 |  | TS4-12 | Registrar `vehicle_simulations_count` (corte semanal agregado). | 2 | Por asignar | To Do |
-| UA-09 | Contactar a un cliente que simuló sobre un vehículo | TS4-13 | Listar en el detalle de estadísticas solo a los clientes que consintieron compartir su contacto. | 4 | Por asignar | To Do |
-| UA-09 |  | TS4-14 | Agregar el botón «Contactar» (correo, teléfono o WhatsApp) y registrar `dealer_lead_contacted`. | 3 | Por asignar | To Do |
-| UA-10 | Gestionar el inventario con confirmaciones y mensajes claros | TS4-15 | Mostrar mensajes de éxito visibles al publicar, consultar, editar y eliminar, y mantener la confirmación previa a la baja. | 3 | Por asignar | To Do |
-| UA-10 |  | TS4-16 | Indicar el campo y el motivo cuando el backend o la validación rechazan una operación. | 3 | Por asignar | To Do |
-| UA-10 |  | TS4-17 | Registrar `inventory_task_started`, `inventory_task_completed` y `inventory_task_error`. | 3 | Por asignar | To Do |
-| UA-10 |  | TS4-18 | Preparar la hoja de verificación de las sesiones moderadas (tareas, asistencia, errores y tiempos). | 2 | Por asignar | To Do |
-| UA-13 | Registrar eventos en la aplicación móvil | TS4-19 | Crear la capa `EventTracker` en Kotlin que envíe los eventos al endpoint del backend. | 4 | Por asignar | To Do |
-| UA-13 |  | TS4-20 | Registrar `app_opened`, `catalog_searched`, `vehicle_detail_viewed`, `simulate_clicked` y `simulation_saved` en la aplicación móvil. | 4 | Por asignar | To Do |
-| UA-13 |  | TS4-21 | Guardar los eventos localmente sin conexión y enviarlos al recuperarla. | 3 | Por asignar | To Do |
-| UA-14 | Consultar y exportar las métricas del experimento | TS4-22 | Crear la vista `v_experiment_funnel` con conteos y porcentajes por variante y por plataforma. | 3 | Por asignar | To Do |
-| UA-14 |  | TS4-23 | Exportar los resultados a CSV sin identificadores personales. | 3 | Por asignar | To Do |
+<table>
+<thead>
+<tr><th>User Story Id</th><th>Title</th><th>Work-Item / Task Id</th><th>Title / Description</th><th>Estimation (Hours)</th><th>Assigned To</th><th>Status</th></tr>
+</thead>
+<tbody>
+<tr><td rowspan="4">UA-15</td><td rowspan="4">Ajustar plazo y cuota inicial en la ficha y simular con esos valores (web y móvil)</td><td>TS4-01</td><td>Agregar a la ficha web los controles de plazo y cuota inicial con recálculo instantáneo de la cuota y la aclaración de que es referencial (condición experimental).</td><td>4</td><td>Por asignar</td><td>To Do</td></tr>
+<tr><td>TS4-02</td><td>Agregar los mismos controles a la ficha de la aplicación móvil (Kotlin, Jetpack Compose).</td><td>4</td><td>Por asignar</td><td>To Do</td></tr>
+<tr><td>TS4-03</td><td>Implementar «Simular con estos valores» para abrir el simulador con el vehículo, el precio, el plazo y la cuota inicial cargados y editables, en web y móvil.</td><td>4</td><td>Por asignar</td><td>To Do</td></tr>
+<tr><td>TS4-04</td><td>Mantener la ficha actual para el grupo de control y registrar <code>fee_estimator_adjusted</code>, <code>simulate_clicked</code> y <code>simulation_started</code> con la plataforma y la variante.</td><td>3</td><td>Por asignar</td><td>To Do</td></tr>
+<tr><td>UA-17</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+<tr><td rowspan="4">UA-08</td><td rowspan="4">Registrar las acciones de la concesionaria sobre un vehículo</td><td>TS4-05</td><td>Permitir ajustar el precio desde las estadísticas del vehículo, con rechazo de valores fuera de rango.</td><td>4</td><td>Por asignar</td><td>To Do</td></tr>
+<tr><td>TS4-06</td><td>Implementar «Marcar como vendido» que retire el vehículo del catálogo público y calcule los días en patio.</td><td>4</td><td>Por asignar</td><td>To Do</td></tr>
+<tr><td>TS4-07</td><td>Registrar <code>dealer_price_changed</code> y <code>dealer_vehicle_marked_sold</code>.</td><td>2</td><td>Por asignar</td><td>To Do</td></tr>
+<tr><td>TS4-08</td><td>Pruebas de los escenarios de UA-08.</td><td>3</td><td>Por asignar</td><td>To Do</td></tr>
+<tr><td rowspan="4">UA-07</td><td rowspan="4">Recibir un resumen semanal de estadísticas por vehículo</td><td>TS4-09</td><td>Crear el corte semanal con vistas, simulaciones y clientes interesados por vehículo, e indicar «sin actividad».</td><td>5</td><td>Por asignar</td><td>To Do</td></tr>
+<tr><td>TS4-10</td><td>Diseñar la plantilla del correo y enviarla con Brevo; registrar <code>weekly_summary_sent</code>.</td><td>4</td><td>Por asignar</td><td>To Do</td></tr>
+<tr><td>TS4-11</td><td>Registrar el error de envío y permitir el reenvío.</td><td>3</td><td>Por asignar</td><td>To Do</td></tr>
+<tr><td>TS4-12</td><td>Registrar <code>vehicle_simulations_count</code> (corte semanal agregado).</td><td>2</td><td>Por asignar</td><td>To Do</td></tr>
+<tr><td rowspan="2">UA-09</td><td rowspan="2">Contactar a un cliente que simuló sobre un vehículo</td><td>TS4-13</td><td>Listar en el detalle de estadísticas solo a los clientes que consintieron compartir su contacto.</td><td>4</td><td>Por asignar</td><td>To Do</td></tr>
+<tr><td>TS4-14</td><td>Agregar el botón «Contactar» (correo, teléfono o WhatsApp) y registrar <code>dealer_lead_contacted</code>.</td><td>3</td><td>Por asignar</td><td>To Do</td></tr>
+<tr><td rowspan="4">UA-10</td><td rowspan="4">Gestionar el inventario con confirmaciones y mensajes claros</td><td>TS4-15</td><td>Mostrar mensajes de éxito visibles al publicar, consultar, editar y eliminar, y mantener la confirmación previa a la baja.</td><td>3</td><td>Por asignar</td><td>To Do</td></tr>
+<tr><td>TS4-16</td><td>Indicar el campo y el motivo cuando el backend o la validación rechazan una operación.</td><td>3</td><td>Por asignar</td><td>To Do</td></tr>
+<tr><td>TS4-17</td><td>Registrar <code>inventory_task_started</code>, <code>inventory_task_completed</code> y <code>inventory_task_error</code>.</td><td>3</td><td>Por asignar</td><td>To Do</td></tr>
+<tr><td>TS4-18</td><td>Preparar la hoja de verificación de las sesiones moderadas (tareas, asistencia, errores y tiempos).</td><td>2</td><td>Por asignar</td><td>To Do</td></tr>
+<tr><td rowspan="3">UA-13</td><td rowspan="3">Registrar eventos en la aplicación móvil</td><td>TS4-19</td><td>Crear la capa <code>EventTracker</code> en Kotlin que envíe los eventos al endpoint del backend.</td><td>4</td><td>Por asignar</td><td>To Do</td></tr>
+<tr><td>TS4-20</td><td>Registrar <code>app_opened</code>, <code>catalog_searched</code>, <code>vehicle_detail_viewed</code>, <code>simulate_clicked</code> y <code>simulation_saved</code> en la aplicación móvil.</td><td>4</td><td>Por asignar</td><td>To Do</td></tr>
+<tr><td>TS4-21</td><td>Guardar los eventos localmente sin conexión y enviarlos al recuperarla.</td><td>3</td><td>Por asignar</td><td>To Do</td></tr>
+<tr><td rowspan="2">UA-14</td><td rowspan="2">Consultar y exportar las métricas del experimento</td><td>TS4-22</td><td>Crear la vista <code>v_experiment_funnel</code> con conteos y porcentajes por variante y por plataforma.</td><td>3</td><td>Por asignar</td><td>To Do</td></tr>
+<tr><td>TS4-23</td><td>Exportar los resultados a CSV sin identificadores personales.</td><td>3</td><td>Por asignar</td><td>To Do</td></tr>
+</tbody>
+</table>
 
 <p>
 En total el Sprint 4 comprende 23 tareas y 77 horas estimadas, sin contar la historia UA-17. Las horas son
