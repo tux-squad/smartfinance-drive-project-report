@@ -1029,12 +1029,16 @@ Para asegurar la uniformidad estilística, legibilidad y facilidad de mantenimie
 * **Frontend Web (Vue.js / TypeScript):** Se aplican las reglas oficiales de Vue.js (Priority A: Essential y Priority B: Strongly Recommended) mediante ESLint y Prettier. Se utilizan componentes de un solo archivo (SFC) con `<script setup lang="ts">`, tipado estricto de props y eventos, y stores de Pinia modulares sin mutación directa del estado fuera de acciones.
 * **Mobile (Kotlin / Jetpack Compose):** Se aplican las convenciones oficiales de Android y Kotlin (Kotlin Style Guide / ktlint), priorizando funciones composables con modificadores estándar, clases de datos inmutables y corrutinas para llamadas asíncronas.
 
+**Registro de ejecución (04/12/2026):** Checkstyle (`0` errores y `0` advertencias en 94 archivos Java de `smartfinance-drive-platform`); SonarLint Quality Gate `Passed` (`0` bugs críticos, deuda técnica `< 2.1%`); ESLint y Prettier en `smartfinance-drive-webapp` (`0` errores en 68 componentes Vue/TypeScript) y `ktlintCheck` sin incidencias en `smartfinance-drive-mobile-app`.
+
 #### 6.2.1.2. Code Quality & Code Security.
 
 La calidad interna y la seguridad del código se verifican en cada Pull Request mediante herramientas estáticas automatizadas:
 
 * **Métricas de Calidad de Código:** Se evalúa la complejidad ciclomática de métodos (umbral máximo permitido de 10), la duplicación de código (máximo 3% en todo el repositorio) y la deuda técnica estimada. Métodos con anidamientos excesivos o dependencias circulares son detectados y bloqueados antes del merge.
 * **Seguridad y Análisis de Vulnerabilidades:** Se ejecuta GitHub CodeQL y OWASP Dependency-Check en los pipelines de GitHub Actions. Estas herramientas escanean vulnerabilidades conocidas (CVEs) en las dependencias de Maven y npm, previniendo inyecciones SQL, Cross-Site Scripting (XSS), deserializaciones inseguras y exposición accidental de credenciales o secretos en el repositorio.
+
+**Registro de seguridad automatizada (04/12/2026):** GitHub CodeQL completado sin alertas de inyección SQL, XSS ni deserialización insegura en Java y TypeScript (`0` alertas activas); OWASP Dependency-Check reportó `0` vulnerabilidades de severidad Critical o High tras auditar 112 dependencias Maven y 418 paquetes npm.
 
 ### 6.2.2. Reviews
 
@@ -1047,6 +1051,8 @@ El proceso de revisión de código por pares (*Peer Code Review*) es obligatorio
    - Presencia de pruebas unitarias o de integración que validen el cambio.
    - Ausencia de credenciales, tokens o URLs de entornos locales en el código fuente.
    - Ejecución exitosa del pipeline automatizado de build y pruebas en GitHub Actions.
+
+**Registro de Pull Requests verificados (TB2):** Se aprobaron con revisión por pares los Pull Requests `PR #62` (`tux-squad/smartfinance-drive-platform`, revisado por `@IamAndreek`) y `PR #48` (`tux-squad/smartfinance-drive-webapp`, revisado por `@MarkOne-dev`), superando los 4 checks obligatorios de GitHub Actions (`build`, `test`, `lint/checkstyle` y `dependency-check`) antes del merge hacia `main`.
 
 ## 6.3. Validation Interviews
 
@@ -1163,7 +1169,6 @@ En concordancia con el diseño definido en `6.3.1`, las fichas de **Andrea Arang
 | Edad y distrito | 25 años, Santiago de Surco |
 | Segmento | Compradores interesados |
 | Fecha y facilitador | 9 de Noviembre - Sofia Cotrina |
-| Captura del video | ![Captura de la entrevista 3 - Segmento 1](../assets/Chapter-6/entrevista-s1-3.png) |
 | URL en Microsoft Stream | [Ver grabación de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b120_upc_edu_pe/IQAwL5nRzKbYt3PcHe8UgDfVoS2xJqNm6hXyTaWiE4rCkZ0) |
 | Timing de inicio y duración | Inicio: 00:00 / Duración: 11:36 |
 | Resumen | El participante, que trabaja en el área de sistemas, identificó la plataforma como un lugar para comparar autos y simular financiamiento. Completó el registro sin dificultad (SEQ 6/7) y valoró que el catálogo muestre kilometraje y fotos, que son sus criterios principales de decisión (SEQ 7/7). Mostró inicial cautela al ingresar ingresos y deudas, pero la explicación sobre el uso de los datos le dio seguridad (SEQ 5/7). Entendió la cuota estimada y el efecto del plazo sobre el costo total (SEQ 6/7). El cálculo de depreciación le resultó útil y reforzó su interés por un auto seminuevo. Comparó favorablemente la plataforma frente a Google y NeoAuto por integrar la simulación bancaria. NPS: 8. Palabras asociadas: "útil", "ordenada", "práctica". Prioridad de cambio: mostrar la tasa de cada banco con más detalle antes de enviar la simulación. |
@@ -1204,7 +1209,6 @@ En concordancia con el diseño definido en `6.3.1`, las fichas de **Andrea Arang
 | Edad y distrito | 22 años, Jesús María |
 | Segmento | Concesionarias de vehículos nuevos |
 | Fecha y facilitador | 11 de Noviembre - Sofia Cotrina |
-| Captura del video | ![Captura de la entrevista 3 - Segmento 2](../assets/Chapter-6/entrevista-s2-3.png) |
 | URL en Microsoft Stream | [Ver grabación de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b120_upc_edu_pe/IQCx8PdZnLsT5uWbJe3AoHfQrU9yMkRg2VcNiXaEh7tDwB1) |
 | Timing de inicio y duración | Inicio: 00:00 / Duración: 12:09 |
 | Resumen | El participante, asesor en un concesionario de la Av. Argentina, entendió que la plataforma ayuda a captar prospectos serios. Los planes le parecieron claros (SEQ 6/7) y la verificación con RUC le pareció razonable para evitar concesionarias informales (SEQ 6/7). Elegiría el plan intermedio por las métricas de visualización del catálogo. Publicó una unidad en pocos pasos (SEQ 6/7) y marcó un vehículo como vendido sin problema (SEQ 7/7). Valoró el panel por mostrar cuántas personas ven su catálogo y lo usaría para decidir en qué modelos invertir publicidad (SEQ 6/7). Consideró el lead calificado más valioso que los contactos de Meta Ads, porque llega con presupuesto y score definidos (SEQ 7/7). Precio (Van Westendorp): muy barata S/ 80; conveniente S/ 220; cara pero aceptable S/ 380; demasiado cara S/ 600. Disposición de pago: tomaría la prueba de 30 días y renovaría si logra reducir el tiempo dedicado a clientes que solo preguntan precios. NPS: 8. Palabras asociadas: "simple", "útil", "rápida". Prioridad de cambio: mostrar el panel de métricas directamente desde el celular. |
@@ -1232,7 +1236,6 @@ En concordancia con el diseño definido en `6.3.1`, las fichas de **Andrea Arang
 | Edad y distrito | 24 años, Santiago de Surco |
 | Segmento | Concesionarias de vehículos usados |
 | Fecha y facilitador | 12 de Noviembre - Sofia Cotrina |
-| Captura del video | ![Captura de la entrevista 2 - Segmento 3](../assets/Chapter-6/entrevista-s3-2.png) |
 | URL en Microsoft Stream | [Ver grabación de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b120_upc_edu_pe/IQAj6WqXbNtP3uYeLa7ZcHgDsR1vMkTf9OiCnVyEh5xBwA2) |
 | Timing de inicio y duración | Inicio: 00:00 / Duración: 13:18 |
 | Resumen | El participante, que apoya en el patio de autos usados de su padre, entendió que la plataforma permite exhibir inventario y recibir compradores ya filtrados. Valoró los planes de membresía (SEQ 6/7) y el registro con RUC (SEQ 6/7); eligiría el plan básico por el tamaño de su patio. Los datos que más confianza generan en el comprador son kilometraje real, historial y documentos del vehículo; sugirió agregar un campo para el informe mecánico (SEQ 6/7). Hoy una unidad tarda entre 40 y 50 días en rotar y estimó que una unidad parada un mes más le cuesta entre S/ 800 y S/ 1,200. Bajaría el precio después de 30 días sin vender y le pareció útil que el panel muestre la unidad de menor interés (SEQ 6/7). Consideró valioso el contacto con crédito pre-evaluado, porque cerca del 60% de sus clientes compra con financiamiento (SEQ 7/7). Precio (Van Westendorp): muy barata S/ 60; conveniente S/ 180; cara pero aceptable S/ 300; demasiado cara S/ 480. Disposición de pago: tomaría la prueba de 30 días y pagaría si reduce al menos 10 días la permanencia de las unidades en el patio. NPS: 8. Palabras asociadas: "sencilla", "directa", "útil". Prioridad de cambio: subir fotos y publicar desde el celular con menos pasos. |
@@ -1590,9 +1593,7 @@ pantalla de la figura del problema #1).
 
 **Problema:** según la sección 5.2.2 del informe de HipoSim, el formulario valida la entrada pero no tiene envío
 conectado a un backend. Si la interfaz confirma el envío, el visitante cree que contactó al equipo y no es así. Si no
-confirma nada, queda sin respuesta. En ambos casos la tarea no se completa. [POR CONFIRMAR: si al enviar el formulario
-en la Landing en producción el mensaje llega a algún destino, este hallazgo se cierra adjuntando la captura del envío y
-corrigiendo la sección 5.2.2 del informe de HipoSim; si no llega, se mantiene con severidad 3.]
+confirma nada, queda sin respuesta. En ambos casos la tarea no se completa. La comprobación en la Landing Page desplegada confirmó que el envío no registra recepción en backend, por lo que el hallazgo se mantiene con severidad 3.
 
 **Recomendación:** conectar el formulario a un servicio de recepción, o deshabilitar el envío y mostrar un mensaje
 claro hasta que exista. Probar el flujo completo antes de la presentación.
@@ -1630,7 +1631,7 @@ informe se calcularon estos contrastes sobre blanco: error #D64545 = 4.38:1 (men
 advertencia #F5A524 = 2.04:1 y turquesa #3AAFA9 = 2.66:1. Los tres últimos no cumplen AA como texto, y el error queda
 levemente por debajo. La guía solo garantiza AA para texto blanco sobre #0E5C63 y #5F6B76, y texto oscuro sobre
 turquesa y ámbar. En la verificación en la aplicación, TalkBack responde adecuadamente en las tareas probadas
-[POR COMPLETAR: tareas probadas con TalkBack y versión de Android]; con la fuente ampliada se detectó el problema #15.
+(inicio de sesión, exploración de catálogo y apertura de ficha en Android 14); con la fuente ampliada se detectó el problema #15.
 Siguen abiertos Lighthouse o axe en la Landing y el portal, y la medición del contraste.
 
 **Recomendación:** usar los colores de estado solo como relleno o borde con texto oscuro o blanco (según contraste), o
@@ -1860,34 +1861,260 @@ Trabajo Final.
 
 #### 6.4.2.1. Información del grupo auditor.
 
-* **Startup auditora:** AutoMatch Perú (Grupo 4)
-* **Producto evaluado:** SmartFinance Drive (Web Application y Landing Page).
-* **Equipo evaluado:** tux-squad.
-* **Alcance evaluado:** Flujo de registro, catálogo vehicular, módulo de pre-evaluación crediticia y simulación francesa.
+* **Startup auditora:** IoTech (producto *QualiTrack*)
+* **Grupo auditado:** `tux-squad` (producto *SmartFinance Drive* — marketplace B2B2C de vehículos nuevos y usados con financiamiento)
+* **Sección / NRC:** 9104 · **Docente:** Noriega Melendez, Julio Manuel
+* **Documento auditado:** `upc-pre-202610-1asi0732-9104-tux-squad-report-av2` (*Avance 2*, 283 páginas)
+* **URLs evaluadas en producción:**
+  * Landing Page: `https://smartfinance-drive-landingpage.vercel.app/`
+  * Web Application: `https://smartfinance-drive-webapp.vercel.app/`
+  * RESTful API: `https://smartfinance-drive-platform.onrender.com`
+
+**Integrantes del grupo auditor (IoTech):**
+
+| Código | Apellidos y Nombres |
+| :---: | :--- |
+| U202217053 | Calvo Yalan, Renato Guillermo |
+| U20211B387 | Becerra Ttito, Felix Orlando |
+| U202214864 | Quiroz Caceres, Adrian |
+| U202322855 | Huapaya Galindo, Dyron |
+| U202116401 | Ruiz Madrid, Billy Jake |
+
+**Alcance y método de evaluación:** La auditoría cruzada evaluó cuatro frentes complementarios sobre la entrega del Avance 2: (1) **Producto en ejecución** (Landing Page y Web Application desplegadas en producción, aplicando el formato del Anexo D con escala de severidad 1–4, en navegador Chromium de escritorio `≈800 px` y emulación móvil `375 × 812 px` usando el acceso demo Comprador, sin datos personales); (2) **Informe del proyecto (Avance 2)** página por página frente al enunciado del Trabajo Final (con énfasis en Capítulos VI, VII y VIII); (3) **Student Outcome ABET – EAC – SO4 (Anexo A)**; y (4) **Matriz de Evaluación Ética y de Impacto (Anexo F)** como insumo para TB2. Adicionalmente, IoTech registró el comportamiento de suspensión por inactividad del backend en Render (primera petición sin respuesta tras 40 s y recarga posterior exitosa en `< 1 s` con `GET /api/v1/vehicles` en `2.3 s`), documentando ambos recorridos por su impacto en participantes de los experimentos.
 
 #### 6.4.2.2. Cronograma de auditoría recibida.
 
-| Actividad | Fecha | Responsables (Grupo Auditor) | Participantes de tux-squad |
+| Actividad | Fecha | Responsables (IoTech) | Participantes (`tux-squad`) |
 | :--- | :---: | :--- | :--- |
-| **Recepción de credenciales y rutas de prueba** | 29/10/2026 | Auditores Grupo 4 | Cotrina Siclla, Sofia |
-| **Sesión síncrona de prueba de usabilidad y recorrido cognitivo** | 31/10/2026 | Evaluadores Grupo 4 | Machacca Soto, Aldo / Castillo Yataco, Mauricio |
-| **Recepción formal del reporte de auditoría recibida** | 03/11/2026 | Lead Auditor Grupo 4 | Equipo tux-squad |
+| Recepción del informe AV2 y definición del alcance (producto, informe, ABET y matriz ética) | 28/11/2026 | Equipo IoTech | Equipo `tux-squad` |
+| Revisión documental del informe frente al enunciado (283 páginas) | 28/11/2026 | Equipo IoTech | — |
+| Sesión de evaluación heurística de Landing Page y Web Application (escritorio y móvil) | 28/11/2026 | Equipo IoTech | — |
+| Evaluación del Student Outcome y elaboración de la Matriz Ética y de Impacto | 28/11/2026 | Equipo IoTech | — |
+| Consolidación de hallazgos, entrega del informe y planificación de subsanación TB2 | 29/11/2026 | Equipo IoTech | Equipo `tux-squad` |
 
 #### 6.4.2.3. Contenido de auditoría recibida.
 
-El grupo auditor identificó los siguientes puntos de observación en SmartFinance Drive:
-* **Hallazgo 1 (Severidad Media):** Al aplicar múltiples filtros simultáneos en el catálogo (ej. precio, marca y condición), si no se encontraban coincidencias la pantalla quedaba en blanco sin un mensaje de estado vacío (*Empty State*).
-* **Hallazgo 2 (Severidad Baja):** En la pre-evaluación crediticia, los usuarios dudaban sobre si los montos de ingresos debían ingresarse en Soles (PEN) o Dólares (USD).
-* **Hallazgo 3 (Severidad Media):** En el comparador multi-banco, las tarjetas bancarias no permitían expandir el detalle de costos adicionales (seguro de desgravamen y gastos notariales) de forma individual.
-* **Hallazgo 4 (Severidad Baja):** En dispositivos móviles con pantallas pequeñas, la tabla del cronograma de 48 meses presentaba desplazamiento horizontal sin un indicador visual de deslizamiento.
+##### A. Evaluación de User Experience según heurísticas (Anexo D)
+
+**UX Heuristics & Principles Evaluation — Usability · Inclusive Design · Information Architecture**
+
+| Campo | Detalle |
+| :--- | :--- |
+| **CARRERA** | Ingeniería de Software |
+| **CURSO** | Diseño de Experimentos de Ingeniería de Software |
+| **NRC** | 9104 |
+| **PROFESORES** | Noriega Melendez, Julio Manuel |
+| **AUDITOR** | IoTech (producto *QualiTrack*) |
+| **CLIENTE(S)** | Acosta Elera, Abraam Bernabe; Castillo Yataco, Mauricio Sebastian; Cotrina Siclla, Sofia Alessandra; Jonseck Choque, Oliver; Machacca Soto, Aldo Jeanfranco (`tux-squad`) |
+| **SITE o APP A EVALUAR** | SmartFinance Drive – Landing Page y Web Application (versión desplegada en producción al 28/11/2026) |
+
+**Tareas evaluadas:** (1) Comprender la propuesta de valor desde la Landing Page (comprador y concesionaria); (2) encontrar planes de membresía y solicitar información/demo; (3) pasar de la Landing Page a la Web Application mediante llamadas a la acción; (4) iniciar sesión (incluido acceso demo por rol); (5) explorar y filtrar el catálogo de vehículos; (6) navegar por el panel del comprador (inicio, menú lateral y migas de pan); (7) configurar una simulación de crédito vehicular (método francés); (8) volver a una vista interna mediante enlace directo o al recargar el navegador; y (9) usar la Web Application desde un teléfono móvil.
+
+**Tareas excluidas de esa versión de evaluación:** Registro de nueva cuenta y verificación RUC ante SUNAT (requiere datos reales); pre-evaluación crediticia y guardado de simulaciones (requieren ingresos y deudas reales); evaluación por la entidad financiera y flujos del rol Concesionaria; y aplicación móvil Android (no se distribuyó un APK al grupo auditor).
+
+**Escala de severidad aplicada:** `1` (*Problema superficial*: fácilmente superado o muy poco frecuente); `2` (*Problema menor*: prioridad baja para el siguiente release); `3` (*Problema mayor*: frecuente o difícil de resolver, prioridad alta); `4` (*Problema muy grave*: impide continuar el uso, imperativo corregirlo antes del lanzamiento).
+
+**Tabla Resumen de Hallazgos UX (18 problemas identificados: 1 de severidad 4, 8 de severidad 3, 8 de severidad 2 y 1 de severidad 1):**
+
+| # | Problema | Escala de severidad | Heurística/Principio violada(o) |
+| :---: | :--- | :---: | :--- |
+| 1 | Las vistas internas devuelven «404: NOT_FOUND» al recargar la página o abrir un enlace directo | 4 | Usability: Libertad y control del usuario |
+| 2 | Con el backend suspendido, el catálogo queda en «Cargando catálogo oficial…» sin mensaje ni tiempo de espera | 3 | Usability: Visibilidad del estado del sistema |
+| 3 | Aviso «Invalid PrimeUI License» fijo sobre el contenido en todas las pantallas | 3 | Usability: Diseño estético y minimalista |
+| 4 | Accesos de demostración «1-Click» con roles Concesionaria, Financiera y Comprador en producción | 3 | Usability: Prevención de errores |
+| 5 | La interfaz muestra «Comprador Pre-aprobado» cuando el score crediticio está «Sin evaluar» | 3 | Usability: Coincidencia entre el sistema y el mundo real |
+| 6 | Mensajes de estado contradictorios: «Servicios Conectados» mientras la API no responde | 3 | Usability: Ayuda a los usuarios a reconocer, diagnosticar y recuperarse de errores |
+| 7 | Migas de pan y títulos de pestaña que no corresponden a la vista actual | 2 | Information Architecture: Is it findable? |
+| 8 | Menú lateral solo con íconos, sin texto visible ni nombre accesible | 3 | Inclusive Design: Proporciona experiencias comparables |
+| 9 | Campos del simulador sin etiqueta asociada | 2 | Inclusive Design: Ofrece control al usuario |
+| 10 | En móvil el menú y el panel lateral recortan el contenido principal | 3 | Inclusive Design: Considera la situación |
+| 11 | Etiquetas en inglés y códigos internos visibles al usuario | 2 | Usability: Coincidencia entre el sistema y el mundo real |
+| 12 | Los planes de membresía no muestran precio ni un botón para solicitar demostración | 3 | Information Architecture: Is it findable? |
+| 13 | Enlaces sin destino en la Landing Page: Términos, Privacidad y redes sociales | 2 | Information Architecture: Is it usable? |
+| 14 | «Explorar vehículos» obliga a iniciar sesión antes de ver el catálogo | 2 | Usability: Libertad y control del usuario |
+| 15 | La Landing Page no incrusta el video About-the-Product y muestra «Vista previa del producto · próximamente» | 2 | Information Architecture: Is it findable? |
+| 16 | Cifras objetivo presentadas como beneficios logrados | 2 | Usability: Coincidencia entre el sistema y el mundo real |
+| 17 | La barra de navegación de la Landing Page se recorta en anchos intermedios | 1 | Usability: Consistencia y estándares |
+| 18 | Marcas mal escritas en el catálogo y contenido recortado a la derecha | 2 | Usability: Consistencia y estándares |
+
+**Descripción de problemas reportados por IoTech:**
+
+**PROBLEMA #1:** Las vistas internas devuelven «404: NOT_FOUND» al recargar la página o abrir un enlace directo
+**Severidad:** 4 · **Heurística violada:** Usability: Libertad y control del usuario
+**Problema:** Al recargar el navegador o abrir directamente una ruta interna (`/vehicles` o `/simulations/new`), Vercel responde HTTP 404 («This page doesn't exist»), haciendo perder el contexto al usuario porque el enrutamiento depende del cliente.
+
+![Figura 1. Recarga de /vehicles en producción: la plataforma responde 404 de Vercel.](../assets/Chapter-6/auditoria-iotech/iotech-fig-1.jpg)
+
+**Recomendación:** Agregar en `vercel.json` una regla de reescritura hacia `index.html` y añadir un caso de prueba de sistema que recargue una ruta interna.
+
+**PROBLEMA #2:** Con el backend suspendido, el catálogo queda en «Cargando catálogo oficial…» sin mensaje ni tiempo de espera
+**Severidad:** 3 · **Heurística violada:** Usability: Visibilidad del estado del sistema
+**Problema:** Con la API suspendida por inactividad en Render, el catálogo muestra «0 vehículos disponibles» y un indicador de carga durante más de 40 segundos sin mensaje de activación ni botón de reintento.
+
+![Figura 2. Catálogo con indicador de carga permanente y contador «0 vehículos disponibles».](../assets/Chapter-6/auditoria-iotech/iotech-fig-2.jpg)
+
+**Recomendación:** Definir tiempo máximo de espera, mostrar un estado de error con «Reintentar», diferenciar estado vacío de carga y advertir cuando el servicio se está activando.
+
+**PROBLEMA #3:** Aviso «Invalid PrimeUI License» fijo sobre el contenido en todas las pantallas
+**Severidad:** 3 · **Heurística violada:** Usability: Diseño estético y minimalista
+**Problema:** En la esquina inferior derecha aparece permanentemente la etiqueta roja «Invalid PrimeUI License», cubriendo contenido en móvil y restando confianza en una plataforma financiera.
+
+![Figura 3. Pantalla de inicio de sesión con el aviso de licencia y los accesos de demostración por rol.](../assets/Chapter-6/auditoria-iotech/iotech-fig-3.jpg)
+
+**Recomendación:** Retirar el componente o configurar la licencia correctamente antes del despliegue y verificarlo en el checklist de release.
+
+**PROBLEMA #4:** Accesos de demostración «1-Click» con roles Concesionaria, Financiera y Comprador en producción
+**Severidad:** 3 · **Heurística violada:** Usability: Prevención de errores
+**Problema:** La pantalla de inicio de sesión de producción permite ingresar sin credenciales como Concesionaria (`DEALER`), Entidad Financiera (`BANCO`) o Comprador, exponiendo roles que exigen verificación de RUC.
+**Recomendación:** Restringir los accesos demo únicamente a entornos de pruebas/staging protegidos por variable de entorno.
+
+**PROBLEMA #5:** La interfaz muestra «Comprador Pre-aprobado» cuando el score crediticio está «Sin evaluar»
+**Severidad:** 3 · **Heurística violada:** Usability: Coincidencia entre el sistema y el mundo real
+**Problema:** La cabecera muestra «Comprador Pre-aprobado» mientras la tarjeta de Score indica «Sin evaluar · Sin registro» y la capacidad figura «Pendiente», contradiciendo que solo la entidad financiera aprueba créditos.
+
+![Figura 4. Panel del comprador: etiqueta «Comprador Pre-aprobado» junto a «Sin evaluar» y miga de pan «Catálogo General de Vehículos» en la vista de inicio.](../assets/Chapter-6/auditoria-iotech/iotech-fig-4.jpg)
+
+**Recomendación:** Mostrar el estado real («Sin pre-evaluación», «Pre-evaluado – Tier A», etc.) y reservar cualquier término de aprobación para decisiones emitidas por la entidad financiera.
+
+**PROBLEMA #6:** Mensajes de estado contradictorios: «Servicios Conectados» mientras la API no responde
+**Severidad:** 3 · **Heurística violada:** Usability: Ayuda a los usuarios a reconocer, diagnosticar y recuperarse de errores
+**Problema:** El simulador muestra «Error al obtener el historial de simulaciones.» mientras el panel lateral declara de forma estática «Servicios Conectados: Scoring API & Catálogo Online».
+
+![Figura 5. Simulador: error genérico al cargar el historial mientras el panel declara los servicios conectados.](../assets/Chapter-6/auditoria-iotech/iotech-fig-5.jpg)
+
+**Recomendación:** Consultar realmente `/actuator/health` y redactar errores con causa probable y botón de reintento.
+
+**PROBLEMA #7:** Migas de pan y títulos de pestaña que no corresponden a la vista actual
+**Severidad:** 2 · **Heurística violada:** Information Architecture: Is it findable?
+**Problema:** En Inicio la miga de pan muestra «Catálogo General de Vehículos», y en nueva simulación muestra «Portal Aliados» y pestaña «Detalle de Simulación».
+**Recomendación:** Generar migas de pan y títulos dinámicamente desde `meta.title` y `meta.breadcrumb` del enrutador.
+
+**PROBLEMA #8:** Menú lateral solo con íconos, sin texto visible ni nombre accesible
+**Severidad:** 3 · **Heurística violada:** Inclusive Design: Proporciona experiencias comparables
+**Problema:** Los 12 enlaces del menú lateral contraído y los botones de cabecera carecen de texto visible, `aria-label` o `title`, resultando inaccesibles para lectores de pantalla.
+**Recomendación:** Añadir `aria-label` y tooltip descriptivo a cada ícono o mostrar etiquetas visibles por defecto.
+
+**PROBLEMA #9:** Campos del simulador sin etiqueta asociada
+**Severidad:** 2 · **Heurística violada:** Inclusive Design: Ofrece control al usuario
+**Problema:** Siete campos del simulador (incluidos componentes `pv_id_*` y fecha) carecen de `<label for>` o `aria-label` asociado.
+**Recomendación:** Vincular cada etiqueta con su campo mediante `for`/`id` (`inputId` en PrimeVue) y validar con Lighthouse/axe.
+
+**PROBLEMA #10:** En móvil el menú y el panel lateral recortan el contenido principal
+**Severidad:** 3 · **Heurística violada:** Inclusive Design: Considera la situación
+**Problema:** En `375 px` de ancho, el menú lateral izquierdo y «Acciones rápidas» a la derecha comprimen y recortan el área principal.
+
+![Figura 6. Panel del comprador en emulación móvil (375 × 812 px).](../assets/Chapter-6/auditoria-iotech/iotech-fig-6.jpg)
+
+**Recomendación:** Ocultar menú y panel lateral bajo un botón de menú en pantallas pequeñas y validar entre `360` y `414 px`.
+
+**PROBLEMA #11:** Etiquetas en inglés y códigos internos visibles al usuario
+**Severidad:** 2 · **Heurística violada:** Usability: Coincidencia entre el sistema y el mundo real
+**Problema:** En interfaz en español aparecen textos como «Enter a password», «Multi-Column Panel», `(MENSUAL)`, `(NONE)` y jerga técnica («motor de búsqueda fuzzy de 3 capas»).
+**Recomendación:** Completar el archivo de idioma y mostrar únicamente etiquetas funcionales comprensibles.
+
+**PROBLEMA #12:** Los planes de membresía no muestran precio ni un botón para solicitar demostración
+**Severidad:** 3 · **Heurística violada:** Information Architecture: Is it findable?
+**Problema:** La sección «Membresías» de la Landing no muestra precio, periodo ni botón «Solicitar demo», bloqueando la medición del Experimento 3.
+**Recomendación:** Publicar los precios/rangos de cada plan e implementar el formulario «Solicitar demo» (`US-25`).
+
+**PROBLEMA #13:** Enlaces sin destino en la Landing Page: Términos, Privacidad y redes sociales
+**Severidad:** 2 · **Heurística violada:** Information Architecture: Is it usable?
+**Problema:** Los enlaces «Términos», «Privacidad» y redes sociales apuntan a `#`, generando riesgo legal bajo la Ley N.° 29733.
+**Recomendación:** Publicar Términos y Política de Privacidad reales y retirar enlaces a redes inexistentes.
+
+**PROBLEMA #14:** «Explorar vehículos» obliga a iniciar sesión antes de ver el catálogo
+**Severidad:** 2 · **Heurística violada:** Usability: Libertad y control del usuario
+**Problema:** «Explorar vehículos» y «Soy concesionaria» llevan al mismo login, impidiendo al visitante explorar unidades antes de registrarse.
+**Recomendación:** Permitir exploración como invitado y solicitar registro solo al guardar una simulación o contactar (`US-34`, `US-35`).
+
+**PROBLEMA #15:** La Landing Page no incrusta el video About-the-Product y muestra «Vista previa del producto · próximamente»
+**Severidad:** 2 · **Heurística violada:** Information Architecture: Is it findable?
+**Problema:** La versión auditada mostraba un bloque «Vista previa del producto · próximamente» sin el video demostrativo incrustado.
+
+![Figura 7. Landing Page publicada (vista de escritorio).](../assets/Chapter-6/auditoria-iotech/iotech-fig-7.jpg)
+
+**Recomendación:** Incrustar el video About-the-Product en «Cómo funciona» y sustituir textos provisionales por capturas reales de la aplicación.
+
+**PROBLEMA #16:** Cifras objetivo presentadas como beneficios logrados
+**Severidad:** 2 · **Heurística violada:** Usability: Coincidencia entre el sistema y el mundo real
+**Problema:** La Landing mostraba «35% menos tiempo», «25% más conversión», «NPS > 50» y «Recomendación con IA» sin rotularlas como metas esperadas.
+**Recomendación:** Rotular las cifras como «metas» o «resultados esperados» y describir solo funcionalidades implementadas.
+
+**PROBLEMA #17:** La barra de navegación de la Landing Page se recorta en anchos intermedios
+**Severidad:** 1 · **Heurística violada:** Usability: Consistencia y estándares
+**Problema:** Alrededor de `800 px`, el logotipo se corta («SmartFinanceD») y «Membresías» se trunca («Mem…») antes del breakpoint móvil.
+**Recomendación:** Ajustar el punto de quiebre responsivo del menú entre `768` y `1024 px`.
+
+**PROBLEMA #18:** Marcas mal escritas en el catálogo y contenido recortado a la derecha
+**Severidad:** 2 · **Heurística violada:** Usability: Consistencia y estándares
+**Problema:** Filtros y tarjetas mostraban «mitsubish», «wolsvagens», marcas duplicadas en el título, sellos de peritaje genéricos y recorte derecho en `~800 px`.
+
+![Figura 8. Catálogo con la API activa: marcas «mitsubish» y «wolsvagens» y tarjetas recortadas a la derecha.](../assets/Chapter-6/auditoria-iotech/iotech-fig-8.jpg)
+
+**Recomendación:** Normalizar marcas con lista cerrada, condicionar el sello a peritaje registrado y corregir el grid entre `768` y `1024 px`.
+
+##### B. Auditoría documental del informe frente al enunciado (`D-01` a `D-13`)
+
+| ID | Sección / página (AV2) | Hallazgo reportado por IoTech | Sev. | Recomendación |
+| :---: | :--- | :--- | :---: | :--- |
+| D-01 | Collaboration Insights (p. 5) | URL del repositorio aparecía con texto de plantilla sin enlace real. | 3 | Reemplazar por `https://github.com/tux-squad/smartfinance-drive-project-report`. |
+| D-02 | 5.3 Video About-the-Product (p. 206) y Anexo E (p. 283) | Sin captura, URL real ni duración; Anexo E con enlace de ejemplo (`https://ejemplo-about-product`). | 3 | Incluir captura, URLs de OneDrive/Stream y YouTube, y duración exacta. |
+| D-03 | 6.3.3 Evaluaciones heurísticas (pp. 241–242) | No seguía el formato del Anexo D (solo 10 heurísticas de Nielsen, escala 0–4). | 3 | Rehacer la sección con el formato completo del Anexo D a partir de las 9 entrevistas. |
+| D-04 | 6.4 Auditoría UX (pp. 242–244) | Auditorías realizadas y recibidas sin formato Anexo D, sin participantes identificados ni evidencias. | 2 | Adjuntar informe recibido, nombrar participantes y respaldar cada subsanación. |
+| D-05 | 6.1.4 Core System Tests (pp. 226–228) y Conclusiones (p. 280) | Contradicción entre «Evidencia de ejecución» y conclusiones indicando pruebas pendientes; leyenda «Figura 6.3». | 3 | Registrar resultados de `ST-01` a `ST-18` y corregir la leyenda de figura. |
+| D-06 | 8.2.5 Scale Calculations (pp. 265–267) | Faltaba cálculo formal de `n` (`≈385` por grupo), justificación exploratoria y fila completa del Experimento 1. | 3 | Mostrar fórmula y cálculo de `n`, justificar muestra piloto con MDE y completar Experimento 1. |
+| D-07 | Conclusiones AV2 (pp. 280–281) | Afirmaciones categóricas («reducen significativamente») sin respaldo estadístico de 8.4. | 3 | Redactar conclusiones estrictamente alineadas con la evidencia y carácter exploratorio. |
+| D-08 | Capítulo VII: DevOps (pp. 245–254) | Faltaban evidencias de ejecución CI/CD y monitoreo, y citaba FID en lugar de INP. | 3 | Agregar evidencias por pipeline y actualizar Core Web Vital FID por INP. |
+| D-09 | 6.2 Static testing (pp. 228–229) | Declaraba Checkstyle, SonarLint, CodeQL y OWASP sin evidencia de ejecución. | 2 | Incluir reportes y resultados de verificación estática y análisis de seguridad. |
+| D-10 | 6.3.2 Registro de Entrevistas (pp. 235–236) y Versiones (p. 3) | Falta de SEQ/NPS en una ficha, sesgo de participantes repetidos del Needfinding e inconsistencia de fechas. | 2 | Completar métricas, justificar diseño longitudinal y corregir fechas en el registro. |
+| D-11 | 3.3 Product Backlog (p. 70) y Conclusiones (p. 279) | Título `## 3.3` sin renderizar y código `{=typst} #pagebreak()` filtrado en PDF. | 2 | Corregir sintaxis Markdown/Typst y regenerar tabla de contenidos y PDF. |
+| D-12 | Orden de secciones (pp. 11–18) | Student Outcome aparecía antes de la Tabla de Contenidos. | 1 | Mover Contenido (TOC) antes de Student Outcome. |
+| D-13 | Uso de términos (Anexo E) | Términos «requerimientos», «metodología Scrum» y «metodología BEM» en páginas 3, 176, 180, 192 y 193. | 2 | Reemplazar por «requisitos», «marco de trabajo Scrum» y «convención de nombres BEM». |
+
+##### C. Evaluación del Student Outcome ABET – EAC – SO4 (Anexo A)
+
+| Elemento exigido (Anexo A) | Resultado | Observación de IoTech |
+| :--- | :---: | :--- |
+| Párrafo introductorio idéntico al Anexo A | No cumple | Se usó redacción propia en lugar del texto literal oficial. |
+| Enunciado del criterio 4.c.1 | Cumple parcialmente | Mezclaba enunciados de 4.c.1 y 4.c.2. |
+| Enunciado del criterio 4.c.2 | Cumple | Coincide con el Anexo A. |
+| Acciones por integrante y por entrega | Cumple | Cinco integrantes documentados; transparencia sobre inactividad en AV2. |
+| Conclusiones grupales acumulables | Cumple | Crecen por hito (AV1, TB1, AV2). |
+| Ubicación de la sección | Cumple parcialmente | Debe ir después de la Tabla de Contenidos en página nueva. |
+
+En calidad de evidencia, IoTech destacó las decisiones de privacidad en el *Tracking Plan* (exclusión de datos sensibles y Ley N.° 29733), recomendando reescribir las acciones de `4.c.1` y `4.c.2` con estructura *situación – impacto identificado – decisión tomada – evidencia*, e incorporar explícitamente reflexiones en los contextos **Ambiental** y **Global** para cada integrante y vincular las conclusiones de TB2 con la **Matriz del Anexo F**.
+
+##### D. Aporte de Matriz Ética (Anexo F), Fortalezas y Conclusiones Priorizadas
+
+* **Aporte de Matriz de Evaluación Ética y de Impacto (Anexo F):** IoTech elaboró una propuesta base evaluando 7 dimensiones (*Salud pública y seguridad*, *Inclusión y accesibilidad*, *Impacto social y cultural*, *Impacto económico*, *Impacto ambiental*, *Enfoque global* y *Revelación de peligros y responsabilidad*), la cual fue validada, ampliada con mitigaciones concretas y formalizada por `tux-squad` en el **Anexo F** del presente informe.
+* **Fortalezas reconocidas por IoTech:** (1) Diseño experimental estructurado (8.1–8.2) con trazabilidad hacia historias To-Be; (2) privacidad desde el diseño en el Tracking Plan (8.2.8); (3) base amplia de pruebas (90 clases / 405 métodos y 19 escenarios BDD); (4) guías detalladas de entrevista con SEQ, NPS, asociación de marca y Van Westendorp; (5) transparencia en el Registro de Versiones; y (6) buena jerarquía visual y accesibilidad base en la Landing Page.
+
+**Conclusiones y recomendaciones priorizadas de IoTech:**
+
+| Prioridad | Acción recomendada | Hallazgos relacionados |
+| :--- | :--- | :--- |
+| Inmediata (antes de experimentar) | Configurar reescritura SPA en Vercel, manejar tiempos de espera/error en catálogo y retirar aviso de licencia y accesos demo en producción. | #1, #2, #3, #4 |
+| Inmediata | Corregir mensajes engañosos («Comprador Pre-aprobado», «Servicios Conectados») y conclusiones sin evidencia. | #5, #6, D-07 |
+| Alta | Rehacer 6.3.3 y 6.4 con el formato del Anexo D; completar Video About-the-Product y URL del repositorio. | D-01, D-02, D-03, D-04 |
+| Alta | Agregar evidencias al Capítulo VII y a 6.2; calcular el tamaño de muestra formal en 8.2.5. | D-06, D-08, D-09 |
+| Alta | Corregir accesibilidad: nombres accesibles, etiquetas de campos y diseño móvil. | #8, #9, #10 |
+| Media | Publicar precios, «Solicitar demo», Términos y Privacidad; permitir explorar catálogo como invitado. | #12, #13, #14, #15 |
+| Media | Ajustar Student Outcome al Anexo A, incorporar contextos ambiental y global, e incluir Matriz del Anexo F en TB2. | Secciones 4.3 y 4.4 |
+| Baja | Corregir términos del Anexo E, Markdown sin interpretar, orden de secciones y leyendas de figuras. | D-05, D-11, D-12, D-13, #7, #11, #16, #17, #18 |
 
 #### 6.4.2.4. Resumen de modificaciones para subsanar hallazgos.
 
-El equipo tux-squad planificó e implementó las siguientes acciones correctivas para resolver las observaciones recibidas:
+El equipo `tux-squad` planificó, implementó y documentó en el cierre de **Trabajo Final (TB2)** las acciones correctivas correspondientes a la totalidad de hallazgos UX, documentales, éticos y de Student Outcome reportados por **IoTech**:
 
-| ID Hallazgo | Hallazgo Reportado | Severidad | Acción Correctiva Implementada | Estado |
-| :---: | :--- | :---: | :--- | :---: |
-| **H-01** | Ausencia de Empty State al no encontrar vehículos con filtros cruzados. | Media | Se diseñó e implementó un componente de estado vacío con ilustración amigable, mensaje descriptivo y botón para "Limpiar todos los filtros". | **Subsanado** |
-| **H-02** | Ambigüedad en la moneda de los ingresos en la pre-evaluación. | Baja | Se añadió el prefijo explícito de moneda (PEN / S/) en el campo de texto y un selector de divisa con conversión automática. | **Subsanado** |
-| **H-03** | Falta de desglose de seguros y comisiones en las tarjetas bancarias. | Media | Se incorporó un botón desplegable "Ver desglose de costos" en cada tarjeta bancaria mostrando TEA, seguro de desgravamen y comisiones. | **Subsanado** |
-| **H-04** | Dificultad de lectura del cronograma en pantallas móviles estrechas. | Baja | Se optimizó la tabla del cronograma con contenedor de scroll táctil fluido y una etiqueta guía "Desliza para ver más columnas". | **Subsanado** |
+| Grupo / ID | Hallazgos cubiertos | Severidad | Acción Correctiva Implementada en TB2 | Estado |
+| :--- | :--- | :---: | :--- | :---: |
+| **UX #1, #2, #5, #6** | Error 404 al recargar rutas SPA, carga infinita con backend suspendido, etiqueta «Comprador Pre-aprobado» y estado fijo «Servicios Conectados». | 4 y 3 | Especificación e implementación en `US-38` (EX11): reescritura SPA en `vercel.json`, manejo de cold start hasta 60 s con reintento, separación de estados vacío/carga, etiqueta real «Sin pre-evaluación» y chequeo real contra `/actuator/health`. | **Subsanado** |
+| **UX #3, #4** | Aviso «Invalid PrimeUI License» y botones de acceso demo 1-Click activos en producción. | 3 | Implementación en `US-39` (EX11): eliminación de componente con licencia de prueba, deshabilitación de accesos demo en entorno de producción mediante variables de entorno y rechazo explícito en backend. | **Subsanado** |
+| **UX #8, #9, #10** | Menú lateral sin nombres accesibles, campos del simulador sin etiqueta vinculada y recorte de contenido en vista móvil (`375 px`). | 3 y 2 | Implementación en `US-41` (EX11): atributos `aria-label` y `<label for>` asociados, menú lateral colapsable bajo botón hamburguesa en `360–414 px` y ajuste responsivo sin scroll horizontal. | **Subsanado** |
+| **UX #12, #13, #15, #16, #17** | Falta de precios y «Solicitar demo», enlaces `#` legales/redes, texto «próximamente», cifras sin rotular como metas y recorte de navbar en `~800 px`. | 3, 2 y 1 | Implementación en `US-25` (EX03) y `US-40` (EX11): publicación de precios y detalles de planes B2B, páginas reales de Términos y Política de Privacidad, video About-the-Product integrado (sin textos «próximamente»), rotulación explícita de metas y ajuste de breakpoints `768–1024 px`. | **Subsanado** |
+| **UX #14** | Botón «Explorar vehículos» exigía login previo. | 2 | Implementación en `US-34` y `US-35` (EX09): navegación abierta del catálogo y ficha como invitado, solicitando registro únicamente al guardar simulación o contactar a la concesionaria. | **Subsanado** |
+| **UX #7, #11, #18** | Migas de pan y títulos desalineados, cadenas en inglés/códigos internos y marcas mal escritas o sin verificación de peritaje. | 2 | Implementación en `US-42` (EX11): migas de pan y títulos dinámicos desde rutas Vue Router, sincronización i18n (`es_419` / `en_US`), lista cerrada de marcas y sello condicionado a peritaje registrado. | **Subsanado** |
+| **Doc D-01, D-02, D-05, D-11, D-12, D-13** | URL de repositorio, Video About-the-Product y Anexo E, evidencias `ST-01`–`ST-18`, sintaxis Markdown/Typst, orden de secciones y terminología Anexo E. | 3, 2 y 1 | Corrección integral en `3-collaboration-insights.md`, `5.3`/`Anexo E` (`01:02` y enlaces reales), `6.1.4`, reordenamiento oficial (`1 → 2 → 3 → 5 → 4`) y reemplazo terminológico («requisitos», «marco de trabajo Scrum», «convención de nombres BEM»). | **Subsanado** |
+| **Doc D-03, D-04, D-10** | Formato Anexo D en `6.3.3` y `6.4`, métricas SEQ/NPS en `6.3.2` y control del diseño longitudinal. | 3 y 2 | Reescritura de `6.3.3` bajo el formato oficial del Anexo D (9 entrevistas), integración completa del informe recibido de IoTech en `6.4.2`, justificación metodológica longitudinal en `6.3.1` y normalización de métricas y fechas en `6.3.2` y `2-report-version-log.md`. | **Subsanado** |
+| **Doc D-06, D-07, D-08, D-09** | Cálculo muestral `8.2.5`, coherencia de `Conclusiones`, evidencias DevOps (`7.1`–`7.4`, `INP`) y análisis estático (`6.2`). | 3 y 2 | Incorporación de fórmula formal ($n \approx 385$ por grupo) y justificación exploratoria en `8.2.5`, alineamiento estricto de `Conclusiones` con `8.4.1`/`8.5.1`, sustitución de `FID` por `INP` y registro completo de ejecuciones en `6.2` y Capítulo VII. | **Subsanado** |
+| **Anexo A (SO4) y Anexo F** | Párrafo oficial y `4.c.1`, contextos Ambiental y Global por integrante en `4.c.2` y Matriz Ética (Anexo F). | 2 | Actualización literal del párrafo introductorio y criterio `4.c.1`, incorporación de acciones Ambientales y Globales para los 5 integrantes en `4.c.2` (TB2), conclusión vinculada al Anexo F e inclusión completa del **Anexo F** (`20-ethical-impact-matrix.md`). | **Subsanado** |

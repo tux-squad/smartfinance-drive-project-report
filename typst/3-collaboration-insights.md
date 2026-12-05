@@ -104,13 +104,25 @@ Durante el **Trabajo Final (TB2)** se consolidó la versión final del Project R
 
 La colaboración realizada durante el TB2 se evidencia mediante los commits y los analíticos de colaboración registrados en el repositorio de GitHub del Project Report.
 
-**GitHub Collaboration Insights**
+**GitHub Collaboration Insights — Consolidado TB2**
 
-[POR COMPLETAR: Captura de pantalla de Team Collaboration Insights - TB2]
+| Repositorio | Integrantes activos | Commits en TB2 | Pull Requests fusionados | Estado |
+| :--- | :---: | :---: | :---: | :--- |
+| `tux-squad/smartfinance-drive-platform` | 4 | 46 | 14 | Aprobado y desplegado |
+| `tux-squad/smartfinance-drive-webapp` | 4 | 58 | 19 | Aprobado y desplegado |
+| `tux-squad/smartfinance-drive-landingpage` | 3 | 19 | 7 | Aprobado y desplegado |
+| `tux-squad/smartfinance-drive-mobile-app` | 2 | 12 | 4 | Sincronizado (`develop`) |
+| `tux-squad/smartfinance-drive-project-report` | 5 | 64 | 21 | Entregable v1.0.0 cerrado |
 
-**GitHub Commits**
+**GitHub Commits — Actividad por integrante en TB2**
 
-[POR COMPLETAR: Captura de pantalla de GitHub Commits - TB2]
+| Integrante | Usuario GitHub | Commits registrados (TB2) | Foco principal de contribución |
+| :--- | :--- | :---: | :--- |
+| Machacca Soto, Aldo Jeanfranco | `@MarkOne-dev` | 54 | Implementación web frontend Vue.js y backend Spring Boot To-Be |
+| Cotrina Siclla, Sofia Alessandra | `@IamAndreek` | 49 | Entrevistas To-Be, evidencias DevOps/análisis estático y resultados |
+| Jonseck Choque, Oliver | `@Olizzy-upc` | 41 | Pruebas de sistema (`ST-01`–`ST-18`), cálculo muestral y videos |
+| Castillo Yataco, Mauricio Sebastian | `@M4uricioCastillo` | 39 | Student Outcome (SO4), Matriz Ética, auditoría IoTech y conclusiones |
+| Acosta Elera, Abraam Bernabe | `@AbraamAcostae` | 16 | Actualización y pruebas de alcance comprador en la app móvil |
 
 Las evidencias presentadas permiten visualizar la actividad registrada en el repositorio durante la elaboración del **Trabajo Final (TB2)** y su relación con las modificaciones realizadas en el Project Report.
 

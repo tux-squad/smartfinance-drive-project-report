@@ -596,18 +596,17 @@ Este acuerdo establece los términos de uso de la plataforma **SmartFinance Driv
 
 ### 5.2.5. Implemented Native-Mobile Application Evidence
 
-Durante el Sprint 1, se desarrolló la primera versión funcional de la aplicación nativa **SmartFinance Drive** para Android, implementada en **Kotlin** con **Jetpack Compose** y una arquitectura modular orientada a separar responsabilidades por dominio y capa de presentación. La app incluye módulos de **IAM, catálogo, financiación, perfiles, configuración y navegación principal**. Se incorporó consumo de APIs REST mediante **Retrofit** y **OkHttp**, además de manejo seguro de autenticación con almacenamiento local de tokens. La aplicación está orientada a usuarios compradores y concesionarias, permitiendo explorar vehículos, iniciar sesión, registrar cuentas, consultar detalles, realizar pre-evaluaciones crediticias y gestionar información de perfil.
+Durante el Sprint 1, se desarrolló la primera versión funcional de la aplicación nativa **SmartFinance Drive** para Android, implementada en **Kotlin** con **Jetpack Compose** y una arquitectura modular orientada a separar responsabilidades por dominio y capa de presentación. La app incluye módulos de **IAM, catálogo, financiación, perfiles, configuración y navegación principal**. Se incorporó consumo de APIs REST mediante **Retrofit** y **OkHttp**, además de manejo seguro de autenticación con almacenamiento local de tokens. El alcance de la aplicación móvil está restringido exclusivamente al **consumidor interesado en adquirir un vehículo (comprador)**, permitiéndole iniciar sesión, registrar cuentas, explorar vehículos, consultar detalles, realizar pre-evaluaciones y simulaciones crediticias y gestionar su información de perfil; los flujos de concesionarias y entidades financieras se gestionan únicamente en la aplicación web.
 
 * **Repositorio GitHub:** [https://github.com/tux-squad/smartfinance-drive-mobile-app](https://github.com/tux-squad/smartfinance-drive-mobile-app)
 * **Stack tecnológico:** Kotlin, Jetpack Compose, Material 3, Retrofit, OkHttp, Gradle, Android Studio.
 * **Módulos implementados:** IAM, Catalog, Financing, Profiles, Settings, Shared, Core.
-* **Evidencia de funcionalidades:**
+* **Evidencia de funcionalidades (alcance exclusivo de consumidor interesado en auto):**
     - Pantalla de Login y Registro de usuarios.
     - Catálogo de vehículos con vista de listado y filtros.
     - Detalle del vehículo con información relevante y acceso a simulación.
-    - Pre-evaluación crediticia para clientes.
-    - Perfil de usuario, configuración y navegación principal.
-    - Módulo de consulta de inventario y gestión de información de concesionarias.
+    - Pre-evaluación y simulación crediticia para consumidores interesados en adquirir un vehículo.
+    - Perfil de usuario, configuración y navegación principal del comprador.
 
 La aplicación móvil fue desarrollada como una solución nativa para Android, priorizando una experiencia visual moderna y un flujo de navegación sencillo e intuitivo para el usuario final. La estructura del proyecto refleja una organización por dominios funcionales, lo que facilita la escalabilidad y la futura integración con nuevos servicios del ecosistema SmartFinance Drive.
 
@@ -668,4 +667,11 @@ Aquí se presenta el backend del proyecto completamente desplegado y documentado
 ![Team Collaboration Insights 2 - Frontend](assets/Chapter-5/TeamCollaborationInsightsFrontend-2.png)
 
 ## 5.3. Video About-the-Product
-Enlace y presentación del video demostrativo del producto.
+
+El equipo **tux-squad** produjo el video demostrativo **About-the-Product** de **SmartFinance Drive**, en el que se expone la problemática de fragmentación e incertidumbre financiera del mercado automotriz, seguida de una demostración funcional del ecosistema implementado: la Landing Page promocional (`smartfinance-drive-landingpage`), la aplicación web responsiva (`smartfinance-drive-webapp`), la gestión de inventario B2B para concesionarias, la exploración del catálogo de vehículos nuevos y usados, la pre-evaluación crediticia, la simulación de crédito vehicular con método francés y la comparación multi-banco soportada por la API RESTful en Spring Boot (`smartfinance-drive-platform`).
+
+* **Duración:** 01:02
+* **Enlace en Microsoft Stream / OneDrive:** [Ver video en OneDrive / Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b120_upc_edu_pe/IQCiIrxiigojTL50is6BsCv0AVvRZbQKkRdem_S82pVe6_Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=5SwUta)
+* **Enlace en YouTube:** [https://youtu.be/W6z82nCCfKE](https://youtu.be/W6z82nCCfKE)
+
+![Video About-the-Product](assets/Chapter-6/abouttheproduct.png)

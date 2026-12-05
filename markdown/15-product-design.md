@@ -170,6 +170,8 @@ En esta sección se traducen la arquitectura de la información y las decisiones
 
 ## 4.4. Mobile Applications UX/UI Design
 
+El alcance de diseño de la aplicación móvil se limita exclusivamente al **consumidor interesado en adquirir un vehículo (comprador)**, abarcando la exploración del catálogo, detalle vehicular, simulación crediticia y gestión de su perfil; los flujos de concesionarias y entidades financieras se diseñan únicamente para la aplicación web.
+
 ### 4.4.1. Mobile Applications Wireframes
 
 ![mobile-wireframe-1](../assets/Chapter-4/mobile-wireframe-1.png)
@@ -606,7 +608,7 @@ El diagrama de contenedores (Nivel 2) desglosa el sistema SmartFinance Drive en 
 
 - **Web Application**: Frontend tipo SPA desarrollado en Vue.js, que proporciona las interfaces para el catálogo de compradores, el panel B2B de concesionarias y el backoffice administrativo.
 
-- **Mobile App**: Aplicación móvil nativa para iOS y Android, enfocada en la búsqueda ágil de autos para el comprador y la gestión en patio para el vendedor.
+- **Mobile App**: Aplicación móvil nativa para iOS y Android, enfocada exclusivamente en el consumidor interesado en adquirir un vehículo (búsqueda ágil de autos, consulta de detalle, simulación crediticia y perfil del comprador); la gestión comercial de concesionarias y la evaluación de entidades financieras se realizan únicamente en la aplicación web.
 
 - **Backend API**: Implementado como una arquitectura monolítica modular basada en Java con Spring Boot. Este contenedor centraliza toda la lógica de negocio estructurada en 8 Bounded Contexts independientes.
 

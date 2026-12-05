@@ -2,6 +2,7 @@
 
 - [Registro de Versiones del Informe](./2-report-version-log.md)
 - [Project Report Collaboration Insights](./3-collaboration-insights.md)
+- [Contenido](./5-content.md)
 - [Student Outcome](./4-student-outcome.md)
 - [Part I: As-Is Software Project](./7-startup-profile.md)
   - [Capítulo I: Introducción](./7-startup-profile.md)

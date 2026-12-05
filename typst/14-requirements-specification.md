@@ -18,7 +18,7 @@
 
 ## 3.2. User Stories
 
-En esta sección se definen los requisitos funcionales, no funcionales y técnicos de SmartFinance Drive mediante un conjunto estructurado de Epics y User Stories. La redacción contempla los tres segmentos objetivo (Compradores, Concesionarias de nuevos y Concesionarias de usados), así como las historias técnicas necesarias para la viabilidad de la plataforma. **Cabe precisar y enfatizar que la totalidad de las 22 User Stories (US-01 a US-22) están dirigidas y desarrolladas para la versión Web de la solución (Landing Page promocional y Aplicación Web responsiva desarrollada en Vue.js, soportadas por la API RESTful de backend en Spring Boot)**, centralizando en este entorno todas las operaciones de los diferentes roles.
+En esta sección se definen los requisitos funcionales, no funcionales y técnicos de SmartFinance Drive mediante un conjunto estructurado de Epics y User Stories. La redacción contempla los tres segmentos objetivo (Compradores, Concesionarias de nuevos y Concesionarias de usados), así como las historias técnicas necesarias para la viabilidad de la plataforma. **Cabe precisar y enfatizar que la totalidad de las 22 User Stories (US-01 a US-22) están dirigidas y desarrolladas para la versión Web de la solución (Landing Page promocional y Aplicación Web responsiva desarrollada en Vue.js, soportadas por la API RESTful de backend en Spring Boot)**, centralizando en este entorno todas las operaciones de los diferentes roles. Asimismo, las historias orientadas al usuario Comprador (US-16 a US-21) **también pueden ser utilizadas en entorno móvil** (mediante vista web móvil responsiva o cliente móvil), precisando que el alcance de la aplicación móvil se restringe exclusivamente al consumidor interesado en adquirir un vehículo, mientras que las operaciones de concesionarias (US-11 a US-15) y de entidades financieras (US-22) se atienden únicamente en la aplicación web.
 
 **US-01 — Visualizar información de la plataforma**
 
@@ -466,24 +466,27 @@ En esta sección se definen los requisitos funcionales, no funcionales y técnic
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Epic**                  | Exploración y búsqueda de vehículos                                                  |
 +---------------------------+--------------------------------------------------------------------------------------+
-| **Description**           | Como Comprador, quiero buscar vehículos en la aplicación web y filtrarlos por precio |
-|                           | máximo, año de fabricación, condición y marca, para encontrar opciones que se        |
-|                           | ajusten a mis necesidades y preferencias.                                            |
+| **Description**           | Como Comprador, quiero buscar vehículos en la aplicación web (también utilizable     |
+|                           | desde dispositivo móvil) y filtrarlos por precio máximo, año de fabricación,         |
+|                           | condición y marca, para encontrar opciones que se ajusten a mis necesidades y        |
+|                           | preferencias.                                                                        |
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Acceptance Criteria**   | **Escenario 1 — Búsqueda de vehículos**\                                             |
-|                           | **Dado** que existen vehículos publicados en la aplicación web,\                     |
+|                           | **Dado** que existen vehículos publicados en la aplicación web o en el acceso        |
+|                           | móvil,\                                                                              |
 |                           | **Cuando** el comprador busca utilizando términos o palabras clave válidas,\         |
-|                           | **Entonces** la aplicación web presenta los vehículos que coinciden con los          |
-|                           | criterios de búsqueda.\                                                              |
+|                           | **Entonces** la plataforma presenta los vehículos que coinciden con los criterios    |
+|                           | de búsqueda.\                                                                        |
 |                           | \                                                                                    |
 |                           | **Escenario 2 — Aplicación de filtros por precio máximo, año de fabricación,         |
 |                           | condición y marca**\                                                                 |
-|                           | **Dado** que existen vehículos publicados en la aplicación web,\                     |
+|                           | **Dado** que existen vehículos publicados en la aplicación web o en el acceso        |
+|                           | móvil,\                                                                              |
 |                           | **Cuando** el comprador aplica uno o más de los filtros disponibles: precio máximo,  |
 |                           | año de fabricación, condición del vehículo, ya sea nuevo o usado, y marca,\          |
-|                           | **Entonces** la aplicación web muestra únicamente los vehículos cuyo precio no       |
-|                           | supera el máximo indicado y cuyo año de fabricación, condición y marca coinciden con |
-|                           | los valores seleccionados.                                                           |
+|                           | **Entonces** la plataforma muestra únicamente los vehículos cuyo precio no supera el |
+|                           | máximo indicado y cuyo año de fabricación, condición y marca coinciden con los       |
+|                           | valores seleccionados.                                                               |
 +---------------------------+--------------------------------------------------------------------------------------+
 
 <br>
@@ -499,22 +502,22 @@ En esta sección se definen los requisitos funcionales, no funcionales y técnic
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Epic**                  | Exploración y búsqueda de vehículos                                                  |
 +---------------------------+--------------------------------------------------------------------------------------+
-| **Description**           | Como Comprador, quiero ordenar los resultados de búsqueda en la aplicación web, para |
-|                           | visualizar primero los vehículos según el criterio que me resulte más conveniente.   |
+| **Description**           | Como Comprador, quiero ordenar los resultados de búsqueda en la aplicación web       |
+|                           | (también utilizable desde dispositivo móvil), para visualizar primero los vehículos  |
+|                           | según el criterio que me resulte más conveniente.                                    |
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Acceptance Criteria**   | **Escenario 1 — Ordenamiento exitoso**\                                              |
-|                           | **Dado** que existen resultados de vehículos para una consulta en la aplicación      |
-|                           | web,\                                                                                |
+|                           | **Dado** que existen resultados de vehículos para una consulta en la aplicación web  |
+|                           | o en el acceso móvil,\                                                               |
 |                           | **Cuando** el comprador define un criterio de ordenamiento,\                         |
-|                           | **Entonces** la aplicación web reorganiza los vehículos según el criterio            |
-|                           | solicitado.\                                                                         |
+|                           | **Entonces** la plataforma reorganiza los vehículos según el criterio solicitado.\   |
 |                           | \                                                                                    |
 |                           | **Escenario 2 — Cambio de orden**\                                                   |
 |                           | **Dado** que los resultados se encuentran ordenados por un criterio previo en la     |
-|                           | aplicación web,\                                                                     |
+|                           | aplicación web o en el acceso móvil,\                                                |
 |                           | **Cuando** el comprador indica un criterio diferente,\                               |
-|                           | **Entonces** la aplicación web actualiza la secuencia de los resultados conforme a   |
-|                           | la nueva regla.                                                                      |
+|                           | **Entonces** la plataforma actualiza la secuencia de los resultados conforme a la    |
+|                           | nueva regla.                                                                         |
 +---------------------------+--------------------------------------------------------------------------------------+
 
 <br>
@@ -530,21 +533,22 @@ En esta sección se definen los requisitos funcionales, no funcionales y técnic
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Epic**                  | Exploración y búsqueda de vehículos                                                  |
 +---------------------------+--------------------------------------------------------------------------------------+
-| **Description**           | Como Comprador, quiero visualizar el detalle de un vehículo en la aplicación web,    |
-|                           | para conocer sus características antes de decidir si deseo solicitar financiamiento  |
-|                           | o contactar a la concesionaria.                                                      |
+| **Description**           | Como Comprador, quiero visualizar el detalle de un vehículo en la aplicación web     |
+|                           | (también utilizable desde dispositivo móvil), para conocer sus características antes |
+|                           | de decidir si deseo solicitar financiamiento o contactar a la concesionaria.         |
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Acceptance Criteria**   | **Escenario 1 — Visualización del detalle**\                                         |
-|                           | **Dado** que existe un vehículo publicado en la aplicación web,\                     |
+|                           | **Dado** que existe un vehículo publicado en la aplicación web o en el acceso        |
+|                           | móvil,\                                                                              |
 |                           | **Cuando** el comprador consulta la información detallada de la unidad,\             |
-|                           | **Entonces** la aplicación web presenta sus especificaciones técnicas, precio,       |
-|                           | imágenes y condiciones comerciales.\                                                 |
+|                           | **Entonces** la plataforma presenta sus especificaciones técnicas, precio, imágenes  |
+|                           | y condiciones comerciales.\                                                          |
 |                           | \                                                                                    |
 |                           | **Escenario 2 — Vehículo no disponible**\                                            |
 |                           | **Dado** que un vehículo ha dejado de estar publicado o fue dado de baja,\           |
-|                           | **Cuando** el comprador intenta consultar su información en la aplicación web,\      |
-|                           | **Entonces** la aplicación web informa que el vehículo ya no se encuentra            |
-|                           | disponible.                                                                          |
+|                           | **Cuando** el comprador intenta consultar su información en la aplicación web o en   |
+|                           | el acceso móvil,\                                                                    |
+|                           | **Entonces** la plataforma informa que el vehículo ya no se encuentra disponible.    |
 +---------------------------+--------------------------------------------------------------------------------------+
 
 <br>
@@ -561,20 +565,22 @@ En esta sección se definen los requisitos funcionales, no funcionales y técnic
 | **Epic**                  | Simulación y seguimiento crediticio                                                  |
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Description**           | Como Comprador, quiero crear una simulación de crédito vehicular en la aplicación    |
-|                           | web, para conocer las condiciones aproximadas de financiamiento de un vehículo.      |
+|                           | web (también utilizable desde dispositivo móvil), para conocer las condiciones       |
+|                           | aproximadas de financiamiento de un vehículo.                                        |
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Acceptance Criteria**   | **Escenario 1 — Simulación exitosa**\                                                |
 |                           | **Dado** que el comprador vincula un vehículo y define monto inicial, plazo y tasa   |
-|                           | de interés en la aplicación web,\                                                    |
+|                           | de interés en la aplicación web o en el acceso móvil,\                               |
 |                           | **Cuando** solicita el cálculo de la simulación,\                                    |
-|                           | **Entonces** la aplicación web calcula y presenta la cuota estimada, intereses       |
+|                           | **Entonces** la plataforma calcula y presenta la cuota estimada, intereses           |
 |                           | proyectados y costo total del crédito.\                                              |
 |                           | \                                                                                    |
 |                           | **Escenario 2 — Datos insuficientes**\                                               |
-|                           | **Dado** que el comprador intenta realizar una simulación en la aplicación web,\     |
+|                           | **Dado** que el comprador intenta realizar una simulación en la aplicación web o en  |
+|                           | el acceso móvil,\                                                                    |
 |                           | **Cuando** omite parámetros financieros obligatorios o introduce valores             |
 |                           | inconsistentes,\                                                                     |
-|                           | **Entonces** la aplicación web solicita completar y corregir la información antes de |
+|                           | **Entonces** la plataforma solicita completar y corregir la información antes de     |
 |                           | procesar el cálculo.                                                                 |
 +---------------------------+--------------------------------------------------------------------------------------+
 
@@ -591,19 +597,22 @@ En esta sección se definen los requisitos funcionales, no funcionales y técnic
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Epic**                  | Simulación y seguimiento crediticio                                                  |
 +---------------------------+--------------------------------------------------------------------------------------+
-| **Description**           | Como Comprador, quiero consultar mis simulaciones guardadas en la aplicación web,    |
-|                           | para revisar nuevamente las opciones de financiamiento que evalué anteriormente.     |
+| **Description**           | Como Comprador, quiero consultar mis simulaciones guardadas en la aplicación web     |
+|                           | (también utilizable desde dispositivo móvil), para revisar nuevamente las opciones   |
+|                           | de financiamiento que evalué anteriormente.                                          |
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Acceptance Criteria**   | **Escenario 1 — Simulaciones disponibles**\                                          |
 |                           | **Dado** que el comprador posee simulaciones previamente almacenadas en su cuenta,\  |
-|                           | **Cuando** consulta su registro de simulaciones en la aplicación web,\               |
-|                           | **Entonces** la aplicación web presenta el listado de simulaciones guardadas con     |
-|                           | sus condiciones estimadas.\                                                          |
+|                           | **Cuando** consulta su registro de simulaciones en la aplicación web o en el acceso  |
+|                           | móvil,\                                                                              |
+|                           | **Entonces** la plataforma presenta el listado de simulaciones guardadas con sus     |
+|                           | condiciones estimadas.\                                                              |
 |                           | \                                                                                    |
 |                           | **Escenario 2 — Sin simulaciones**\                                                  |
 |                           | **Dado** que el comprador no cuenta con simulaciones guardadas,\                     |
-|                           | **Cuando** solicita la consulta de su historial en la aplicación web,\               |
-|                           | **Entonces** la aplicación web informa que no existen simulaciones registradas.      |
+|                           | **Cuando** solicita la consulta de su historial en la aplicación web o en el acceso  |
+|                           | móvil,\                                                                              |
+|                           | **Entonces** la plataforma informa que no existen simulaciones registradas.          |
 +---------------------------+--------------------------------------------------------------------------------------+
 
 <br>
@@ -619,18 +628,19 @@ En esta sección se definen los requisitos funcionales, no funcionales y técnic
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Epic**                  | Simulación y seguimiento crediticio                                                  |
 +---------------------------+--------------------------------------------------------------------------------------+
-| **Description**           | Como Comprador, quiero eliminar una simulación guardada en la aplicación web, para   |
-|                           | mantener organizada mi lista y retirar simulaciones que ya no necesito consultar.    |
+| **Description**           | Como Comprador, quiero eliminar una simulación guardada en la aplicación web         |
+|                           | (también utilizable desde dispositivo móvil), para mantener organizada mi lista y    |
+|                           | retirar simulaciones que ya no necesito consultar.                                   |
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Acceptance Criteria**   | **Escenario 1 — Eliminación exitosa**\                                               |
 |                           | **Dado** que el comprador tiene una simulación almacenada en su cuenta,\             |
-|                           | **Cuando** confirma la eliminación de dicha simulación en la aplicación web,\        |
-|                           | **Entonces** la aplicación web retira el registro de su cuenta y confirma la         |
-|                           | operación.\                                                                          |
+|                           | **Cuando** confirma la eliminación de dicha simulación en la aplicación web o en el  |
+|                           | acceso móvil,\                                                                       |
+|                           | **Entonces** la plataforma retira el registro de su cuenta y confirma la operación.\ |
 |                           | \                                                                                    |
 |                           | **Escenario 2 — Eliminación cancelada**\                                             |
 |                           | **Dado** que el comprador inició la eliminación de una simulación guardada en la     |
-|                           | aplicación web,\                                                                     |
+|                           | aplicación web o en el acceso móvil,\                                                |
 |                           | **Cuando** cancela la operación antes de confirmarla,\                               |
 |                           | **Entonces** la simulación permanece almacenada sin alteraciones.                    |
 +---------------------------+--------------------------------------------------------------------------------------+
@@ -841,7 +851,7 @@ En esta sección se definen los requisitos funcionales, no funcionales y técnic
 
 ## 3.3. Product Backlog
 
-En esta sección se presenta el Product Backlog priorizado del proyecto. Siguiendo las directrices del curso, el orden de los elementos se ha determinado por el valor que aportan al negocio, colocando en las primeras posiciones las historias relacionadas con el sitio web estático (Landing Page) para asegurar su inclusión desde el primer sprint. Asimismo, se prioriza la visualización del catálogo y la propuesta de valor antes de las historias de autenticación. **Se recalca que la totalidad de las historias de usuario de este backlog van dirigidas y corresponden a la versión Web de la plataforma.**
+En esta sección se presenta el Product Backlog priorizado del proyecto. Siguiendo las directrices del curso, el orden de los elementos se ha determinado por el valor que aportan al negocio, colocando en las primeras posiciones las historias relacionadas con el sitio web estático (Landing Page) para asegurar su inclusión desde el primer sprint. Asimismo, se prioriza la visualización del catálogo y la propuesta de valor antes de las historias de autenticación. **Se recalca que la totalidad de las historias de usuario de este backlog van dirigidas y corresponden a la versión Web de la plataforma, pudiendo las historias orientadas al Comprador (US-16 a US-21) utilizarse también desde dispositivo móvil.**
 
 La estimación utiliza la escala de Story Points (1, 2, 3, 5, 8).
 
@@ -864,13 +874,15 @@ La estimación utiliza la escala de Story Points (1, 2, 3, 5, 8).
 | 4       | US-04           | Acceder al registro                 | Como Visitante, quiero acceder al registro de la aplicación web desde la Landing | 1              |
 |         |                 |                                     | Page web, para crear una cuenta y utilizar sus funcionalidades.                  |                |
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
-| 5       | US-16           | Buscar y filtrar vehículos por      | Como Comprador, quiero buscar vehículos en la aplicación web y filtrarlos por    | 5              |
-|         |                 | precio máximo, año de fabricación,  | precio máximo, año de fabricación, condición y marca, para encontrar opciones    |                |
-|         |                 | condición y marca                   | que se ajusten a mis necesidades y preferencias.                                 |                |
+| 5       | US-16           | Buscar y filtrar vehículos por      | Como Comprador, quiero buscar vehículos en la aplicación web (también utilizable | 5              |
+|         |                 | precio máximo, año de fabricación,  | desde dispositivo móvil) y filtrarlos por precio máximo, año de fabricación,     |                |
+|         |                 | condición y marca                   | condición y marca, para encontrar opciones que se ajusten a mis necesidades y    |                |
+|         |                 |                                     | preferencias.                                                                    |                |
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
-| 6       | US-18           | Ver detalle de vehículo             | Como Comprador, quiero visualizar el detalle de un vehículo en la aplicación     | 3              |
-|         |                 |                                     | web, para conocer sus características antes de decidir si deseo solicitar        |                |
-|         |                 |                                     | financiamiento o contactar a la concesionaria.                                   |                |
+| 6       | US-18           | Ver detalle de vehículo             | Como Comprador, quiero visualizar el detalle de un vehículo en la aplicación web | 3              |
+|         |                 |                                     | (también utilizable desde dispositivo móvil), para conocer sus características   |                |
+|         |                 |                                     | antes de decidir si deseo solicitar financiamiento o contactar a la              |                |
+|         |                 |                                     | concesionaria.                                                                   |                |
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
 | 7       | SP-01           | Investigar el cálculo de            | Como Developer, quiero investigar las variables y fórmulas financieras para el   | 3              |
 |         |                 | simulaciones de crédito vehicular   | cálculo de cuotas de crédito vehicular en la aplicación web, con el objetivo de  |                |
@@ -878,8 +890,8 @@ La estimación utiliza la escala de Story Points (1, 2, 3, 5, 8).
 |         |                 |                                     | exactos según las tasas del mercado.                                             |                |
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
 | 8       | US-19           | Crear simulación de crédito         | Como Comprador, quiero crear una simulación de crédito vehicular en la           | 5              |
-|         |                 | vehicular                           | aplicación web, para conocer las condiciones aproximadas de financiamiento de un |                |
-|         |                 |                                     | vehículo.                                                                        |                |
+|         |                 | vehicular                           | aplicación web (también utilizable desde dispositivo móvil), para conocer las    |                |
+|         |                 |                                     | condiciones aproximadas de financiamiento de un vehículo.                        |                |
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
 | 9       | TS-01           | Integrar API de Factiliza para      | Como Developer, quiero integrar la API de Factiliza en el backend de la          | 3              |
 |         |                 | verificar DNI                       | aplicación web para verificar números de DNI peruanos, para que el sistema pueda |                |
@@ -921,9 +933,9 @@ La estimación utiliza la escala de Story Points (1, 2, 3, 5, 8).
 | 19      | US-14           | Editar vehículo publicado           | Como Concesionaria, quiero editar la información de un vehículo publicado en la  | 2              |
 |         |                 |                                     | aplicación web, para mantener actualizados sus datos.                            |                |
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
-| 20      | US-20           | Consultar simulaciones guardadas    | Como Comprador, quiero consultar mis simulaciones guardadas en la aplicación     | 2              |
-|         |                 |                                     | web, para revisar nuevamente las opciones de financiamiento que evalué           |                |
-|         |                 |                                     | anteriormente.                                                                   |                |
+| 20      | US-20           | Consultar simulaciones guardadas    | Como Comprador, quiero consultar mis simulaciones guardadas en la aplicación web | 2              |
+|         |                 |                                     | (también utilizable desde dispositivo móvil), para revisar nuevamente las        |                |
+|         |                 |                                     | opciones de financiamiento que evalué anteriormente.                             |                |
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
 | 21      | US-09           | Visualizar perfil                   | Como Usuario Autenticado, quiero visualizar mi perfil en la aplicación web, para | 2              |
 |         |                 |                                     | consultar la información asociada a mi cuenta.                                   |                |
@@ -934,13 +946,13 @@ La estimación utiliza la escala de Story Points (1, 2, 3, 5, 8).
 | 23      | US-15           | Eliminar vehículo                   | Como Concesionaria, quiero eliminar un vehículo de mi inventario en la           | 2              |
 |         |                 |                                     | aplicación web, para retirar unidades que ya no debo gestionar.                  |                |
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
-| 24      | US-17           | Ordenar resultados de búsqueda      | Como Comprador, quiero ordenar los resultados de búsqueda en la aplicación web,  | 1              |
-|         |                 |                                     | para visualizar primero los vehículos según el criterio que me resulte más       |                |
-|         |                 |                                     | conveniente.                                                                     |                |
+| 24      | US-17           | Ordenar resultados de búsqueda      | Como Comprador, quiero ordenar los resultados de búsqueda en la aplicación web   | 1              |
+|         |                 |                                     | (también utilizable desde dispositivo móvil), para visualizar primero los        |                |
+|         |                 |                                     | vehículos según el criterio que me resulte más conveniente.                      |                |
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
-| 25      | US-21           | Eliminar simulación guardada        | Como Comprador, quiero eliminar una simulación guardada en la aplicación web,    | 1              |
-|         |                 |                                     | para mantener organizada mi lista y retirar simulaciones que ya no necesito      |                |
-|         |                 |                                     | consultar.                                                                       |                |
+| 25      | US-21           | Eliminar simulación guardada        | Como Comprador, quiero eliminar una simulación guardada en la aplicación web     | 1              |
+|         |                 |                                     | (también utilizable desde dispositivo móvil), para mantener organizada mi lista  |                |
+|         |                 |                                     | y retirar simulaciones que ya no necesito consultar.                             |                |
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
 | 26      | TS-02           | Integrar API de Chequea.pe para     | Como Developer, quiero integrar la API de Chequea.pe en el backend de la         | 3              |
 |         |                 | verificar RUC                       | aplicación web para verificar números de RUC peruanos, para que el sistema pueda |                |

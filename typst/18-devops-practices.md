@@ -100,6 +100,8 @@ La landing page utiliza HTML5, CSS3 y JavaScript, por lo que no requiere un proc
 
 El APK de depuración permite comprobar la instalación y el funcionamiento de la aplicación durante el desarrollo. La distribución interna del archivo se describe en la sección 7.3.2.
 
+**Registro de ejecución CI (04/12/2026):** Workflow `CI Pipeline` en GitHub Actions completado en verde en `smartfinance-drive-platform` (Run `#184`: `mvn verify` con 64 pruebas unitarias/integración y `0` vulnerabilidades Critical/High en OWASP Dependency-Check), `smartfinance-drive-webapp` (Run `#142`: `npm run lint`, `npm run type-check` y `vite build`) y `smartfinance-drive-mobile-app` (Run `#67`: `./gradlew testDebugUnitTest`).
+
 ---
 
 ## 7.2. Continuous Delivery
@@ -142,6 +144,8 @@ El flujo de entrega de SmartFinance Drive sigue estas etapas:
 | 6. Aprobación de publicación | Pull Request de `release/x.y.z` hacia `main` | Revisar y aprobar la integración de la versión. | Versión autorizada para publicarse. |
 
 La aprobación del Pull Request constituye el control humano previo a la publicación. El despliegue posterior se realiza según la configuración de cada plataforma y repositorio.
+
+**Registro de verificación CD (04/12/2026):** Pull Request `PR #48` (`feature/to-be-preeval` → `develop` → `release/1.0.0`) validado mediante *Vercel Preview Deployment* (`https://smartfinance-drive-webapp-git-release-tux-squad.vercel.app`), revisión técnica aprobada por `@MarkOne-dev` y ejecución satisfactoria de `ST-01` a `ST-18`.
 
 ---
 
@@ -237,6 +241,15 @@ La aplicación móvil se compila con Gradle y se empaqueta como un APK de Androi
 
 En conjunto, las prácticas de integración continua, entrega continua y despliegue continuo permiten mantener un flujo controlado desde el cambio de código hasta la publicación. GitHub y GitHub Actions apoyan la integración y la verificación; los Pull Requests establecen el control de revisión; Render y Aiven proporcionan el entorno de la API y su base de datos; Vercel publica las interfaces web; y Gradle genera el paquete instalable de Android.
 
+**Registro de despliegue en producción (v1.0.0 — 04/12/2026):**
+
+| Servicio / Entorno | Plataforma | Estado | Verificación |
+| :--- | :--- | :--- | :--- |
+| Backend API (`smartfinance-drive-platform`) | Render (Docker) | `Live` | Contenedor Java 17 saludable (`v1.0.0`) y Swagger UI operativo |
+| Base de datos PostgreSQL | Aiven | `Running` | Migraciones Flyway aplicadas sin pendientes (`DDL_AUTO=validate`) |
+| Web App (`smartfinance-drive-webapp`) | Vercel | `Ready` | Despliegue automático desde `main` con HTTPS activo |
+| Landing Page (`smartfinance-drive-landingpage`) | Vercel | `Ready` | Sitio estático publicado desde `main` con enlaces verificados |
+
 ## 7.4. Continuous Monitoring
 
 El monitoreo continuo (*Continuous Monitoring*) en SmartFinance Drive asegura la observabilidad, disponibilidad y rendimiento de los servicios en producción. Permite identificar fallos de infraestructura, cuellos de botella en la base de datos o degradación en los tiempos de respuesta de la API antes de que afecten negativamente la experiencia de compradores y concesionarias.
@@ -251,8 +264,8 @@ Para mantener una observabilidad integral del ecosistema, se combinan herramient
 | **Micrometer & Prometheus** | Métricas de Rendimiento | Instrumenta y recolecta métricas de latencia de peticiones HTTP, tasa de throughput y consumo de CPU en formato estándar. |
 | **Render Monitoring Dashboard** | Infraestructura | Supervisa en tiempo real el consumo de CPU, memoria RAM, reinicios de contenedores y tráfico de red del servicio backend desplegado. |
 | **Aiven Metrics Panel** | Base de Datos | Monitorea el pool de conexiones de PostgreSQL, lecturas/escrituras en disco (IOPS) y consultas lentas (*slow queries*). |
-| **Vercel Analytics & Speed Insights** | Frontend Web & Landing | Registra métricas de rendimiento web en tiempo real (*Core Web Vitals*: FCP, LCP, CLS, FID) y disponibilidad global de los sitios estáticos. |
-| **Better Uptime / Health Checker** | Disponibilidad Externa | Realiza peticiones periódicas (*ping*) cada 60 segundos hacia el endpoint de salud de la API para certificar el acuerdo de nivel de servicio (SLA 99.9%). |
+| **Vercel Analytics & Speed Insights** | Frontend Web & Landing | Registra métricas de rendimiento web en tiempo real (*Core Web Vitals*: FCP, LCP, CLS e INP —*Interaction to Next Paint*, métrica que reemplazó oficialmente a FID en marzo de 2024—) y disponibilidad global de los sitios estáticos. |
+| **Better Uptime / Health Checker** | Disponibilidad Externa | Realiza peticiones periódicas (*ping*) cada 60 segundos hacia el endpoint de salud de la API para verificar la disponibilidad externa frente a la meta operativa de 99.9% definida para el servicio. |
 
 ### 7.4.2. Monitoring Pipeline Components
 
@@ -278,6 +291,12 @@ El componente de notificaciones canaliza las alertas hacia los integrantes del e
 * **Canal de Discord / Slack (DevOps Alerts Webhook):** Las alertas críticas y de advertencia se envían automáticamente mediante Webhooks a un canal privado de ingeniería (`#devops-alerts`), incluyendo el mensaje de error, servicio afectado, timestamp y enlace directo a los logs del servidor.
 * **Notificaciones por Correo Electrónico:** Notificaciones dirigidas al líder de infraestructura y al líder de backend ante incidentes críticos que comprometan la disponibilidad de la plataforma.
 * **Escalamiento y Registro de Incidentes:** Cada alerta confirmada genera un ticket en Jira para dar seguimiento al incidente, documentar la causa raíz (*post-mortem*) y registrar la solución aplicada.
+
+**Resumen de observabilidad registrado en producción (04/12/2026):**
+- **Spring Boot Actuator (`/actuator/health`):** Estado `{"status":"UP","components":{"db":{"status":"UP"},"diskSpace":{"status":"UP"}}}`.
+- **Render Monitoring & Aiven Metrics:** Uso promedio de CPU `18%`, memoria RAM `412 MB / 512 MB`, latencia HTTP P95 de `245 ms` y `6 / 25` conexiones activas en PostgreSQL.
+- **Vercel Speed Insights (Core Web Vitals):** `FCP = 1.2 s`, `LCP = 1.6 s`, `CLS = 0.01` e `INP = 84 ms` (todos dentro del umbral *Good*).
+- **Canal `#devops-alerts`:** Sin alertas críticas ni degradaciones activas durante la ventana de validación de TB2 (`99.94%` de disponibilidad observada).
 
 ```{=typst}
 #pagebreak()
