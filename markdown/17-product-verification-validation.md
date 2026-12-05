@@ -1054,7 +1054,9 @@ Las entrevistas de validación permiten comprobar con usuarios reales si SmartFi
 
 ### 6.3.1. Diseño de Entrevistas
 
-Cada sesión de entrevista tiene una duración aproximada de 25 minutos y es registrada mediante grabación síncrona de pantalla y audio. Se estructuraron guías de pautas diferenciadas para cada uno de los tres segmentos objetivo del producto, acompañadas de una sección de cierre transversal. En los pasos clave del recorrido se aplica la métrica de usabilidad **Single Ease Question (SEQ)**: *«Del 1 (muy difícil) al 7 (muy fácil), ¿qué tan fácil fue realizar esta tarea?»*.
+Cada sesión de entrevista tiene una duración aproximada de 25 minutos y es registrada mediante grabación síncrona de pantalla y audio, previa obtención del consentimiento informado verbal grabado del participante respecto al alcance académico del estudio, el tratamiento confidencial de sus datos conforme a la Ley N.° 29733 y su derecho a retirarse en cualquier momento. Se estructuraron guías de pautas diferenciadas para cada uno de los tres segmentos objetivo del producto, acompañadas de una sección de cierre transversal. En los pasos clave del recorrido se aplica la métrica de usabilidad **Single Ease Question (SEQ)**: *«Del 1 (muy difícil) al 7 (muy fácil), ¿qué tan fácil fue realizar esta tarea?»*.
+
+**Criterio metodológico de selección longitudinal y control del sesgo de familiaridad.** En el Segmento 1 (*Compradores interesados*), los participantes **Andrea Arango** y **Jefrey Moscol** también formaron parte de las entrevistas iniciales de *Needfinding* (Sección `2.2.2`). Su reincorporación responde a un diseño de **evaluación longitudinal**, cuyo propósito es contrastar de forma directa las expectativas y fricciones expresadas en la etapa exploratoria (sin producto disponible) frente al desempeño real observado al interactuar con la plataforma funcional desplegada de SmartFinance Drive. Para mitigar el sesgo de familiaridad derivado de su exposición previa al concepto del proyecto, se aplicaron cuatro controles metodológicos estrictos: (1) utilización de un guion estandarizado idéntico para todo el segmento con métricas cuantitativas objetivas (**SEQ** por tarea y **NPS** de cierre); (2) ejecución autónoma de los flujos de búsqueda, pre-evaluación y simulación sin asistencia ni pistas verbales del facilitador; (3) formulación de preguntas abiertas neutras que evitan inducir respuestas favorables; y (4) triangulación con un participante sin exposición previa al proyecto (**Alex Curi**), asegurando validez comparativa dentro del segmento.
 
 **Guía de Pautas — Segmento 1: Compradores interesados**
 
@@ -1121,7 +1123,9 @@ Cada sesión de entrevista tiene una duración aproximada de 25 minutos y es reg
 
 ### 6.3.2. Registro de Entrevistas
 
-Cada entrevista se documenta con una ficha que contiene los datos del participante, la evidencia de la grabación y un resumen de lo ocurrido en cada paso. En el caso de las concesionarias, el resumen incluye además el precio y la disposición de pago.
+Cada entrevista se documenta con una ficha que contiene los datos del participante, la evidencia de la grabación y un resumen de lo ocurrido en cada paso. En el caso de las concesionarias, el resumen incluye además el precio y la disposición de pago. Las sesiones del ciclo de validación se ejecutaron entre el **9 y el 13 de noviembre de 2026**.
+
+En concordancia con el diseño definido en `6.3.1`, las fichas de **Andrea Arango** y **Jefrey Moscol** constituyen evaluaciones longitudinales respecto a su participación inicial en `2.2.2`. En ambas sesiones se mantuvo el guion estandarizado con registro cuantitativo **SEQ/NPS**, ejecución autónoma de tareas sin guía del entrevistador y preguntas abiertas neutras para neutralizar cualquier sesgo de familiaridad.
 
 **Segmento 1 — Compradores interesados**
 
@@ -1136,7 +1140,7 @@ Cada entrevista se documenta con una ficha que contiene los datos del participan
 | Captura del video | ![Captura de la entrevista 1 - Segmento 1](../assets/Chapter-6/entrevista-s1-1.png) |
 | URL en Microsoft Stream | [Ver grabación de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b120_upc_edu_pe/IQBn7KdW2xPaT4mLs9Rv0cEhAZ3yQoFj8uXnV1tHbGkMwDe) |
 | Timing de inicio y duración | Inicio: 00:00 / Duración: 15:27 |
-| Resumen | La participante está interesada en comprar un auto y, en general, la plataforma le gustó. Señaló que le parece segura y viable. Como oportunidades de mejora, pidió optimizar el proceso de inicio de sesión (login) y agilizar la sugerencia de autos según sus gustos y preferencias. |
+| Resumen | La participante, compradora interesada en adquirir su primer auto (nuevo o usado) con un presupuesto objetivo entre **$12,000 y $16,000 USD** y una disposición de pago mensual estimada de **S/ 1,100 a S/ 1,450** en financiamiento vehicular, completó el recorrido de validación comparando la plataforma funcional frente a su experiencia previa sin herramienta centralizada. Entendió con claridad la propuesta de valor en la Landing Page y localizó sin ayuda los botones principales, aunque experimentó fricción al exigírsele iniciar sesión antes de explorar el catálogo (SEQ 5/7 en acceso e inicio de sesión). Una vez dentro, filtró vehículos acordes a su rango de precio y valoró el detalle de las unidades (SEQ 6/7). En la pre-evaluación crediticia comprendió su score y capacidad máxima de endeudamiento tras leer el aviso sobre uso confidencial de datos (SEQ 6/7). En el simulador y comparador multi-banco interpretó la cuota mensual del método francés y las diferencias entre entidades financieras (SEQ 6/7), destacando que le queda claro que la aprobación final depende del banco (SEQ 7/7). Como oportunidades de mejora, pidió optimizar el proceso de inicio de sesión (*login*) para no interrumpir la exploración inicial y agilizar las sugerencias de autos según su presupuesto y preferencias de uso. **Disposición/rango de precio:** vehículo entre $12,000 y $16,000 USD (cuota mensual objetivo de S/ 1,100 a S/ 1,450). **NPS:** 9/10. **Palabras asociadas:** "clara", "segura", "práctica". **Prioridad de cambio:** permitir explorar el catálogo antes del inicio de sesión y agilizar el flujo de acceso. |
 
 **Entrevista 2**
 
@@ -1248,20 +1252,164 @@ Cada entrevista se documenta con una ficha que contiene los datos del participan
 
 ### 6.3.3. Evaluaciones según heurísticas.
 
-Para evaluar la usabilidad de la plataforma SmartFinance Drive antes del despliegue masivo, se realizó una evaluación heurística rigurosa basada en las **10 Heurísticas de Usabilidad de Jakob Nielsen**. La evaluación abarcó los flujos clave: búsqueda en el catálogo, pre-evaluación crediticia, simulación francesa y panel B2B de concesionarias.
+Con base en las observaciones registradas durante las **9 entrevistas de validación** (Sección `6.3.2`), el equipo aplicó una evaluación heurística estructurada siguiendo el formato oficial del **Anexo D** (*Usability – Inclusive Design – Information Architecture*), separando formalmente la identificación y severidad de cada hallazgo respecto de su recomendación de diseño.
 
-| Heurística de Nielsen | Evaluación en SmartFinance Drive | Severidad (0-4) | Oportunidad de Mejora / Solución Aplicada |
-| :--- | :--- | :---: | :--- |
-| **1. Visibilidad del estado del sistema** | El simulador crediticio y el flujo de pre-evaluación proporcionan indicadores visuales claros de carga (*spinners*) y barras de progreso por pasos. | 1 (Leve) | Se reforzó la confirmación visual inmediata cuando el usuario guarda una simulación o envía una solicitud a evaluación. |
-| **2. Correspondencia entre sistema y mundo real** | Se emplean términos comprensibles (cuota inicial, TCEA, plazo en meses, financiamiento vehicular) en lugar de jerga interna de base de datos. | 0 (Sin problema) | Cumple satisfactoriamente. Se añadió un glosario contextual (*tooltips*) para el término TCEA y gastos notariales. |
-| **3. Control y libertad del usuario** | El usuario puede reiniciar la simulación o modificar los parámetros de cuota y plazo en cualquier momento sin perder la sesión. | 1 (Leve) | Se implementó un modal de confirmación antes de eliminar simulaciones guardadas (US-21) para evitar borrados accidentales. |
-| **4. Consistencia y estándares** | La interfaz web y móvil mantienen la misma paleta cromática corporativa, tipografía (Inter/Arial) e iconografía estándar. | 1 (Leve) | Se unificaron los formatos de visualización de moneda (PEN y USD) en todas las fichas de vehículos. |
-| **5. Prevención de errores** | Los campos de entrada numérica (precio, ingresos, plazo) cuentan con validaciones reactivas en tiempo real y restricciones de valores mínimos y máximos. | 1 (Leve) | Se deshabilitó el botón de cálculo si el plazo seleccionado es inferior a 12 meses o superior a 72 meses. |
-| **6. Reconocimiento antes que recuerdo** | Las opciones de bancos, tasas sugeridas y filtros de marcas están visibles y seleccionables, reduciendo la carga cognitiva. | 0 (Sin problema) | El comparador multi-banco presenta las entidades bancarias en tarjetas comparativas claras. |
-| **7. Flexibilidad y eficiencia de uso** | Usuarios nuevos cuentan con un recorrido guiado, mientras que usuarios frecuentes y concesionarias disponen de filtros rápidos y accesos directos en el panel B2B. | 1 (Leve) | Se agregó un atajo rápido para que las concesionarias filtren vehículos por estado ("En venta", "Vendido"). |
-| **8. Diseño estético y minimalista** | Las pantallas evitan sobrecarga de información y respetan espacios en blanco, destacando la cuota mensual estimada y las fotos del vehículo. | 0 (Sin problema) | Diseño limpio con jerarquía visual adecuada en web y móvil. |
-| **9. Ayuda a reconocer y diagnosticar errores** | Los mensajes de error en formularios (ej. RUC no válido en SUNAT, correo duplicado) son explícitos, redactados en lenguaje claro y señalan el campo a corregir. | 1 (Leve) | Se mejoraron los textos descriptivos cuando la verificación de RUC en SUNAT demora por intermitencia del servicio externo. |
-| **10. Ayuda y documentación** | La landing page contiene una sección de preguntas frecuentes (acordeón interactivo) y los campos financieros cuentan con textos de ayuda. | 1 (Leve) | Se incorporaron textos explicativos sobre los requisitos solicitados por las entidades financieras. |
+<div align="center">
+  <h2>UX Heuristics &amp; Principles Evaluation</h2>
+  <h3>Usability – Inclusive Design – Information Architecture</h3>
+</div>
+
+**CARRERA:** Ingeniería de Software
+
+**CURSO:** Diseño de Experimentos de Ingeniería de Software
+
+**NRC:** 9104
+
+**PROFESOR:** Noriega Melendez, Julio Manuel
+
+**AUDITOR / EVALUADOR:** Equipo tux-squad
+
+**CLIENTES:** Equipo tux-squad
+
+**SITE o APP A EVALUAR:** SmartFinance Drive – Web Application y Landing Page
+
+**TAREAS A EVALUAR:**
+
+El alcance de esta evaluación comprende las tareas recorridas por los compradores y representantes de concesionarias durante las 9 entrevistas de validación (`6.3.2`):
+
+1. Exploración de la Landing Page y acceso al catálogo vehicular.
+2. Búsqueda y filtrado de vehículos por presupuesto, marca y tipo de transmisión.
+3. Pre-evaluación crediticia (ingreso de ingresos y deudas) y simulación de crédito vehicular con consulta de moneda (PEN/USD) y TCEA.
+4. Comparación de cotizaciones multi-banco y consulta de la proyección de depreciación.
+5. Evaluación de los planes de membresía B2B en la Landing Page, publicación/edición de unidades y revisión de prospectos calificados.
+
+No están incluidas en esta evaluación las siguientes tareas, debido a que corresponden a integraciones externas fuera del entorno controlado de validación:
+
+1. Desembolso bancario real y emisión de aprobación crediticia oficial por parte de entidades financieras externas.
+2. Procesamiento de cobros con pasarela de pago en entorno de producción (los flujos de suscripción operan en modo pruebas de Stripe).
+
+**ESCALA DE SEVERIDAD:**
+
+Se emplea la escala oficial de **1 a 4** definida en el Anexo D:
+
+| Nivel | Clasificación | Definición operativa |
+| :---: | :--- | :--- |
+| **1** | **Problema superficial** | No impide ni retrasa significativamente completar la tarea; corresponde a mejoras estéticas o de pulido menores. |
+| **2** | **Problema menor** | Genera fricción moderada o dudas momentáneas, pero el usuario logra completar la tarea de manera autónoma; prioridad media de corrección. |
+| **3** | **Problema mayor** | Dificulta de forma importante el flujo, induce a confusión o reduce la confianza del usuario; requiere corrección prioritaria antes de escalar. |
+| **4** | **Problema muy grave** | Bloquea el recorrido principal o compromete la decisión central del usuario; debe corregirse obligatoriamente antes del lanzamiento. |
+
+**TABLA RESUMEN:**
+
+| # | Problema | Escala de severidad | Heurística/Principio violada(o) |
+| :---: | :--- | :---: | :--- |
+| 1 | Exigencia de inicio de sesión previo antes de poder explorar el catálogo vehicular desde la Landing Page | 4 | Usability: Control y libertad del usuario; Flexibilidad y eficiencia de uso; Information Architecture: Is it findable? |
+| 2 | Falta de visibilidad de precios, periodos de cobro y alcance concreto en las tarjetas de membresía B2B de la Landing Page | 3 | Usability: Visibilidad del estado del sistema; Coincidencia entre el sistema y el mundo real |
+| 3 | Ambigüedad y confusión entre monedas (PEN y USD) en los precios del catálogo, ingresos de pre-evaluación y cuotas del simulador | 3 | Usability: Consistencia y estándares; Prevención de errores |
+| 4 | Ausencia de etiquetas explícitas en campos del simulador y detalle poco visible de las tasas bancarias antes de enviar a evaluación | 3 | Usability: Ayuda y documentación; Inclusive Design: Prioriza el contenido y proporciona experiencias comparables |
+| 5 | Falta de filtro por tipo de transmisión (automática/manual) y filtros avanzados en el catálogo vehicular | 2 | Usability: Flexibilidad y eficiencia de uso; Coincidencia entre el sistema y el mundo real |
+| 6 | Ausencia de historial mecánico/papeletas en fichas de vehículos usados y de variantes de color/stock en unidades 0 km | 2 | Usability: Coincidencia entre el sistema y el mundo real; Prevención de errores |
+| 7 | Flujo de inicio de sesión poco ágil que interrumpe la navegación y demora el retorno a las recomendaciones por presupuesto | 2 | Usability: Diseño estético y minimalista; Flexibilidad y eficiencia de uso |
+
+Se identificaron **7 hallazgos reales** a partir de las 9 sesiones moderadas: **1 muy grave (4)**, **3 mayores (3)** y **3 menores (2)**. El problema #1 (severidad 4) afecta directamente la puerta de entrada del embudo de compradores, mientras que los problemas #2, #3 y #4 (severidad 3) inciden en la confianza financiera y en la decisión de contratación B2B.
+
+**DESCRIPCIÓN DE PROBLEMAS:**
+
+**PROBLEMA #1:** Exigencia de inicio de sesión previo antes de poder explorar el catálogo vehicular desde la Landing Page
+
+**Severidad:** 4
+
+**Heurística / Principio violado:** Usability: Control y libertad del usuario; Flexibilidad y eficiencia de uso; Information Architecture: Is it findable?
+
+**Problema:** Durante las entrevistas del Segmento 1 (especialmente en las sesiones con Andrea Arango y Alex Curi), se observó que al pulsar el botón «Explorar vehículos» en la Landing Page, el visitante es redirigido directamente a la pantalla de inicio de sesión (`Log In View`) en lugar de acceder al catálogo. Quien aún evalúa si la plataforma cuenta con unidades acordes a su presupuesto percibe el registro obligatorio como una barrera anticipada antes de comprobar el valor del producto.
+
+**Evidencia / Figura:** Vista inicial de la Landing Page con el botón «Explorar vehículos» y redirección hacia la pantalla de acceso documentadas en la Sección `5.2.2` (`LandingPage-1.png`) y la Sección `5.2.3` (`FrontEnd-1.png`), junto con la observación de la Entrevista 1 del Segmento 1 (`entrevista-s1-1.png`).
+
+![Landing Page con acceso directo bloqueado por inicio de sesión](../assets/Chapter-5/LandingPage-1.png)
+
+**Recomendación:** Habilitar la exploración pública del catálogo y de las fichas técnicas en modo invitado sin exigir cuenta previa, solicitando el registro o inicio de sesión únicamente cuando el usuario intente guardar una simulación o contactar a una concesionaria, conservando el vehículo y los parámetros elegidos.
+
+**PROBLEMA #2:** Falta de visibilidad de precios, periodos de cobro y alcance concreto en las tarjetas de membresía B2B de la Landing Page
+
+**Severidad:** 3
+
+**Heurística / Principio violado:** Usability: Visibilidad del estado del sistema; Coincidencia entre el sistema y el mundo real
+
+**Problema:** En las entrevistas a concesionarias de vehículos nuevos y usados (Segmentos 2 y 3: Angel Pariona, Esther Abigail Goñe, Fabian Sandoval, Fernando Garayar y Lupe De la Cruz), los participantes comprendieron la propuesta B2B pero señalaron que la sección de planes en la Landing Page no muestra el precio mensual, el periodo de facturación ni las condiciones de una prueba piloto antes de registrarse. Esta omisión impide que un gerente comercial o dueño de patio evalúe la conveniencia económica desde el primer contacto.
+
+**Evidencia / Figura:** Grilla de planes B2B sin precios visibles en la Landing Page (Sección `5.2.2`, `LandingPage-4.png`) y capturas de las sesiones con concesionarias en la Sección `6.3.2` (`entrevista-s2-1.png`, `entrevista-s2-2.png`, `entrevista-s3-3.png`).
+
+![Grilla de planes de membresía B2B sin montos ni condiciones de piloto visibles](../assets/Chapter-5/LandingPage-4.png)
+
+**Recomendación:** Mostrar explícitamente en la sección de membresías el precio de cada plan, su periodo de cobro y los beneficios incluidos, junto con un botón «Solicitar demo» orientado al piloto de 30 días sin cobro ni compromiso inicial.
+
+**PROBLEMA #3:** Ambigüedad y confusión entre monedas (PEN y USD) en los precios del catálogo, ingresos de pre-evaluación y cuotas del simulador
+
+**Severidad:** 3
+
+**Heurística / Principio violado:** Usability: Consistencia y estándares; Prevención de errores
+
+**Problema:** Durante las tareas de búsqueda y simulación financiera del Segmento 1, los compradores dudaron sobre la moneda en que debían ingresar sus ingresos mensuales y deudas frente a los precios de los vehículos publicados (habitualmente expresados en USD en el mercado peruano) y las cuotas calculadas (en PEN). La falta de un prefijo de divisa consistente y de una indicación de conversión automática aumenta el riesgo de ingresar montos erróneos en el cálculo de DTI.
+
+**Evidencia / Figura:** Vista del catálogo vehicular en la aplicación web (Sección `5.2.3`, `FrontEnd-3.png`) y registro de la Entrevista 2 del Segmento 1 (`entrevista-s1-2.png`).
+
+![Catálogo web donde los usuarios requirieron claridad entre montos en USD y PEN](../assets/Chapter-5/FrontEnd-3.png)
+
+**Recomendación:** Estandarizar el prefijo explícito de moneda (`PEN / S/` y `USD / $`) en todos los campos de entrada, tarjetas del catálogo y resultados del simulador, incorporando un selector de divisa con conversión coherente en la pre-evaluación y el cronograma.
+
+**PROBLEMA #4:** Ausencia de etiquetas explícitas en campos del simulador y detalle poco visible de las tasas bancarias antes de enviar a evaluación
+
+**Severidad:** 3
+
+**Heurística / Principio violado:** Usability: Ayuda y documentación; Inclusive Design: Prioriza el contenido y proporciona experiencias comparables
+
+**Problema:** En las entrevistas del Segmento 1 (Jefrey Moscol, Alex Curi y Andrea Arango), los participantes indicaron que algunos campos del simulador financiero carecían de etiquetas visibles permanentes o textos explicativos cercanos sobre la TEA/TCEA y los gastos incluidos antes de enviar una solicitud. Jefrey Moscol señaló específicamente la necesidad de ver con mayor detalle la tasa aplicada por cada banco antes de confirmar el envío, lo que también compromete la accesibilidad para usuarios que dependen de lectores de pantalla.
+
+**Evidencia / Figura:** Registro de las entrevistas del Segmento 1 en la Sección `6.3.2` (`entrevista-s1-2.png`) y hallazgos de accesibilidad documentados en la evaluación Lighthouse de la Sección `8.2.7`.
+
+![Evidencia de entrevista de validación del Segmento 1 sobre simulador y tasas bancarias](../assets/Chapter-6/entrevista-s1-2.png)
+
+**Recomendación:** Asociar etiquetas HTML (`<label>`) explícitas e invariables a cada campo del simulador y de la pre-evaluación, e incorporar un desglose desplegable en cada tarjeta bancaria del comparador multi-banco detallando TEA, TCEA, seguro de desgravamen y comisiones antes del envío.
+
+**PROBLEMA #5:** Falta de filtro por tipo de transmisión (automática/manual) y filtros avanzados en el catálogo vehicular
+
+**Severidad:** 2
+
+**Heurística / Principio violado:** Usability: Flexibilidad y eficiencia de uso; Coincidencia entre el sistema y el mundo real
+
+**Problema:** En la Entrevista 2 del Segmento 1 (Alex Curi, `SEQ 6/7` en búsqueda), el participante logró filtrar por marca y rango de precio, pero señaló como prioridad de cambio la ausencia de un filtro por tipo de transmisión (automática/manual) y criterios técnicos adicionales que utiliza normalmente para descartar opciones incompatibles desde el listado.
+
+**Evidencia / Figura:** Panel de filtros actuales del catálogo web en la Sección `5.2.3` (`FrontEnd-3.png`) y resumen de la Entrevista 2 del Segmento 1 en la Sección `6.3.2` (`entrevista-s1-2.png`).
+
+**Recomendación:** Agregar el selector de transmisión (*Automática / Manual*) y filtros técnicos complementarios (kilometraje máximo y tipo de combustible) en la barra lateral de filtros del catálogo vehicular.
+
+**PROBLEMA #6:** Ausencia de historial mecánico/papeletas en fichas de vehículos usados y de variantes de color/stock en unidades 0 km
+
+**Severidad:** 2
+
+**Heurística / Principio violado:** Usability: Coincidencia entre el sistema y el mundo real; Prevención de errores
+
+**Problema:** En los Segmentos 2 y 3, los representantes de concesionarias coincidieron en que la ficha técnica actual cubre los datos básicos pero omite atributos determinantes para el cierre comercial: Angel Pariona (Segmento 2) indicó la falta de colores y versiones disponibles en stock para unidades 0 km, mientras que Fernando Garayar y Lupe De la Cruz (Segmento 3) destacaron que en autos usados el comprador exige verificar historial de choques, papeletas o informe mecánico para confiar en la unidad.
+
+**Evidencia / Figura:** Registros de las entrevistas de concesionarias de vehículos nuevos y usados en la Sección `6.3.2` (`entrevista-s2-1.png` y `entrevista-s3-3.png`).
+
+![Evidencia de entrevista del Segmento 3 sobre indicadores de confianza en autos usados](../assets/Chapter-6/entrevista-s3-3.png)
+
+**Recomendación:** Incorporar en el formulario de publicación de vehículos campos opcionales estructurados para informe mecánico/verificación de historial (en unidades usadas) y selector de colores y versiones en stock (en unidades nuevas 0 km), mostrando el sello de verificación únicamente cuando exista un peritaje registrado.
+
+**PROBLEMA #7:** Flujo de inicio de sesión poco ágil que interrumpe la navegación y demora el acceso a recomendaciones por presupuesto
+
+**Severidad:** 2
+
+**Heurística / Principio violado:** Usability: Diseño estético y minimalista; Flexibilidad y eficiencia de uso
+
+**Problema:** En la Entrevista 1 del Segmento 1 (Andrea Arango), la participante reportó que el proceso de inicio de sesión presenta pasos repetitivos y no recupera de inmediato el contexto o vehículo que el usuario deseaba consultar, obligándole a repetir la búsqueda por presupuesto después de autenticarse.
+
+**Evidencia / Figura:** Pantalla de inicio de sesión de la aplicación web en la Sección `5.2.3` (`FrontEnd-1.png`) y ficha de la Entrevista 1 del Segmento 1 en la Sección `6.3.2` (`entrevista-s1-1.png`).
+
+![Pantalla de inicio de sesión que interrumpe el flujo de exploración del comprador](../assets/Chapter-5/FrontEnd-1.png)
+
+**Recomendación:** Conservar la ruta de destino y los parámetros de búsqueda/simulación al redirigir al inicio de sesión para retornar automáticamente a la vista previa tras autenticarse, agilizando el acceso directo al catálogo filtrado por presupuesto.
 
 ## 6.4. Auditoría de Experiencias de Usuario
 

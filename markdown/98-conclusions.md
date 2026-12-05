@@ -1,45 +1,49 @@
-# Conclusiones y Recomendaciones
+# Conclusiones
 
-## Conclusiones
+## Conclusiones y recomendaciones
 
-Al cierre del presente informe, el equipo **tux-squad** ha implementado SmartFinance Drive como un marketplace B2B2C de vehículos nuevos y usados con financiamiento, cuyo alcance está definido por las historias de usuario US-01 a US-22 (incluyendo las historias de captación y presentación de la Landing Page US-01 a US-04). La aplicación web (Web) concentra la funcionalidad para los cuatro roles de la plataforma (cliente, concesionario, entidad financiera y administrador), mientras que la aplicación móvil Android (Mobile) permite a los usuarios acceder al catálogo, consultar detalles de vehículos, realizar simulaciones y gestionar su perfil. A partir del trabajo realizado en los Sprints 1 y 2 y de las pruebas documentadas, se presentan las siguientes conclusiones.
+### Conclusiones
 
-* **Presentación del producto (Landing):** La Landing Page (US-01 a US-04), desplegada de forma estática en Vercel, comunica la propuesta de valor a las dos audiencias de la plataforma, compradores y concesionarias, y presenta los planes de membresía B2B. Con ello se establece un primer punto de contacto con el visitante y un acceso directo al registro.
+Al cierre del **Trabajo Final (TB2)**, el equipo **tux-squad** consolidó **SmartFinance Drive** como un marketplace automotriz B2B2C de vehículos nuevos y usados con financiamiento, integrando su arquitectura base (`US-01` a `US-22`, Spikes y Technical Stories) con las mejoras e instrumentación experimental del flujo To-Be (`US-23` a `US-54`, `SP-03`). A partir del desarrollo, verificación, validación con usuarios reales y experimentación ejecutada a lo largo de los Sprints 1 a 4, se establecen las siguientes conclusiones:
 
-* **Catálogo y exploración de vehículos (Web / Backend):** Se implementaron el catálogo con búsqueda y filtros (US-16, US-17), el detalle del vehículo (US-18) y la publicación, edición, eliminación y listado de vehículos por parte de la concesionaria (US-11, US-12, US-13, US-14, US-15). El backend en Spring Boot con PostgreSQL y migraciones Flyway sostiene esta funcionalidad, lo que confirma la viabilidad de exponer el inventario de las concesionarias en un catálogo unificado.
+* **Propuesta de valor y captación en Landing Page (As-Is y To-Be):** La Landing Page estática desplegada en Vercel (`smartfinance-drive-landingpage`) comunica con claridad la propuesta comercial para compradores y concesionarias (`US-01` a `US-04`), incorpora planes transparentes con precios y solicitud de demo (`US-28`, `US-29`), suprime textos provisionales o avisos de demostración en producción (`US-51`, `US-52`) y captura eventos de navegación del plan de seguimiento (`US-45`).
+* **Catálogo unificado, financiamiento y evaluación bancaria (Web / Backend):** La aplicación web responsiva en Vue.js (`smartfinance-drive-webapp`) y la API RESTful en Spring Boot (`smartfinance-drive-platform`) cubren de extremo a extremo la gestión de inventario de concesionarias (`US-11` a `US-15`, `US-31` a `US-33`), la exploración sin fricción de catálogo y detalle (`US-16` a `US-18`, `US-41`, `US-42`), la pre-evaluación crediticia previa y simulación bajo el método francés con TCEA, TIR, VAN y depreciación (`US-19` a `US-21`, `US-23` a `US-25`, `US-34` a `US-38`) y el dictamen oficial exclusivo por parte de la entidad financiera (`US-22`, `US-26`, `US-27`), verificando identidad con Factiliza (DNI) y Chequea.pe (RUC).
+* **Calidad verificada y entrega continua (Part II):** La estrategia integral de pruebas del Capítulo VI —pruebas unitarias de entidades, pruebas de integración, escenarios BDD y ejecución de las pruebas de sistema `ST-01` a `ST-18`—, junto con el análisis estático (Checkstyle, SonarLint, ESLint/Prettier, CodeQL, OWASP Dependency-Check) y las auditorías de experiencia de usuario con subsanación de hallazgos (`6.4`), garantiza trazabilidad técnica y funcional. Asimismo, los pipelines de GitHub Actions hacia Vercel, Render y PostgreSQL en Aiven, complementados con monitoreo y alertas continuas (`7.4`), sostienen despliegues reproducibles y observables.
+* **Enfoque experimental y centrado en el usuario (Part III):** La definición de 10 experimentos con hipótesis falsables (`8.1`–`8.2`), la unificación de las To-Be User Stories al ecosistema web (escritorio y vista web móvil responsiva en Vue.js, soportadas por Spring Boot) y la ejecución de entrevistas de validación To-Be (`8.3.4`) permitieron comprobar mejoras clave de usabilidad, accesibilidad y transparencia en los flujos de compra y gestión B2B.
+* **Responsabilidad ética e impacto integral (SO4 y GEES):** La evaluación conjunta mediante el marco GEES (`8.6.2`) y la Matriz de Evaluación Ética y de Impacto confirma que SmartFinance Drive protege datos personales y financieros bajo la Ley N.° 29733, distingue con claridad la pre-evaluación referencial frente a la aprobación bancaria real y reduce desplazamientos presenciales innecesarios en el proceso de compra vehicular.
 
-* **Financiamiento y simulación de crédito (Web / Backend):** La plataforma integra la simulación de crédito vehicular mediante el método francés (US-19, SP-01), con cuota, TCEA, TIR, VAN, cálculo de ratios crediticios y cronograma de pagos, permitiendo consultar (US-20) y gestionar las simulaciones guardadas (US-21). Estas capacidades permiten al cliente comparar alternativas de financiamiento antes de tomar una decisión de compra, sin que la plataforma apruebe créditos: la decisión final corresponde a la entidad financiera.
+### Recomendaciones
 
-* **Evaluación por la entidad financiera (Web / Backend):** El flujo de evaluación oficial de las simulaciones por parte de la entidad financiera registrada (US-22), con resultado aprobado o rechazado y notas, y su verificación mediante RUC (SUNAT/CIIU), diferencian a SmartFinance Drive de un simple simulador y distribuyen con claridad las responsabilidades: la plataforma estima el riesgo y la entidad financiera decide.
+* **Consolidar la recolección cuantitativa de los experimentos restantes:** Mantener activa la telemetría anónima (`POST /api/v1/analytics/events`) y la asignación balanceada de cohortes (`GET /api/v1/experiments/{experimentId}/assignment`) hasta alcanzar los tamaños muestrales objetivos y completar el análisis estadístico comparativo y los aprendizajes en la sesión de Shareback (`8.4`–`8.5`).
+* **Sostener mejoras continuas de accesibilidad y rendimiento web móvil:** Ejecutar auditorías periódicas con Google Lighthouse y lectores de pantalla tras cada despliegue para garantizar etiquetas de formulario, atributos ARIA, contraste WCAG 2.2 y correcta visualización entre 360 px y 1024 px (`US-53`).
+* **Ampliar la cobertura automatizada sobre flujos To-Be:** Extender las pruebas de integración y extremo a extremo hacia los nuevos endpoints de analítica experimental, comparación multi-banco (`US-26`), resumen semanal por correo (`US-30`) y agendamiento de pruebas de manejo (`US-39`, `US-40`).
+* **Preservar la gobernanza de datos y observabilidad en producción:** Mantener la anonimización estricta en la analítica de producto, conservar los secretos fuera del repositorio y monitorear de forma continua las alertas de latencia y disponibilidad en Render y Aiven.
 
-* **Membresías y valor para la concesionaria (Web / Backend):** Los planes de membresía para concesionarias (US-03), junto con el control del inventario (US-11) y la interacción comercial para prospectos calificados, sustentan el modelo de negocio basado en la exposición del inventario y en información útil para la gestión comercial.
+---
 
-* **Aplicación móvil (Mobile):** La aplicación Android desarrollada en Kotlin con Jetpack Compose permite a los usuarios explorar vehículos, consultar detalles técnicos y de financiamiento, y gestionar su perfil desde dispositivos móviles, asegurando una experiencia ágil y responsiva.
+# Video App Validation
 
-* **Calidad y entrega continua (Backend / DevOps):** La estrategia de pruebas del Capítulo VI (pruebas unitarias, de integración, BDD y de sistema) y las prácticas de integración y despliegue del Capítulo VII, apoyadas en GitHub Actions, Render y Vercel, brindan trazabilidad entre las historias de usuario, el código y los entornos de ejecución.
+En esta sección se documenta el video demostrativo de validación de **SmartFinance Drive** en funcionamiento sobre los entornos web desplegados, evidenciando los flujos end-to-end implementados en la Landing Page (`smartfinance-drive-landingpage`), la Aplicación Web responsiva (`smartfinance-drive-webapp`) y el Backend RESTful (`smartfinance-drive-platform`) junto con las sesiones de validación con usuarios reales.
 
-* **Aspectos pendientes:** Aún deben completarse la ejecución y el registro de resultados de las pruebas de sistema (ST-01 a ST-18) y la validación de las historias de la aplicación móvil en su propio cliente. Asimismo, parte de los registros de los Sprint Reviews y Retrospectives del Sprint 2 se encuentra por completar.
+* **Contenido principal:** Recorrido de extremo a extremo por los flujos validados de comprador (exploración del catálogo sin cuenta, ficha con cuota ajustable y depreciación, pre-evaluación crediticia, simulación guiada y comparación multi-banco) y de concesionaria (planes transparentes, gestión autónoma de inventario, estadísticas y prospectos).
+* **Duración:** [POR COMPLETAR: mm:ss]
+* **Enlace en Microsoft Stream / OneDrive / YouTube:** [POR COMPLETAR: URL del Video App Validation]
 
-**Conclusiones (Avance al Hito 3)**
+**[POR COMPLETAR: Captura de pantalla representativa (thumbnail) del Video App Validation]**
 
-* **Validación empírica mediante Experiment-Driven Development:** La estructuración y ejecución de las fases de planificación, diseño, experimentación, análisis y aprendizaje continuo permitieron contrastar las hipótesis de negocio de SmartFinance Drive con evidencia real en los entornos web y móvil, demostrando que la integración de filtros guiados por presupuesto y la pre-evaluación crediticia reducen significativamente la fricción en la toma de decisiones del comprador.
+---
 
-* **Madurez operativa con prácticas DevOps integrales:** La incorporación del monitoreo continuo (Continuous Monitoring, alertas y notificaciones) junto con los pipelines de CI/CD garantiza la disponibilidad, observabilidad y rápida detección de incidencias en producción, asegurando una experiencia confiable para compradores y concesionarias.
+# Video About-the-Team
 
-* **Evolución iterativa centrada en el usuario:** Las 9 entrevistas adicionales de validación realizadas en este ciclo, sumadas a las evaluaciones heurísticas y auditorías UX, permitieron identificar cuellos de botella en la navegación y convertir los hallazgos directamente en historias de usuario To-Be priorizadas para mejorar la usabilidad y conversión de la plataforma.
+En esta sección se presenta el video **About-the-Team** del equipo **tux-squad**, en el que los integrantes exponen su organización bajo el marco de trabajo Scrum, la distribución de roles técnicos en frontend, backend, diseño UX/UI, aseguramiento de calidad y prácticas DevOps, y las principales lecciones aprendidas durante el desarrollo de **SmartFinance Drive**.
 
-## Recomendaciones
+* **Integrantes participantes (`tux-squad`):**
+  * **Acosta Elera, Abraam Bernabe** (`@AbraamAcostae`) — Desarrollo Mobile.
+  * **Castillo Yataco, Mauricio Sebastian** (`@M4uricioCastillo`) — Calidad, Verificación, Auditoría UX, Ética y Diseño Experimental.
+  * **Cotrina Siclla, Sofia Alessandra** (`@IamAndreek`) — Documentación, UX/UI, DevOps, Entrevistas To-Be y Experimentación.
+  * **Jonseck Choque, Oliver** (`@Olizzy-upc`) — Pruebas de Sistema, Diseño Experimental, Métricas y Producción Audiovisual.
+  * **Machacca Soto, Aldo Jeanfranco** (`@MarkOne-dev`) — Desarrollo Web Frontend y Backend.
+* **Duración:** [POR COMPLETAR: mm:ss]
+* **Enlace en Microsoft Stream / OneDrive / YouTube:** [POR COMPLETAR: URL del Video About-the-Team]
 
-Considerando el estado actual del producto, se establecen las siguientes recomendaciones realistas para los próximos ciclos del proyecto:
-
-* **Completar la validación de extremo a extremo:** Ejecutar los casos de sistema ST-01 a ST-18 sobre una versión candidata, registrar los resultados obtenidos y ampliar progresivamente la cobertura hacia las historias de la aplicación web que aún no cuentan con casos automatizados, como el ordenamiento y búsqueda avanzada (US-17), la comparación de cotizaciones multi-banco (US-19) y la gestión de simulaciones (US-20).
-
-* **Reforzar la evaluación de solicitudes:** Consolidar el flujo de evaluación de la entidad financiera (US-22) y la notificación por correo del resultado (SP-02, TS-03), verificando los tiempos de entrega y el manejo de errores del servicio de correo transaccional.
-
-* **Validar con usuarios reales:** Realizar sesiones de prueba de usabilidad con clientes, concesionarias y entidades financieras sobre los flujos de simulación, publicación de vehículos y evaluación, a fin de contrastar las hipótesis del proceso Lean UX con el comportamiento observado.
-
-* **Optimizar la experiencia móvil:** Continuar ampliando la cobertura de pruebas y optimizar el rendimiento de la aplicación Android en la navegación del catálogo y la visualización de fichas de vehículos.
-
-* **Fortalecer la seguridad y la observabilidad:** Mantener la gestión de secretos fuera del código fuente, revisar periódicamente las reglas de autorización por rol y habilitar monitoreo de los servicios desplegados en Render para detectar fallos tempranamente.
-
-* **Mantener la separación de entornos de despliegue:** La Landing Page debe permanecer desplegada de forma estática en Vercel, mientras que la aplicación web debe seguir optimizando el manejo de tokens (JWT) y del estado global (Pinia) para proteger las rutas privadas.
+**[POR COMPLETAR: Captura de pantalla representativa (thumbnail) del Video About-the-Team]**

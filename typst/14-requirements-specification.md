@@ -31,17 +31,19 @@ En esta sección se definen los requisitos funcionales, no funcionales y técnic
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Epic**                  | Landing Page y captación                                                             |
 +---------------------------+--------------------------------------------------------------------------------------+
-| **Description**           | Como Visitante, quiero visualizar información general de la plataforma, para conocer |
-|                           | su propósito, funcionamiento y propuesta de valor antes de registrarme.              |
+| **Description**           | Como Visitante, quiero visualizar información general de la plataforma en la Landing |
+|                           | Page web, para conocer su propósito, funcionamiento y propuesta de valor antes de    |
+|                           | registrarme.                                                                         |
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Acceptance Criteria**   | **Escenario 1 — Visualización de información**\                                      |
-|                           | **Dado** que el visitante accede a la plataforma,\                                   |
+|                           | **Dado** que el visitante accede a la Landing Page web,\                             |
 |                           | **Cuando** consulta la información general del servicio,\                            |
-|                           | **Entonces** puede visualizar información general sobre la plataforma y sus\         |
+|                           | **Entonces** puede visualizar información general sobre la plataforma y sus          |
 |                           | principales funcionalidades.\                                                        |
 |                           | \                                                                                    |
 |                           | **Escenario 2 — Navegación de información**\                                         |
-|                           | **Dado** que el visitante consulta la información de la plataforma,\                 |
+|                           | **Dado** que el visitante consulta la información de la plataforma en la Landing     |
+|                           | Page web,\                                                                           |
 |                           | **Cuando** explora sus diferentes contenidos y servicios,\                           |
 |                           | **Entonces** puede acceder a la información presentada de manera clara y organizada. |
 +---------------------------+--------------------------------------------------------------------------------------+
@@ -59,18 +61,18 @@ En esta sección se definen los requisitos funcionales, no funcionales y técnic
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Epic**                  | Landing Page y captación                                                             |
 +---------------------------+--------------------------------------------------------------------------------------+
-| **Description**           | Como Visitante, quiero conocer los beneficios de utilizar la plataforma, para        |
-|                           | comprender cómo puede facilitar la búsqueda y gestión de opciones de financiamiento  |
-|                           | vehicular.                                                                           |
+| **Description**           | Como Visitante, quiero conocer los beneficios de utilizar la plataforma en la        |
+|                           | Landing Page web, para comprender cómo puede facilitar la búsqueda y gestión de      |
+|                           | opciones de financiamiento vehicular.                                                |
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Acceptance Criteria**   | **Escenario 1 — Visualización de beneficios**\                                       |
-|                           | **Dado** que el visitante accede a la plataforma,\                                   |
+|                           | **Dado** que el visitante accede a la Landing Page web,\                             |
 |                           | **Cuando** consulta los beneficios de la solución,\                                  |
-|                           | **Entonces** puede visualizar los principales beneficios ofrecidos por la\           |
+|                           | **Entonces** puede visualizar los principales beneficios ofrecidos por la            |
 |                           | plataforma.\                                                                         |
 |                           | \                                                                                    |
 |                           | **Escenario 2 — Información comprensible**\                                          |
-|                           | **Dado** que el visitante revisa los beneficios,\                                    |
+|                           | **Dado** que el visitante revisa los beneficios en la Landing Page web,\             |
 |                           | **Cuando** analiza cada propuesta de valor,\                                         |
 |                           | **Entonces** la información se presenta de forma clara y comprensible.               |
 +---------------------------+--------------------------------------------------------------------------------------+
@@ -88,17 +90,20 @@ En esta sección se definen los requisitos funcionales, no funcionales y técnic
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Epic**                  | Landing Page y captación                                                             |
 +---------------------------+--------------------------------------------------------------------------------------+
-| **Description**           | Como Visitante, quiero conocer los beneficios de los planes disponibles, para        |
-|                           | identificar qué opción se adapta a las necesidades de una concesionaria.             |
+| **Description**           | Como Visitante, quiero conocer los beneficios de los planes disponibles en la        |
+|                           | Landing Page web, para identificar qué opción se adapta a las necesidades de una     |
+|                           | concesionaria.                                                                       |
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Acceptance Criteria**   | **Escenario 1 — Visualización de planes**\                                           |
-|                           | **Dado** que el visitante requiere evaluar las opciones de suscripción,\             |
+|                           | **Dado** que el visitante accede a la Landing Page web para evaluar las opciones de  |
+|                           | suscripción,\                                                                        |
 |                           | **Cuando** consulta los planes comerciales disponibles,\                             |
-|                           | **Entonces** puede visualizar los planes ofrecidos y sus principales\                |
+|                           | **Entonces** puede visualizar los planes ofrecidos y sus principales                 |
 |                           | características.\                                                                    |
 |                           | \                                                                                    |
 |                           | **Escenario 2 — Comparación de beneficios**\                                         |
-|                           | **Dado** que existen diferentes planes de membresía,\                                |
+|                           | **Dado** que existen diferentes planes de membresía publicados en la Landing Page    |
+|                           | web,\                                                                                |
 |                           | **Cuando** el visitante compara sus características y coberturas,\                   |
 |                           | **Entonces** puede identificar las diferencias entre sus beneficios.                 |
 +---------------------------+--------------------------------------------------------------------------------------+
@@ -116,16 +121,16 @@ En esta sección se definen los requisitos funcionales, no funcionales y técnic
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Epic**                  | Landing Page y captación                                                             |
 +---------------------------+--------------------------------------------------------------------------------------+
-| **Description**           | Como Visitante, quiero acceder al registro desde la plataforma, para crear una       |
-|                           | cuenta y utilizar sus funcionalidades.                                               |
+| **Description**           | Como Visitante, quiero acceder al registro de la aplicación web desde la Landing     |
+|                           | Page web, para crear una cuenta y utilizar sus funcionalidades.                      |
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Acceptance Criteria**   | **Escenario 1 — Acceso al registro**\                                                |
 |                           | **Dado** que el visitante no cuenta con una cuenta registrada,\                      |
-|                           | **Cuando** solicita registrarse en la plataforma,\                                   |
-|                           | **Entonces** la plataforma inicia el proceso de registro de cuenta.\                 |
+|                           | **Cuando** solicita registrarse desde la Landing Page web,\                          |
+|                           | **Entonces** la aplicación web inicia el proceso de registro de cuenta.\             |
 |                           | \                                                                                    |
 |                           | **Escenario 2 — Inicio del registro**\                                               |
-|                           | **Dado** que el visitante inicia el proceso de registro,\                            |
+|                           | **Dado** que el visitante inicia el proceso de registro en la aplicación web,\       |
 |                           | **Cuando** proporciona los datos requeridos para la creación de cuenta,\             |
 |                           | **Entonces** puede ingresar la información necesaria para registrarse.               |
 +---------------------------+--------------------------------------------------------------------------------------+
@@ -143,20 +148,21 @@ En esta sección se definen los requisitos funcionales, no funcionales y técnic
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Epic**                  | Gestión de acceso y cuenta                                                           |
 +---------------------------+--------------------------------------------------------------------------------------+
-| **Description**           | Como Visitante, quiero registrar una cuenta y completar mi perfil personal, para     |
-|                           | acceder a las funcionalidades disponibles para usuarios registrados.                 |
+| **Description**           | Como Visitante, quiero registrar una cuenta y completar mi perfil personal en la     |
+|                           | aplicación web, para acceder a las funcionalidades disponibles para usuarios         |
+|                           | registrados.                                                                         |
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Acceptance Criteria**   | **Escenario 1 — Registro exitoso**\                                                  |
-|                           | **Dado** que el visitante inicia su registro en la plataforma,\                      |
+|                           | **Dado** que el visitante inicia su registro en la aplicación web,\                  |
 |                           | **Cuando** completa correctamente los campos obligatorios y confirma su solicitud,\  |
-|                           | **Entonces** la plataforma crea su cuenta y solicita la verificación del correo\     |
+|                           | **Entonces** la aplicación web crea su cuenta y solicita la verificación del correo  |
 |                           | electrónico.\                                                                        |
 |                           | \                                                                                    |
 |                           | **Escenario 2 — Datos incompletos**\                                                 |
-|                           | **Dado** que el visitante intenta registrarse,\                                      |
+|                           | **Dado** que el visitante intenta registrarse en la aplicación web,\                 |
 |                           | **Cuando** omite información obligatoria o proporciona datos inválidos,\             |
-|                           | **Entonces** la plataforma informa los campos que deben corregirse y no procesa el\  |
-|                           | registro.                                                                            |
+|                           | **Entonces** la aplicación web informa los campos que deben corregirse y no procesa  |
+|                           | el registro.                                                                         |
 +---------------------------+--------------------------------------------------------------------------------------+
 
 <br>
@@ -172,19 +178,20 @@ En esta sección se definen los requisitos funcionales, no funcionales y técnic
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Epic**                  | Gestión de acceso y cuenta                                                           |
 +---------------------------+--------------------------------------------------------------------------------------+
-| **Description**           | Como Usuario Registrado, quiero verificar mi correo electrónico, para confirmar la   |
-|                           | propiedad de mi cuenta y habilitar su uso.                                           |
+| **Description**           | Como Usuario Registrado, quiero verificar mi correo electrónico en la aplicación     |
+|                           | web, para confirmar la propiedad de mi cuenta y habilitar su uso.                    |
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Acceptance Criteria**   | **Escenario 1 — Verificación exitosa**\                                              |
-|                           | **Dado** que el usuario se registró y recibió un código o enlace de verificación,\   |
+|                           | **Dado** que el usuario se registró en la aplicación web y recibió un código o       |
+|                           | enlace de verificación,\                                                             |
 |                           | **Cuando** utiliza un mecanismo de verificación válido,\                             |
-|                           | **Entonces** la plataforma verifica su correo electrónico y actualiza el estado de\  |
-|                           | la cuenta a activa.\                                                                 |
+|                           | **Entonces** la aplicación web verifica su correo electrónico y actualiza el estado  |
+|                           | de la cuenta a activa.\                                                              |
 |                           | \                                                                                    |
 |                           | **Escenario 2 — Enlace inválido o vencido**\                                         |
-|                           | **Dado** que el usuario intenta verificar su correo,\                                |
+|                           | **Dado** que el usuario intenta verificar su correo en la aplicación web,\           |
 |                           | **Cuando** utiliza un código o enlace inválido o vencido,\                           |
-|                           | **Entonces** la plataforma informa que debe solicitar una nueva verificación.        |
+|                           | **Entonces** la aplicación web informa que debe solicitar una nueva verificación.    |
 +---------------------------+--------------------------------------------------------------------------------------+
 
 <br>
@@ -200,20 +207,20 @@ En esta sección se definen los requisitos funcionales, no funcionales y técnic
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Epic**                  | Gestión de acceso y cuenta                                                           |
 +---------------------------+--------------------------------------------------------------------------------------+
-| **Description**           | Como Usuario Registrado, quiero iniciar sesión, para acceder de forma segura a las   |
-|                           | funcionalidades correspondientes a mi cuenta.                                        |
+| **Description**           | Como Usuario Registrado, quiero iniciar sesión en la aplicación web, para acceder de |
+|                           | forma segura a las funcionalidades correspondientes a mi cuenta.                     |
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Acceptance Criteria**   | **Escenario 1 — Inicio de sesión exitoso**\                                          |
 |                           | **Dado** que el usuario posee una cuenta activa y verificada,\                       |
-|                           | **Cuando** proporciona credenciales válidas para autenticarse,\                      |
-|                           | **Entonces** la plataforma inicia su sesión y habilita los permisos\                 |
+|                           | **Cuando** proporciona credenciales válidas para autenticarse en la aplicación web,\ |
+|                           | **Entonces** la aplicación web inicia su sesión y habilita los permisos              |
 |                           | correspondientes a su rol.\                                                          |
 |                           | \                                                                                    |
 |                           | **Escenario 2 — Credenciales incorrectas**\                                          |
-|                           | **Dado** que el usuario intenta autenticarse,\                                       |
+|                           | **Dado** que el usuario intenta autenticarse en la aplicación web,\                  |
 |                           | **Cuando** proporciona credenciales incorrectas,\                                    |
-|                           | **Entonces** la plataforma rechaza el acceso e informa que las credenciales no son\  |
-|                           | válidas.                                                                             |
+|                           | **Entonces** la aplicación web rechaza el acceso e informa que las credenciales no   |
+|                           | son válidas.                                                                         |
 +---------------------------+--------------------------------------------------------------------------------------+
 
 <br>
@@ -229,19 +236,19 @@ En esta sección se definen los requisitos funcionales, no funcionales y técnic
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Epic**                  | Gestión de acceso y cuenta                                                           |
 +---------------------------+--------------------------------------------------------------------------------------+
-| **Description**           | Como Usuario Autenticado, quiero cerrar mi sesión, para finalizar de forma segura mi |
-|                           | acceso a la plataforma.                                                              |
+| **Description**           | Como Usuario Autenticado, quiero cerrar mi sesión en la aplicación web, para         |
+|                           | finalizar de forma segura mi acceso a la plataforma.                                 |
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Acceptance Criteria**   | **Escenario 1 — Cierre exitoso**\                                                    |
-|                           | **Dado** que el usuario tiene una sesión activa,\                                    |
+|                           | **Dado** que el usuario tiene una sesión activa en la aplicación web,\               |
 |                           | **Cuando** solicita cerrar su sesión activa,\                                        |
-|                           | **Entonces** la plataforma finaliza la sesión activa y revoca el acceso a recursos\  |
-|                           | protegidos.\                                                                         |
+|                           | **Entonces** la aplicación web finaliza la sesión activa y revoca el acceso a        |
+|                           | recursos protegidos.\                                                                |
 |                           | \                                                                                    |
 |                           | **Escenario 2 — Acceso posterior**\                                                  |
-|                           | **Dado** que el usuario cerró su sesión activa,\                                     |
+|                           | **Dado** que el usuario cerró su sesión activa en la aplicación web,\                |
 |                           | **Cuando** intenta acceder a una funcionalidad protegida,\                           |
-|                           | **Entonces** la plataforma solicita autenticarse nuevamente.                         |
+|                           | **Entonces** la aplicación web solicita autenticarse nuevamente.                     |
 +---------------------------+--------------------------------------------------------------------------------------+
 
 <br>
@@ -257,16 +264,16 @@ En esta sección se definen los requisitos funcionales, no funcionales y técnic
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Epic**                  | Gestión de perfil y roles                                                            |
 +---------------------------+--------------------------------------------------------------------------------------+
-| **Description**           | Como Usuario Autenticado, quiero visualizar mi perfil, para consultar la información |
-|                           | asociada a mi cuenta.                                                                |
+| **Description**           | Como Usuario Autenticado, quiero visualizar mi perfil en la aplicación web, para     |
+|                           | consultar la información asociada a mi cuenta.                                       |
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Acceptance Criteria**   | **Escenario 1 — Visualización del perfil**\                                          |
-|                           | **Dado** que el usuario está autenticado,\                                           |
+|                           | **Dado** que el usuario está autenticado en la aplicación web,\                      |
 |                           | **Cuando** consulta la información de su perfil,\                                    |
-|                           | **Entonces** la plataforma presenta sus datos registrados y roles asociados.\        |
+|                           | **Entonces** la aplicación web presenta sus datos registrados y roles asociados.\    |
 |                           | \                                                                                    |
 |                           | **Escenario 2 — Información actualizada**\                                           |
-|                           | **Dado** que el usuario posee información personal registrada,\                      |
+|                           | **Dado** que el usuario posee información personal registrada en la aplicación web,\ |
 |                           | **Cuando** consulta los datos de su perfil,\                                         |
 |                           | **Entonces** visualiza la información almacenada actualmente.                        |
 +---------------------------+--------------------------------------------------------------------------------------+
@@ -284,19 +291,19 @@ En esta sección se definen los requisitos funcionales, no funcionales y técnic
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Epic**                  | Gestión de perfil y roles                                                            |
 +---------------------------+--------------------------------------------------------------------------------------+
-| **Description**           | Como Usuario Autenticado, quiero editar mis datos personales, para mantener mi       |
-|                           | perfil actualizado.                                                                  |
+| **Description**           | Como Usuario Autenticado, quiero editar mis datos personales en la aplicación web,   |
+|                           | para mantener mi perfil actualizado.                                                 |
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Acceptance Criteria**   | **Escenario 1 — Edición exitosa**\                                                   |
-|                           | **Dado** que el usuario tiene una sesión activa y puede modificar sus datos\         |
-|                           | personales,\                                                                         |
+|                           | **Dado** que el usuario tiene una sesión activa en la aplicación web y puede         |
+|                           | modificar sus datos personales,\                                                     |
 |                           | **Cuando** modifica datos permitidos y confirma los cambios,\                        |
-|                           | **Entonces** la plataforma actualiza la información de su perfil.\                   |
+|                           | **Entonces** la aplicación web actualiza la información de su perfil.\               |
 |                           | \                                                                                    |
 |                           | **Escenario 2 — Información inválida**\                                              |
-|                           | **Dado** que el usuario modifica su información personal,\                           |
+|                           | **Dado** que el usuario modifica su información personal en la aplicación web,\      |
 |                           | **Cuando** proporciona datos que no cumplen las validaciones requeridas,\            |
-|                           | **Entonces** la plataforma informa los errores y no guarda los datos inválidos.      |
+|                           | **Entonces** la aplicación web informa los errores y no guarda los datos inválidos.  |
 +---------------------------+--------------------------------------------------------------------------------------+
 
 <br>
@@ -312,18 +319,19 @@ En esta sección se definen los requisitos funcionales, no funcionales y técnic
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Epic**                  | Gestión de inventario de vehículos                                                   |
 +---------------------------+--------------------------------------------------------------------------------------+
-| **Description**           | Como Concesionaria, quiero visualizar mi inventario de vehículos, para administrar   |
-|                           | las unidades disponibles en la plataforma.                                           |
+| **Description**           | Como Concesionaria, quiero visualizar mi inventario de vehículos en la aplicación    |
+|                           | web, para administrar las unidades disponibles en la plataforma.                     |
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Acceptance Criteria**   | **Escenario 1 — Inventario disponible**\                                             |
 |                           | **Dado** que la concesionaria posee vehículos registrados,\                          |
-|                           | **Cuando** consulta su inventario de unidades,\                                      |
-|                           | **Entonces** la plataforma presenta la relación de vehículos asociados a su cuenta.\ |
+|                           | **Cuando** consulta su inventario de unidades en la aplicación web,\                 |
+|                           | **Entonces** la aplicación web presenta la relación de vehículos asociados a su      |
+|                           | cuenta.\                                                                             |
 |                           | \                                                                                    |
 |                           | **Escenario 2 — Inventario vacío**\                                                  |
 |                           | **Dado** que la concesionaria no tiene vehículos registrados en su inventario,\      |
-|                           | **Cuando** realiza la consulta,\                                                     |
-|                           | **Entonces** la plataforma informa que no cuenta con vehículos en inventario.        |
+|                           | **Cuando** realiza la consulta en la aplicación web,\                                |
+|                           | **Entonces** la aplicación web informa que no cuenta con vehículos en inventario.    |
 +---------------------------+--------------------------------------------------------------------------------------+
 
 <br>
@@ -339,19 +347,20 @@ En esta sección se definen los requisitos funcionales, no funcionales y técnic
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Epic**                  | Gestión de inventario de vehículos                                                   |
 +---------------------------+--------------------------------------------------------------------------------------+
-| **Description**           | Como Concesionaria, quiero registrar un vehículo, para incorporarlo a mi inventario  |
-|                           | y posteriormente publicarlo en la plataforma.                                        |
+| **Description**           | Como Concesionaria, quiero registrar un vehículo en la aplicación web, para          |
+|                           | incorporarlo a mi inventario y posteriormente publicarlo en la plataforma.           |
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Acceptance Criteria**   | **Escenario 1 — Registro exitoso**\                                                  |
-|                           | **Dado** que la concesionaria cuenta con la información técnica y comercial de un\   |
+|                           | **Dado** que la concesionaria cuenta con la información técnica y comercial de un    |
 |                           | vehículo,\                                                                           |
-|                           | **Cuando** ingresa todos los datos obligatorios válidos y confirma el registro,\     |
-|                           | **Entonces** la plataforma almacena el vehículo en su inventario.\                   |
+|                           | **Cuando** ingresa todos los datos obligatorios válidos en la aplicación web y       |
+|                           | confirma el registro,\                                                               |
+|                           | **Entonces** la aplicación web almacena el vehículo en su inventario.\               |
 |                           | \                                                                                    |
 |                           | **Escenario 2 — Datos incompletos**\                                                 |
-|                           | **Dado** que la concesionaria intenta registrar un vehículo,\                        |
+|                           | **Dado** que la concesionaria intenta registrar un vehículo en la aplicación web,\   |
 |                           | **Cuando** omite datos obligatorios o proporciona información inválida,\             |
-|                           | **Entonces** la plataforma impide el registro e indica la información faltante.      |
+|                           | **Entonces** la aplicación web impide el registro e indica la información faltante.  |
 +---------------------------+--------------------------------------------------------------------------------------+
 
 <br>
@@ -367,20 +376,22 @@ En esta sección se definen los requisitos funcionales, no funcionales y técnic
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Epic**                  | Gestión de inventario de vehículos                                                   |
 +---------------------------+--------------------------------------------------------------------------------------+
-| **Description**           | Como Concesionaria, quiero publicar un vehículo registrado, para permitir que los    |
-|                           | compradores puedan visualizarlo y considerarlo para una compra.                      |
+| **Description**           | Como Concesionaria, quiero publicar un vehículo registrado en la aplicación web,     |
+|                           | para permitir que los compradores puedan visualizarlo y considerarlo para una        |
+|                           | compra.                                                                              |
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Acceptance Criteria**   | **Escenario 1 — Publicación exitosa**\                                               |
-|                           | **Dado** que la concesionaria tiene un vehículo en inventario con información\       |
-|                           | completa,\                                                                           |
+|                           | **Dado** que la concesionaria tiene un vehículo en inventario con información        |
+|                           | completa en la aplicación web,\                                                      |
 |                           | **Cuando** solicita publicar el vehículo,\                                           |
-|                           | **Entonces** el vehículo cambia a estado publicado y queda disponible para los\      |
-|                           | compradores.\                                                                        |
+|                           | **Entonces** el vehículo cambia a estado publicado y queda disponible para los       |
+|                           | compradores en el catálogo web.\                                                     |
 |                           | \                                                                                    |
 |                           | **Escenario 2 — Información incompleta**\                                            |
 |                           | **Dado** que un vehículo no cumple con los requisitos mínimos de publicación,\       |
-|                           | **Cuando** la concesionaria intenta publicarlo,\                                     |
-|                           | **Entonces** la plataforma impide la publicación e indica los requisitos pendientes. |
+|                           | **Cuando** la concesionaria intenta publicarlo en la aplicación web,\                |
+|                           | **Entonces** la aplicación web impide la publicación e indica los requisitos         |
+|                           | pendientes.                                                                          |
 +---------------------------+--------------------------------------------------------------------------------------+
 
 <br>
@@ -396,18 +407,20 @@ En esta sección se definen los requisitos funcionales, no funcionales y técnic
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Epic**                  | Gestión de inventario de vehículos                                                   |
 +---------------------------+--------------------------------------------------------------------------------------+
-| **Description**           | Como Concesionaria, quiero editar la información de un vehículo publicado, para      |
-|                           | mantener actualizados sus datos.                                                     |
+| **Description**           | Como Concesionaria, quiero editar la información de un vehículo publicado en la      |
+|                           | aplicación web, para mantener actualizados sus datos.                                |
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Acceptance Criteria**   | **Escenario 1 — Edición exitosa**\                                                   |
-|                           | **Dado** que existe un vehículo publicado perteneciente a la concesionaria,\         |
+|                           | **Dado** que existe un vehículo publicado perteneciente a la concesionaria en la     |
+|                           | aplicación web,\                                                                     |
 |                           | **Cuando** modifica campos permitidos con información válida y guarda los cambios,\  |
-|                           | **Entonces** la plataforma actualiza los datos del vehículo.\                        |
+|                           | **Entonces** la aplicación web actualiza los datos del vehículo.\                    |
 |                           | \                                                                                    |
 |                           | **Escenario 2 — Datos inválidos**\                                                   |
-|                           | **Dado** que la concesionaria modifica la información de un vehículo,\               |
+|                           | **Dado** que la concesionaria modifica la información de un vehículo en la           |
+|                           | aplicación web,\                                                                     |
 |                           | **Cuando** ingresa valores fuera de rango o datos no permitidos,\                    |
-|                           | **Entonces** la plataforma rechaza los cambios e informa los errores\                |
+|                           | **Entonces** la aplicación web rechaza los cambios e informa los errores             |
 |                           | correspondientes.                                                                    |
 +---------------------------+--------------------------------------------------------------------------------------+
 
@@ -424,16 +437,18 @@ En esta sección se definen los requisitos funcionales, no funcionales y técnic
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Epic**                  | Gestión de inventario de vehículos                                                   |
 +---------------------------+--------------------------------------------------------------------------------------+
-| **Description**           | Como Concesionaria, quiero eliminar un vehículo de mi inventario, para retirar       |
-|                           | unidades que ya no debo gestionar.                                                   |
+| **Description**           | Como Concesionaria, quiero eliminar un vehículo de mi inventario en la aplicación    |
+|                           | web, para retirar unidades que ya no debo gestionar.                                 |
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Acceptance Criteria**   | **Escenario 1 — Eliminación exitosa**\                                               |
 |                           | **Dado** que existe un vehículo en el inventario que no tiene procesos activos,\     |
-|                           | **Cuando** la concesionaria confirma su eliminación,\                                |
-|                           | **Entonces** la plataforma retira el vehículo del inventario y confirma la baja.\    |
+|                           | **Cuando** la concesionaria confirma su eliminación en la aplicación web,\           |
+|                           | **Entonces** la aplicación web retira el vehículo del inventario y confirma la       |
+|                           | baja.\                                                                               |
 |                           | \                                                                                    |
 |                           | **Escenario 2 — Eliminación cancelada**\                                             |
-|                           | **Dado** que la concesionaria inició la eliminación de un vehículo,\                 |
+|                           | **Dado** que la concesionaria inició la eliminación de un vehículo en la aplicación  |
+|                           | web,\                                                                                |
 |                           | **Cuando** cancela la operación antes de confirmarla,\                               |
 |                           | **Entonces** el vehículo permanece en el inventario sin modificaciones.              |
 +---------------------------+--------------------------------------------------------------------------------------+
@@ -451,24 +466,24 @@ En esta sección se definen los requisitos funcionales, no funcionales y técnic
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Epic**                  | Exploración y búsqueda de vehículos                                                  |
 +---------------------------+--------------------------------------------------------------------------------------+
-| **Description**           | Como Comprador, quiero buscar vehículos y filtrarlos por precio máximo, año de       |
-|                           | fabricación, condición y marca, para encontrar opciones que se ajusten a mis         |
-|                           | necesidades y preferencias.                                                          |
+| **Description**           | Como Comprador, quiero buscar vehículos en la aplicación web y filtrarlos por precio |
+|                           | máximo, año de fabricación, condición y marca, para encontrar opciones que se        |
+|                           | ajusten a mis necesidades y preferencias.                                            |
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Acceptance Criteria**   | **Escenario 1 — Búsqueda de vehículos**\                                             |
-|                           | **Dado** que existen vehículos publicados en la plataforma,\                         |
+|                           | **Dado** que existen vehículos publicados en la aplicación web,\                     |
 |                           | **Cuando** el comprador busca utilizando términos o palabras clave válidas,\         |
-|                           | **Entonces** la plataforma presenta los vehículos que coinciden con los criterios\   |
-|                           | de búsqueda.\                                                                        |
+|                           | **Entonces** la aplicación web presenta los vehículos que coinciden con los          |
+|                           | criterios de búsqueda.\                                                              |
 |                           | \                                                                                    |
-|                           | **Escenario 2 — Aplicación de filtros por precio máximo, año de fabricación,\        |
+|                           | **Escenario 2 — Aplicación de filtros por precio máximo, año de fabricación,         |
 |                           | condición y marca**\                                                                 |
-|                           | **Dado** que existen vehículos publicados en la plataforma,\                         |
-|                           | **Cuando** el comprador aplica uno o más de los filtros disponibles: precio\         |
-|                           | máximo, año de fabricación, condición del vehículo, ya sea nuevo o usado, y marca,\  |
-|                           | **Entonces** la plataforma muestra únicamente los vehículos cuyo precio no supera\   |
-|                           | el máximo indicado y cuyo año de fabricación, condición y marca coinciden con los\   |
-|                           | valores seleccionados.                                                               |
+|                           | **Dado** que existen vehículos publicados en la aplicación web,\                     |
+|                           | **Cuando** el comprador aplica uno o más de los filtros disponibles: precio máximo,  |
+|                           | año de fabricación, condición del vehículo, ya sea nuevo o usado, y marca,\          |
+|                           | **Entonces** la aplicación web muestra únicamente los vehículos cuyo precio no       |
+|                           | supera el máximo indicado y cuyo año de fabricación, condición y marca coinciden con |
+|                           | los valores seleccionados.                                                           |
 +---------------------------+--------------------------------------------------------------------------------------+
 
 <br>
@@ -484,19 +499,22 @@ En esta sección se definen los requisitos funcionales, no funcionales y técnic
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Epic**                  | Exploración y búsqueda de vehículos                                                  |
 +---------------------------+--------------------------------------------------------------------------------------+
-| **Description**           | Como Comprador, quiero ordenar los resultados de búsqueda, para visualizar primero   |
-|                           | los vehículos según el criterio que me resulte más conveniente.                      |
+| **Description**           | Como Comprador, quiero ordenar los resultados de búsqueda en la aplicación web, para |
+|                           | visualizar primero los vehículos según el criterio que me resulte más conveniente.   |
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Acceptance Criteria**   | **Escenario 1 — Ordenamiento exitoso**\                                              |
-|                           | **Dado** que existen resultados de vehículos para una consulta,\                     |
+|                           | **Dado** que existen resultados de vehículos para una consulta en la aplicación      |
+|                           | web,\                                                                                |
 |                           | **Cuando** el comprador define un criterio de ordenamiento,\                         |
-|                           | **Entonces** la plataforma reorganiza los vehículos según el criterio solicitado.\   |
+|                           | **Entonces** la aplicación web reorganiza los vehículos según el criterio            |
+|                           | solicitado.\                                                                         |
 |                           | \                                                                                    |
 |                           | **Escenario 2 — Cambio de orden**\                                                   |
-|                           | **Dado** que los resultados se encuentran ordenados por un criterio previo,\         |
+|                           | **Dado** que los resultados se encuentran ordenados por un criterio previo en la     |
+|                           | aplicación web,\                                                                     |
 |                           | **Cuando** el comprador indica un criterio diferente,\                               |
-|                           | **Entonces** la plataforma actualiza la secuencia de los resultados conforme a la\   |
-|                           | nueva regla.                                                                         |
+|                           | **Entonces** la aplicación web actualiza la secuencia de los resultados conforme a   |
+|                           | la nueva regla.                                                                      |
 +---------------------------+--------------------------------------------------------------------------------------+
 
 <br>
@@ -512,20 +530,21 @@ En esta sección se definen los requisitos funcionales, no funcionales y técnic
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Epic**                  | Exploración y búsqueda de vehículos                                                  |
 +---------------------------+--------------------------------------------------------------------------------------+
-| **Description**           | Como Comprador, quiero visualizar el detalle de un vehículo, para conocer sus        |
-|                           | características antes de decidir si deseo solicitar financiamiento o contactar a la  |
-|                           | concesionaria.                                                                       |
+| **Description**           | Como Comprador, quiero visualizar el detalle de un vehículo en la aplicación web,    |
+|                           | para conocer sus características antes de decidir si deseo solicitar financiamiento  |
+|                           | o contactar a la concesionaria.                                                      |
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Acceptance Criteria**   | **Escenario 1 — Visualización del detalle**\                                         |
-|                           | **Dado** que existe un vehículo publicado en la plataforma,\                         |
+|                           | **Dado** que existe un vehículo publicado en la aplicación web,\                     |
 |                           | **Cuando** el comprador consulta la información detallada de la unidad,\             |
-|                           | **Entonces** la plataforma presenta sus especificaciones técnicas, precio,\          |
+|                           | **Entonces** la aplicación web presenta sus especificaciones técnicas, precio,       |
 |                           | imágenes y condiciones comerciales.\                                                 |
 |                           | \                                                                                    |
 |                           | **Escenario 2 — Vehículo no disponible**\                                            |
 |                           | **Dado** que un vehículo ha dejado de estar publicado o fue dado de baja,\           |
-|                           | **Cuando** el comprador intenta consultar su información,\                           |
-|                           | **Entonces** la plataforma informa que el vehículo ya no se encuentra disponible.    |
+|                           | **Cuando** el comprador intenta consultar su información en la aplicación web,\      |
+|                           | **Entonces** la aplicación web informa que el vehículo ya no se encuentra            |
+|                           | disponible.                                                                          |
 +---------------------------+--------------------------------------------------------------------------------------+
 
 <br>
@@ -541,21 +560,21 @@ En esta sección se definen los requisitos funcionales, no funcionales y técnic
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Epic**                  | Simulación y seguimiento crediticio                                                  |
 +---------------------------+--------------------------------------------------------------------------------------+
-| **Description**           | Como Comprador, quiero crear una simulación de crédito vehicular, para conocer las   |
-|                           | condiciones aproximadas de financiamiento de un vehículo.                            |
+| **Description**           | Como Comprador, quiero crear una simulación de crédito vehicular en la aplicación    |
+|                           | web, para conocer las condiciones aproximadas de financiamiento de un vehículo.      |
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Acceptance Criteria**   | **Escenario 1 — Simulación exitosa**\                                                |
-|                           | **Dado** que el comprador vincula un vehículo y define monto inicial, plazo y tasa\  |
-|                           | de interés,\                                                                         |
+|                           | **Dado** que el comprador vincula un vehículo y define monto inicial, plazo y tasa   |
+|                           | de interés en la aplicación web,\                                                    |
 |                           | **Cuando** solicita el cálculo de la simulación,\                                    |
-|                           | **Entonces** la plataforma calcula y presenta la cuota estimada, intereses\          |
+|                           | **Entonces** la aplicación web calcula y presenta la cuota estimada, intereses       |
 |                           | proyectados y costo total del crédito.\                                              |
 |                           | \                                                                                    |
 |                           | **Escenario 2 — Datos insuficientes**\                                               |
-|                           | **Dado** que el comprador intenta realizar una simulación,\                          |
-|                           | **Cuando** omite parámetros financieros obligatorios o introduce valores\            |
+|                           | **Dado** que el comprador intenta realizar una simulación en la aplicación web,\     |
+|                           | **Cuando** omite parámetros financieros obligatorios o introduce valores             |
 |                           | inconsistentes,\                                                                     |
-|                           | **Entonces** la plataforma solicita completar y corregir la información antes de\    |
+|                           | **Entonces** la aplicación web solicita completar y corregir la información antes de |
 |                           | procesar el cálculo.                                                                 |
 +---------------------------+--------------------------------------------------------------------------------------+
 
@@ -572,19 +591,19 @@ En esta sección se definen los requisitos funcionales, no funcionales y técnic
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Epic**                  | Simulación y seguimiento crediticio                                                  |
 +---------------------------+--------------------------------------------------------------------------------------+
-| **Description**           | Como Comprador, quiero consultar mis simulaciones guardadas, para revisar nuevamente |
-|                           | las opciones de financiamiento que evalué anteriormente.                             |
+| **Description**           | Como Comprador, quiero consultar mis simulaciones guardadas en la aplicación web,    |
+|                           | para revisar nuevamente las opciones de financiamiento que evalué anteriormente.     |
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Acceptance Criteria**   | **Escenario 1 — Simulaciones disponibles**\                                          |
 |                           | **Dado** que el comprador posee simulaciones previamente almacenadas en su cuenta,\  |
-|                           | **Cuando** consulta su registro de simulaciones,\                                    |
-|                           | **Entonces** la plataforma presenta el listado de simulaciones guardadas con sus\    |
-|                           | condiciones estimadas.\                                                              |
+|                           | **Cuando** consulta su registro de simulaciones en la aplicación web,\               |
+|                           | **Entonces** la aplicación web presenta el listado de simulaciones guardadas con     |
+|                           | sus condiciones estimadas.\                                                          |
 |                           | \                                                                                    |
 |                           | **Escenario 2 — Sin simulaciones**\                                                  |
 |                           | **Dado** que el comprador no cuenta con simulaciones guardadas,\                     |
-|                           | **Cuando** solicita la consulta de su historial,\                                    |
-|                           | **Entonces** la plataforma informa que no existen simulaciones registradas.          |
+|                           | **Cuando** solicita la consulta de su historial en la aplicación web,\               |
+|                           | **Entonces** la aplicación web informa que no existen simulaciones registradas.      |
 +---------------------------+--------------------------------------------------------------------------------------+
 
 <br>
@@ -600,16 +619,18 @@ En esta sección se definen los requisitos funcionales, no funcionales y técnic
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Epic**                  | Simulación y seguimiento crediticio                                                  |
 +---------------------------+--------------------------------------------------------------------------------------+
-| **Description**           | Como Comprador, quiero eliminar una simulación guardada, para mantener organizada mi |
-|                           | lista y retirar simulaciones que ya no necesito consultar.                           |
+| **Description**           | Como Comprador, quiero eliminar una simulación guardada en la aplicación web, para   |
+|                           | mantener organizada mi lista y retirar simulaciones que ya no necesito consultar.    |
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Acceptance Criteria**   | **Escenario 1 — Eliminación exitosa**\                                               |
 |                           | **Dado** que el comprador tiene una simulación almacenada en su cuenta,\             |
-|                           | **Cuando** confirma la eliminación de dicha simulación,\                             |
-|                           | **Entonces** la plataforma retira el registro de su cuenta y confirma la operación.\ |
+|                           | **Cuando** confirma la eliminación de dicha simulación en la aplicación web,\        |
+|                           | **Entonces** la aplicación web retira el registro de su cuenta y confirma la         |
+|                           | operación.\                                                                          |
 |                           | \                                                                                    |
 |                           | **Escenario 2 — Eliminación cancelada**\                                             |
-|                           | **Dado** que el comprador inició la eliminación de una simulación guardada,\         |
+|                           | **Dado** que el comprador inició la eliminación de una simulación guardada en la     |
+|                           | aplicación web,\                                                                     |
 |                           | **Cuando** cancela la operación antes de confirmarla,\                               |
 |                           | **Entonces** la simulación permanece almacenada sin alteraciones.                    |
 +---------------------------+--------------------------------------------------------------------------------------+
@@ -627,21 +648,23 @@ En esta sección se definen los requisitos funcionales, no funcionales y técnic
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Epic**                  | Evaluación y gestión de solicitudes de crédito                                       |
 +---------------------------+--------------------------------------------------------------------------------------+
-| **Description**           | Como Entidad Financiera, quiero evaluar una solicitud de crédito, para determinar su |
-|                           | resultado de acuerdo con las condiciones y criterios definidos.                      |
+| **Description**           | Como Entidad Financiera, quiero evaluar una solicitud de crédito en la aplicación    |
+|                           | web, para determinar su resultado de acuerdo con las condiciones y criterios         |
+|                           | definidos.                                                                           |
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Acceptance Criteria**   | **Escenario 1 — Evaluación aprobada**\                                               |
-|                           | **Dado** que la entidad financiera cuenta con un expediente asignado y la\           |
-|                           | documentación conforme,\                                                             |
+|                           | **Dado** que la entidad financiera cuenta con un expediente asignado y la            |
+|                           | documentación conforme en la aplicación web,\                                        |
 |                           | **Cuando** registra el dictamen favorable de la solicitud,\                          |
-|                           | **Entonces** la plataforma actualiza el estado del crédito a aprobado y asocia las\  |
-|                           | condiciones acordadas.\                                                              |
+|                           | **Entonces** la aplicación web actualiza el estado del crédito a aprobado y asocia   |
+|                           | las condiciones acordadas.\                                                          |
 |                           | \                                                                                    |
 |                           | **Escenario 2 — Evaluación rechazada**\                                              |
 |                           | **Dado** que un expediente no cumple con los requisitos crediticios de la entidad,\  |
-|                           | **Cuando** se registra el dictamen desfavorable justificando el motivo,\             |
-|                           | **Entonces** la plataforma actualiza el estado a rechazado y registra las causales\  |
-|                           | correspondientes.                                                                    |
+|                           | **Cuando** se registra el dictamen desfavorable en la aplicación web justificando    |
+|                           | el motivo,\                                                                          |
+|                           | **Entonces** la aplicación web actualiza el estado a rechazado y registra las        |
+|                           | causales correspondientes.                                                           |
 +---------------------------+--------------------------------------------------------------------------------------+
 
 <br>
@@ -658,29 +681,29 @@ En esta sección se definen los requisitos funcionales, no funcionales y técnic
 | **Epic**                  | Simulación y seguimiento crediticio                                                  |
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Description**           | Como Developer, quiero investigar las variables y fórmulas financieras para el       |
-|                           | cálculo de cuotas de crédito vehicular, con el objetivo de determinar la viabilidad  |
-|                           | técnica y definir el algoritmo que produzca resultados exactos según las tasas del   |
-|                           | mercado.                                                                             |
+|                           | cálculo de cuotas de crédito vehicular en la aplicación web, con el objetivo de      |
+|                           | determinar la viabilidad técnica y definir el algoritmo que produzca resultados      |
+|                           | exactos según las tasas del mercado.                                                 |
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Acceptance Criteria**   | **Escenario 1 — Análisis y documentación de reglas de cálculo**\                     |
-|                           | **Dado** que se requiere exactitud financiera en la simulación de créditos\          |
+|                           | **Dado** que se requiere exactitud financiera en la simulación de créditos           |
 |                           | vehiculares,\                                                                        |
-|                           | **Cuando** se investigan y validan las variables, fórmulas y tasas de interés\       |
+|                           | **Cuando** se investigan y validan las variables, fórmulas y tasas de interés        |
 |                           | aplicables,\                                                                         |
-|                           | **Entonces** se presenta un documento técnico que detalla el algoritmo de cálculo,\  |
+|                           | **Entonces** se presenta un documento técnico que detalla el algoritmo de cálculo,   |
 |                           | los datos de entrada requeridos y los casos de uso esperados.\                       |
 |                           | \                                                                                    |
 |                           | **Escenario 2 — Prototipo funcional de prueba**\                                     |
 |                           | **Dado** que se cuenta con el algoritmo de cálculo documentado,\                     |
-|                           | **Cuando** se ejecuta una prueba de concepto aislada con datos reales de\            |
+|                           | **Cuando** se ejecuta una prueba de concepto aislada con datos reales de             |
 |                           | simulación,\                                                                         |
-|                           | **Entonces** se entrega un prototipo funcional mínimo que valide los resultados\     |
+|                           | **Entonces** se entrega un prototipo funcional mínimo que valide los resultados      |
 |                           | obtenidos frente a los valores esperados, adjuntando las conclusiones técnicas.      |
 +---------------------------+--------------------------------------------------------------------------------------+
 
 <br>
 
-**SP-02 — Investigar servicios de notificaciones por correo y push**
+**SP-02 — Investigar servicios de notificaciones por correo y notificaciones web**
 
 +---------------------------+--------------------------------------------------------------------------------------+
 | Campo                     | Detalle                                                                              |
@@ -691,23 +714,24 @@ En esta sección se definen los requisitos funcionales, no funcionales y técnic
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Epic**                  | Simulación y seguimiento crediticio                                                  |
 +---------------------------+--------------------------------------------------------------------------------------+
-| **Description**           | Como Developer, quiero investigar servicios de notificaciones push y correo, con el  |
-|                           | objetivo de seleccionar la herramienta más eficiente y compatible con nuestro        |
-|                           | backend para automatizar las notificaciones de cambio de estado en los créditos.     |
+| **Description**           | Como Developer, quiero investigar pasarelas y servicios de notificaciones web y      |
+|                           | correo electrónico para la aplicación web, con el objetivo de seleccionar la         |
+|                           | herramienta más eficiente y compatible con nuestro backend para automatizar las      |
+|                           | notificaciones de cambio de estado en los créditos.                                  |
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Acceptance Criteria**   | **Escenario 1 — Matriz comparativa de servicios de notificación**\                   |
-|                           | **Dado** que el sistema necesita comunicar eventos en tiempo real a los\             |
+|                           | **Dado** que la aplicación web necesita comunicar eventos en tiempo real a los       |
 |                           | compradores,\                                                                        |
 |                           | **Cuando** se investigan proveedores de notificaciones,\                             |
-|                           | **Entonces** se documenta una matriz de evaluación que incluya compatibilidad,\      |
+|                           | **Entonces** se documenta una matriz de evaluación que incluya compatibilidad,       |
 |                           | cuotas gratuitas, latencia y facilidad de integración con Spring Boot.\              |
 |                           | \                                                                                    |
 |                           | **Escenario 2 — Prueba funcional de envío**\                                         |
 |                           | **Dado** que se ha elegido un proveedor de notificaciones,\                          |
-|                           | **Cuando** se configura la credencial de prueba y se simula un evento de solicitud\  |
+|                           | **Cuando** se configura la credencial de prueba y se simula un evento de solicitud   |
 |                           | aprobada,\                                                                           |
-|                           | **Entonces** se entrega un prototipo funcional mínimo que envía exitosamente un\     |
-|                           | correo o notificación push de prueba, registrando las conclusiones técnicas.         |
+|                           | **Entonces** se entrega un prototipo funcional mínimo que envía exitosamente un      |
+|                           | correo o notificación web de prueba, registrando las conclusiones técnicas.          |
 +---------------------------+--------------------------------------------------------------------------------------+
 
 <br>
@@ -723,24 +747,24 @@ En esta sección se definen los requisitos funcionales, no funcionales y técnic
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Epic**                  | Gestión de acceso y cuenta                                                           |
 +---------------------------+--------------------------------------------------------------------------------------+
-| **Description**           | Como Developer, quiero integrar la API de Factiliza en el backend para verificar     |
-|                           | números de DNI peruanos, para que el sistema pueda obtener información de identidad  |
-|                           | y validar los datos proporcionados por el usuario.                                   |
+| **Description**           | Como Developer, quiero integrar la API de Factiliza en el backend de la aplicación   |
+|                           | web para verificar números de DNI peruanos, para que el sistema pueda obtener        |
+|                           | información de identidad y validar los datos proporcionados por el usuario.          |
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Acceptance Criteria**   | **Escenario 1 — Verificación de DNI exitosa**\                                       |
-|                           | **Dado** que se cuenta con un número de DNI válido y con la clave de API de\         |
+|                           | **Dado** que se cuenta con un número de DNI válido y con la clave de API de          |
 |                           | Factiliza configurada,\                                                              |
 |                           | **Cuando** el backend envía la solicitud de verificación a la API de Factiliza,\     |
-|                           | **Entonces** el sistema recibe una respuesta exitosa y procesa la información de\    |
+|                           | **Entonces** el sistema recibe una respuesta exitosa y procesa la información de     |
 |                           | identidad devuelta.\                                                                 |
 |                           | \                                                                                    |
 |                           | **Escenario 2 — Fallo en la verificación**\                                          |
-|                           | **Dado** que el DNI es inválido o inexistente, las credenciales de Factiliza\        |
-|                           | faltan o son incorrectas, o la API externa no está disponible o excede el tiempo\    |
-|                           | de espera,\                                                                          |
+|                           | **Dado** que el DNI es inválido o inexistente, las credenciales de Factiliza faltan  |
+|                           | o son incorrectas, o la API externa no está disponible o excede el tiempo de         |
+|                           | espera,\                                                                             |
 |                           | **Cuando** el backend intenta verificar el DNI,\                                     |
-|                           | **Entonces** el sistema maneja el error de forma controlada, no expone las\          |
-|                           | credenciales, no registra información de identidad sin verificar y devuelve una\     |
+|                           | **Entonces** el sistema maneja el error de forma controlada, no expone las           |
+|                           | credenciales, no registra información de identidad sin verificar y devuelve una      |
 |                           | respuesta de error apropiada.                                                        |
 +---------------------------+--------------------------------------------------------------------------------------+
 
@@ -757,24 +781,24 @@ En esta sección se definen los requisitos funcionales, no funcionales y técnic
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Epic**                  | Gestión de perfil y roles                                                            |
 +---------------------------+--------------------------------------------------------------------------------------+
-| **Description**           | Como Developer, quiero integrar la API de Chequea.pe en el backend para verificar    |
-|                           | números de RUC peruanos, para que el sistema pueda obtener y validar la información  |
-|                           | tributaria de las empresas.                                                          |
+| **Description**           | Como Developer, quiero integrar la API de Chequea.pe en el backend de la aplicación  |
+|                           | web para verificar números de RUC peruanos, para que el sistema pueda obtener y      |
+|                           | validar la información tributaria de las empresas.                                   |
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Acceptance Criteria**   | **Escenario 1 — Verificación de RUC exitosa**\                                       |
-|                           | **Dado** que se cuenta con un número de RUC válido y con la clave de API de\         |
+|                           | **Dado** que se cuenta con un número de RUC válido y con la clave de API de          |
 |                           | Chequea.pe configurada,\                                                             |
 |                           | **Cuando** el backend envía la solicitud de verificación a la API de Chequea.pe,\    |
-|                           | **Entonces** el sistema recibe una respuesta exitosa y procesa la información\       |
+|                           | **Entonces** el sistema recibe una respuesta exitosa y procesa la información        |
 |                           | empresarial devuelta.\                                                               |
 |                           | \                                                                                    |
 |                           | **Escenario 2 — Fallo en la verificación**\                                          |
-|                           | **Dado** que el RUC es inválido o inexistente, las credenciales de Chequea.pe\       |
-|                           | faltan o son incorrectas, o la API externa no está disponible o excede el tiempo\    |
-|                           | de espera,\                                                                          |
+|                           | **Dado** que el RUC es inválido o inexistente, las credenciales de Chequea.pe        |
+|                           | faltan o son incorrectas, o la API externa no está disponible o excede el tiempo de  |
+|                           | espera,\                                                                             |
 |                           | **Cuando** el backend intenta verificar el RUC,\                                     |
-|                           | **Entonces** el sistema maneja el error de forma controlada, no expone las\          |
-|                           | credenciales, no registra información empresarial sin verificar y devuelve una\      |
+|                           | **Entonces** el sistema maneja el error de forma controlada, no expone las           |
+|                           | credenciales, no registra información empresarial sin verificar y devuelve una       |
 |                           | respuesta de error apropiada.                                                        |
 +---------------------------+--------------------------------------------------------------------------------------+
 
@@ -791,26 +815,26 @@ En esta sección se definen los requisitos funcionales, no funcionales y técnic
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Epic**                  | Gestión de acceso y cuenta                                                           |
 +---------------------------+--------------------------------------------------------------------------------------+
-| **Description**           | Como Developer, quiero integrar la API de Brevo en el backend para enviar correos    |
-|                           | transaccionales y comunicar los resultados del envío, para que el sistema pueda      |
-|                           | entregar notificaciones y mensajes de verificación a los usuarios.                   |
+| **Description**           | Como Developer, quiero integrar la API de Brevo en el backend de la aplicación web   |
+|                           | para enviar correos transaccionales y comunicar los resultados del envío, para que   |
+|                           | el sistema pueda entregar notificaciones y mensajes de verificación a los usuarios.  |
 +---------------------------+--------------------------------------------------------------------------------------+
 | **Acceptance Criteria**   | **Escenario 1 — Envío de correo exitoso**\                                           |
-|                           | **Dado** que se cuenta con un correo de destinatario con formato válido y con las\   |
-|                           | credenciales de Brevo configuradas, y un usuario solicita su mensaje de\             |
+|                           | **Dado** que se cuenta con un correo de destinatario con formato válido y con las    |
+|                           | credenciales de Brevo configuradas, y un usuario solicita su mensaje de              |
 |                           | verificación de correo,\                                                             |
 |                           | **Cuando** el backend envía la solicitud de correo transaccional a Brevo,\           |
-|                           | **Entonces** el sistema recibe la respuesta exitosa del proveedor, procesa el\       |
+|                           | **Entonces** el sistema recibe la respuesta exitosa del proveedor, procesa el        |
 |                           | identificador o estado del mensaje y envía el mensaje de verificación al usuario.\   |
 |                           | \                                                                                    |
 |                           | **Escenario 2 — Fallo en el envío**\                                                 |
-|                           | **Dado** que el correo del destinatario tiene un formato inválido, las\              |
-|                           | credenciales de Brevo faltan o son incorrectas, o la API de Brevo no está\           |
-|                           | disponible o excede el tiempo de espera,\                                            |
+|                           | **Dado** que el correo del destinatario tiene un formato inválido, las credenciales  |
+|                           | de Brevo faltan o son incorrectas, o la API de Brevo no está disponible o excede el  |
+|                           | tiempo de espera,\                                                                   |
 |                           | **Cuando** el backend intenta enviar el correo,\                                     |
-|                           | **Entonces** el sistema rechaza las direcciones inválidas sin enviar la solicitud,\  |
-|                           | maneja los demás errores de forma controlada sin exponer las credenciales y\         |
-|                           | devuelve una respuesta de error apropiada.                                           |
+|                           | **Entonces** el sistema rechaza las direcciones inválidas sin enviar la solicitud,   |
+|                           | maneja los demás errores de forma controlada sin exponer las credenciales y devuelve |
+|                           | una respuesta de error apropiada.                                                    |
 +---------------------------+--------------------------------------------------------------------------------------+
 
 <br>
@@ -822,99 +846,111 @@ En esta sección se presenta el Product Backlog priorizado del proyecto. Siguien
 La estimación utiliza la escala de Story Points (1, 2, 3, 5, 8).
 
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
-| \# Orden | User Story Id   | Título                              | Descripción                                                                      | Story Points   |
+| \#      | User Story Id   | Título                              | Descripción                                                                      | Story Points   |
+| Orden   |                 |                                     |                                                                                  |                |
 +=========+=================+=====================================+==================================================================================+================+
-| 1       | US-01           | Visualizar información de la        | Como Visitante, quiero visualizar información general de la plataforma, para     | 2              |
-|         |                 | plataforma                          | conocer su propósito, funcionamiento y propuesta de valor antes de registrarme.  |                |
+| 1       | US-01           | Visualizar información de la        | Como Visitante, quiero visualizar información general de la plataforma en la     | 2              |
+|         |                 | plataforma                          | Landing Page web, para conocer su propósito, funcionamiento y propuesta de valor |                |
+|         |                 |                                     | antes de registrarme.                                                            |                |
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
-| 2       | US-02           | Conocer beneficios de la plataforma | Como Visitante, quiero conocer los beneficios de utilizar la plataforma, para    | 2              |
-|         |                 |                                     | comprender cómo puede facilitar la búsqueda y gestión de opciones de             |                |
-|         |                 |                                     | financiamiento vehicular.                                                        |                |
+| 2       | US-02           | Conocer beneficios de la plataforma | Como Visitante, quiero conocer los beneficios de utilizar la plataforma en la    | 2              |
+|         |                 |                                     | Landing Page web, para comprender cómo puede facilitar la búsqueda y gestión de  |                |
+|         |                 |                                     | opciones de financiamiento vehicular.                                            |                |
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
-| 3       | US-03           | Conocer beneficios de los planes    | Como Visitante, quiero conocer los beneficios de los planes disponibles, para    | 2              |
-|         |                 | para concesionarias                 | identificar qué opción se adapta a las necesidades de una concesionaria.         |                |
+| 3       | US-03           | Conocer beneficios de los planes    | Como Visitante, quiero conocer los beneficios de los planes disponibles en la    | 2              |
+|         |                 | para concesionarias                 | Landing Page web, para identificar qué opción se adapta a las necesidades de una |                |
+|         |                 |                                     | concesionaria.                                                                   |                |
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
-| 4       | US-04           | Acceder al registro                 | Como Visitante, quiero acceder al registro desde la plataforma, para crear una   | 1              |
-|         |                 |                                     | cuenta y utilizar sus funcionalidades.                                           |                |
+| 4       | US-04           | Acceder al registro                 | Como Visitante, quiero acceder al registro de la aplicación web desde la Landing | 1              |
+|         |                 |                                     | Page web, para crear una cuenta y utilizar sus funcionalidades.                  |                |
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
-| 5       | US-16           | Buscar y filtrar vehículos por      | Como Comprador, quiero buscar vehículos y filtrarlos por precio máximo, año de   | 5              |
-|         |                 | precio máximo, año de fabricación,  | fabricación, condición y marca, para encontrar opciones que se ajusten a mis     |                |
-|         |                 | condición y marca                   | necesidades y preferencias.                                                      |                |
+| 5       | US-16           | Buscar y filtrar vehículos por      | Como Comprador, quiero buscar vehículos en la aplicación web y filtrarlos por    | 5              |
+|         |                 | precio máximo, año de fabricación,  | precio máximo, año de fabricación, condición y marca, para encontrar opciones    |                |
+|         |                 | condición y marca                   | que se ajusten a mis necesidades y preferencias.                                 |                |
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
-| 6       | US-18           | Ver detalle de vehículo             | Como Comprador, quiero visualizar el detalle de un vehículo, para conocer sus    | 3              |
-|         |                 |                                     | características antes de decidir si deseo solicitar financiamiento o contactar a |                |
-|         |                 |                                     | la concesionaria.                                                                |                |
+| 6       | US-18           | Ver detalle de vehículo             | Como Comprador, quiero visualizar el detalle de un vehículo en la aplicación     | 3              |
+|         |                 |                                     | web, para conocer sus características antes de decidir si deseo solicitar        |                |
+|         |                 |                                     | financiamiento o contactar a la concesionaria.                                   |                |
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
 | 7       | SP-01           | Investigar el cálculo de            | Como Developer, quiero investigar las variables y fórmulas financieras para el   | 3              |
-|         |                 | simulaciones de crédito vehicular   | cálculo de cuotas de crédito vehicular, con el objetivo de determinar la         |                |
-|         |                 |                                     | viabilidad técnica y definir el algoritmo que produzca resultados exactos según  |                |
-|         |                 |                                     | las tasas del mercado.                                                           |                |
+|         |                 | simulaciones de crédito vehicular   | cálculo de cuotas de crédito vehicular en la aplicación web, con el objetivo de  |                |
+|         |                 |                                     | determinar la viabilidad técnica y definir el algoritmo que produzca resultados  |                |
+|         |                 |                                     | exactos según las tasas del mercado.                                             |                |
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
-| 8       | US-19           | Crear simulación de crédito         | Como Comprador, quiero crear una simulación de crédito vehicular, para conocer   | 5              |
-|         |                 | vehicular                           | las condiciones aproximadas de financiamiento de un vehículo.                    |                |
+| 8       | US-19           | Crear simulación de crédito         | Como Comprador, quiero crear una simulación de crédito vehicular en la           | 5              |
+|         |                 | vehicular                           | aplicación web, para conocer las condiciones aproximadas de financiamiento de un |                |
+|         |                 |                                     | vehículo.                                                                        |                |
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
-| 9       | TS-01           | Integrar API de Factiliza para      | Como Developer, quiero integrar la API de Factiliza en el backend para verificar | 3              |
-|         |                 | verificar DNI                       | números de DNI peruanos, para que el sistema pueda obtener información de        |                |
-|         |                 |                                     | identidad y validar los datos proporcionados por el usuario.                     |                |
+| 9       | TS-01           | Integrar API de Factiliza para      | Como Developer, quiero integrar la API de Factiliza en el backend de la          | 3              |
+|         |                 | verificar DNI                       | aplicación web para verificar números de DNI peruanos, para que el sistema pueda |                |
+|         |                 |                                     | obtener información de identidad y validar los datos proporcionados por el       |                |
+|         |                 |                                     | usuario.                                                                         |                |
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
-| 10      | TS-03           | Integrar API de Brevo para correos  | Como Developer, quiero integrar la API de Brevo en el backend para enviar        | 5              |
-|         |                 | transaccionales y verificación de   | correos transaccionales y comunicar los resultados del envío, para que el        |                |
-|         |                 | correo                              | sistema pueda entregar notificaciones y mensajes de verificación a los usuarios. |                |
+| 10      | TS-03           | Integrar API de Brevo para correos  | Como Developer, quiero integrar la API de Brevo en el backend de la aplicación   | 5              |
+|         |                 | transaccionales y verificación de   | web para enviar correos transaccionales y comunicar los resultados del envío,    |                |
+|         |                 | correo                              | para que el sistema pueda entregar notificaciones y mensajes de verificación a   |                |
+|         |                 |                                     | los usuarios.                                                                    |                |
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
-| 11      | US-05           | Registrar cuenta y perfil personal  | Como Visitante, quiero registrar una cuenta y completar mi perfil personal, para | 3              |
-|         |                 |                                     | acceder a las funcionalidades disponibles para usuarios registrados.             |                |
+| 11      | US-05           | Registrar cuenta y perfil personal  | Como Visitante, quiero registrar una cuenta y completar mi perfil personal en la | 3              |
+|         |                 |                                     | aplicación web, para acceder a las funcionalidades disponibles para usuarios     |                |
+|         |                 |                                     | registrados.                                                                     |                |
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
-| 12      | US-06           | Verificar correo electrónico        | Como Usuario Registrado, quiero verificar mi correo electrónico, para confirmar  | 2              |
-|         |                 |                                     | la propiedad de mi cuenta y habilitar su uso.                                    |                |
+| 12      | US-06           | Verificar correo electrónico        | Como Usuario Registrado, quiero verificar mi correo electrónico en la aplicación | 2              |
+|         |                 |                                     | web, para confirmar la propiedad de mi cuenta y habilitar su uso.                |                |
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
-| 13      | US-07           | Iniciar sesión                      | Como Usuario Registrado, quiero iniciar sesión, para acceder de forma segura a   | 2              |
-|         |                 |                                     | las funcionalidades correspondientes a mi cuenta.                                |                |
+| 13      | US-07           | Iniciar sesión                      | Como Usuario Registrado, quiero iniciar sesión en la aplicación web, para        | 2              |
+|         |                 |                                     | acceder de forma segura a las funcionalidades correspondientes a mi cuenta.      |                |
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
-| 14      | US-12           | Registrar vehículo                  | Como Concesionaria, quiero registrar un vehículo, para incorporarlo a mi         | 5              |
-|         |                 |                                     | inventario y posteriormente publicarlo en la plataforma.                         |                |
+| 14      | US-12           | Registrar vehículo                  | Como Concesionaria, quiero registrar un vehículo en la aplicación web, para      | 5              |
+|         |                 |                                     | incorporarlo a mi inventario y posteriormente publicarlo en la plataforma.       |                |
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
-| 15      | US-13           | Publicar vehículo                   | Como Concesionaria, quiero publicar un vehículo registrado, para permitir que    | 3              |
-|         |                 |                                     | los compradores puedan visualizarlo y considerarlo para una compra.              |                |
+| 15      | US-13           | Publicar vehículo                   | Como Concesionaria, quiero publicar un vehículo registrado en la aplicación web, | 3              |
+|         |                 |                                     | para permitir que los compradores puedan visualizarlo y considerarlo para una    |                |
+|         |                 |                                     | compra.                                                                          |                |
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
-| 16      | US-11           | Listar inventario de vehículos      | Como Concesionaria, quiero visualizar mi inventario de vehículos, para           | 3              |
-|         |                 |                                     | administrar las unidades disponibles en la plataforma.                           |                |
+| 16      | US-11           | Listar inventario de vehículos      | Como Concesionaria, quiero visualizar mi inventario de vehículos en la           | 3              |
+|         |                 |                                     | aplicación web, para administrar las unidades disponibles en la plataforma.      |                |
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
-| 17      | US-22           | Evaluar solicitud de crédito        | Como Entidad Financiera, quiero evaluar una solicitud de crédito, para           | 5              |
-|         |                 |                                     | determinar su resultado de acuerdo con las condiciones y criterios definidos.    |                |
+| 17      | US-22           | Evaluar solicitud de crédito        | Como Entidad Financiera, quiero evaluar una solicitud de crédito en la           | 5              |
+|         |                 |                                     | aplicación web, para determinar su resultado de acuerdo con las condiciones y    |                |
+|         |                 |                                     | criterios definidos.                                                             |                |
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
-| 18      | US-08           | Cerrar sesión                       | Como Usuario Autenticado, quiero cerrar mi sesión, para finalizar de forma       | 1              |
-|         |                 |                                     | segura mi acceso a la plataforma.                                                |                |
+| 18      | US-08           | Cerrar sesión                       | Como Usuario Autenticado, quiero cerrar mi sesión en la aplicación web, para     | 1              |
+|         |                 |                                     | finalizar de forma segura mi acceso a la plataforma.                             |                |
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
-| 19      | US-14           | Editar vehículo publicado           | Como Concesionaria, quiero editar la información de un vehículo publicado, para  | 2              |
-|         |                 |                                     | mantener actualizados sus datos.                                                 |                |
+| 19      | US-14           | Editar vehículo publicado           | Como Concesionaria, quiero editar la información de un vehículo publicado en la  | 2              |
+|         |                 |                                     | aplicación web, para mantener actualizados sus datos.                            |                |
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
-| 20      | US-20           | Consultar simulaciones guardadas    | Como Comprador, quiero consultar mis simulaciones guardadas, para revisar        | 2              |
-|         |                 |                                     | nuevamente las opciones de financiamiento que evalué anteriormente.              |                |
+| 20      | US-20           | Consultar simulaciones guardadas    | Como Comprador, quiero consultar mis simulaciones guardadas en la aplicación     | 2              |
+|         |                 |                                     | web, para revisar nuevamente las opciones de financiamiento que evalué           |                |
+|         |                 |                                     | anteriormente.                                                                   |                |
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
-| 21      | US-09           | Visualizar perfil                   | Como Usuario Autenticado, quiero visualizar mi perfil, para consultar la         | 2              |
-|         |                 |                                     | información asociada a mi cuenta.                                                |                |
+| 21      | US-09           | Visualizar perfil                   | Como Usuario Autenticado, quiero visualizar mi perfil en la aplicación web, para | 2              |
+|         |                 |                                     | consultar la información asociada a mi cuenta.                                   |                |
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
-| 22      | US-10           | Editar perfil                       | Como Usuario Autenticado, quiero editar mis datos personales, para mantener mi   | 2              |
-|         |                 |                                     | perfil actualizado.                                                              |                |
+| 22      | US-10           | Editar perfil                       | Como Usuario Autenticado, quiero editar mis datos personales en la aplicación    | 2              |
+|         |                 |                                     | web, para mantener mi perfil actualizado.                                        |                |
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
-| 23      | US-15           | Eliminar vehículo                   | Como Concesionaria, quiero eliminar un vehículo de mi inventario, para retirar   | 2              |
-|         |                 |                                     | unidades que ya no debo gestionar.                                               |                |
+| 23      | US-15           | Eliminar vehículo                   | Como Concesionaria, quiero eliminar un vehículo de mi inventario en la           | 2              |
+|         |                 |                                     | aplicación web, para retirar unidades que ya no debo gestionar.                  |                |
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
-| 24      | US-17           | Ordenar resultados de búsqueda      | Como Comprador, quiero ordenar los resultados de búsqueda, para visualizar       | 1              |
-|         |                 |                                     | primero los vehículos según el criterio que me resulte más conveniente.          |                |
+| 24      | US-17           | Ordenar resultados de búsqueda      | Como Comprador, quiero ordenar los resultados de búsqueda en la aplicación web,  | 1              |
+|         |                 |                                     | para visualizar primero los vehículos según el criterio que me resulte más       |                |
+|         |                 |                                     | conveniente.                                                                     |                |
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
-| 25      | US-21           | Eliminar simulación guardada        | Como Comprador, quiero eliminar una simulación guardada, para mantener           | 1              |
-|         |                 |                                     | organizada mi lista y retirar simulaciones que ya no necesito consultar.         |                |
+| 25      | US-21           | Eliminar simulación guardada        | Como Comprador, quiero eliminar una simulación guardada en la aplicación web,    | 1              |
+|         |                 |                                     | para mantener organizada mi lista y retirar simulaciones que ya no necesito      |                |
+|         |                 |                                     | consultar.                                                                       |                |
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
-| 26      | TS-02           | Integrar API de Chequea.pe para     | Como Developer, quiero integrar la API de Chequea.pe en el backend para          | 3              |
-|         |                 | verificar RUC                       | verificar números de RUC peruanos, para que el sistema pueda obtener y validar   |                |
-|         |                 |                                     | la información tributaria de las empresas.                                       |                |
+| 26      | TS-02           | Integrar API de Chequea.pe para     | Como Developer, quiero integrar la API de Chequea.pe en el backend de la         | 3              |
+|         |                 | verificar RUC                       | aplicación web para verificar números de RUC peruanos, para que el sistema pueda |                |
+|         |                 |                                     | obtener y validar la información tributaria de las empresas.                     |                |
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
-| 27      | SP-02           | Investigar servicios de             | Como Developer, quiero investigar servicios de notificaciones push y correo, con | 2              |
-|         |                 | notificaciones por correo y push    | el objetivo de seleccionar la herramienta más eficiente y compatible con         |                |
-|         |                 |                                     | nuestro backend para automatizar las notificaciones de cambio de estado.         |                |
+| 27      | SP-02           | Investigar servicios de             | Como Developer, quiero investigar pasarelas y servicios de notificaciones web y  | 2              |
+|         |                 | notificaciones por correo y         | correo electrónico para la aplicación web, con el objetivo de seleccionar la     |                |
+|         |                 | notificaciones web                  | herramienta más eficiente y compatible con nuestro backend para automatizar las  |                |
+|         |                 |                                     | notificaciones de cambio de estado en los créditos.                              |                |
 +---------+-----------------+-------------------------------------+----------------------------------------------------------------------------------+----------------+
-
 **Gestión del Product Backlog en Jira**
 
 El Product Backlog del proyecto se gestiona en Jira:

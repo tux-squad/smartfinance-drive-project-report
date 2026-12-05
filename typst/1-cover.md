@@ -5,7 +5,7 @@
   #v(1em)
   #text(size: 15pt, weight: "bold", fill: rgb("#1e3a8a"))[Universidad Peruana de Ciencias Aplicadas]
   
-  #text(size: 12pt, fill: rgb("#334155"))[Carrera de Ingeniería de Software]
+  #text(size: 12pt, fill: rgb("#334155"))[Carrera de Ingeniería de Software — Ciclo 2026-02]
 
   #v(1em)
 
@@ -16,7 +16,7 @@
   #v(1.5em)
 
   #rect(width: 100%, fill: rgb("#f8fafc"), stroke: 1pt + rgb("#1e3a8a"), radius: 6pt, inset: 14pt)[
-    #text(size: 20pt, weight: "bold", fill: rgb("#1e3a8a"))[Informe de Avance 2 (Sprint Review)]
+    #text(size: 20pt, weight: "bold", fill: rgb("#1e3a8a"))[Informe de Trabajo Final]
   ]
 
   #v(1.2em)
@@ -52,7 +52,7 @@
 
   #v(1.5cm)
 
-  #text(size: 11pt, weight: "bold", fill: rgb("#64748b"))[Período 202620 -- Noviembre 2026]
+  #text(size: 11pt, weight: "bold", fill: rgb("#64748b"))[Período 202620 -- Diciembre 2026]
 ]
 #pagebreak()
 ```

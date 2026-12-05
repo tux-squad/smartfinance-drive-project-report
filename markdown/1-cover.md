@@ -3,14 +3,14 @@
 <img src="../assets/Chapter-1/upc_logo.png" alt="UPC Logo" width="150px">  
 
 # Universidad Peruana de Ciencias Aplicadas
-### Carrera de Ingeniería de Software
+### Carrera de Ingeniería de Software — Ciclo 2026-02
 
 #### 1ASI0732 -- Diseño de Experimentos de Ingeniería de Software
 **Sección / NRC:** 9104
 
 ---
 
-# Informe de Avance 2 (Sprint Review)
+# Informe de Trabajo Final
 
 ---
 
@@ -31,6 +31,6 @@
 
 <br>
 
-**Período 202620 -- Noviembre 2026**
+**Período 202620 -- Diciembre 2026**
 
 </div>

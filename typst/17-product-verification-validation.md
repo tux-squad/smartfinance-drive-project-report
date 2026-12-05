@@ -1054,7 +1054,9 @@ Las entrevistas de validación permiten comprobar con usuarios reales si SmartFi
 
 ### 6.3.1. Diseño de Entrevistas
 
-Cada sesión de entrevista tiene una duración aproximada de 25 minutos y es registrada mediante grabación síncrona de pantalla y audio. Se estructuraron guías de pautas diferenciadas para cada uno de los tres segmentos objetivo del producto, acompañadas de una sección de cierre transversal. En los pasos clave del recorrido se aplica la métrica de usabilidad **Single Ease Question (SEQ)**: *«Del 1 (muy difícil) al 7 (muy fácil), ¿qué tan fácil fue realizar esta tarea?»*.
+Cada sesión de entrevista tiene una duración aproximada de 25 minutos y es registrada mediante grabación síncrona de pantalla y audio, previa obtención del consentimiento informado verbal grabado del participante respecto al alcance académico del estudio, el tratamiento confidencial de sus datos conforme a la Ley N.° 29733 y su derecho a retirarse en cualquier momento. Se estructuraron guías de pautas diferenciadas para cada uno de los tres segmentos objetivo del producto, acompañadas de una sección de cierre transversal. En los pasos clave del recorrido se aplica la métrica de usabilidad **Single Ease Question (SEQ)**: *«Del 1 (muy difícil) al 7 (muy fácil), ¿qué tan fácil fue realizar esta tarea?»*.
+
+**Criterio metodológico de selección longitudinal y control del sesgo de familiaridad.** En el Segmento 1 (*Compradores interesados*), los participantes **Andrea Arango** y **Jefrey Moscol** también formaron parte de las entrevistas iniciales de *Needfinding* (Sección `2.2.2`). Su reincorporación responde a un diseño de **evaluación longitudinal**, cuyo propósito es contrastar de forma directa las expectativas y fricciones expresadas en la etapa exploratoria (sin producto disponible) frente al desempeño real observado al interactuar con la plataforma funcional desplegada de SmartFinance Drive. Para mitigar el sesgo de familiaridad derivado de su exposición previa al concepto del proyecto, se aplicaron cuatro controles metodológicos estrictos: (1) utilización de un guion estandarizado idéntico para todo el segmento con métricas cuantitativas objetivas (**SEQ** por tarea y **NPS** de cierre); (2) ejecución autónoma de los flujos de búsqueda, pre-evaluación y simulación sin asistencia ni pistas verbales del facilitador; (3) formulación de preguntas abiertas neutras que evitan inducir respuestas favorables; y (4) triangulación con un participante sin exposición previa al proyecto (**Alex Curi**), asegurando validez comparativa dentro del segmento.
 
 **Guía de Pautas — Segmento 1: Compradores interesados**
 
@@ -1121,7 +1123,9 @@ Cada sesión de entrevista tiene una duración aproximada de 25 minutos y es reg
 
 ### 6.3.2. Registro de Entrevistas
 
-Cada entrevista se documenta con una ficha que contiene los datos del participante, la evidencia de la grabación y un resumen de lo ocurrido en cada paso. En el caso de las concesionarias, el resumen incluye además el precio y la disposición de pago.
+Cada entrevista se documenta con una ficha que contiene los datos del participante, la evidencia de la grabación y un resumen de lo ocurrido en cada paso. En el caso de las concesionarias, el resumen incluye además el precio y la disposición de pago. Las sesiones del ciclo de validación se ejecutaron entre el **9 y el 13 de noviembre de 2026**.
+
+En concordancia con el diseño definido en `6.3.1`, las fichas de **Andrea Arango** y **Jefrey Moscol** constituyen evaluaciones longitudinales respecto a su participación inicial en `2.2.2`. En ambas sesiones se mantuvo el guion estandarizado con registro cuantitativo **SEQ/NPS**, ejecución autónoma de tareas sin guía del entrevistador y preguntas abiertas neutras para neutralizar cualquier sesgo de familiaridad.
 
 **Segmento 1 — Compradores interesados**
 
@@ -1136,7 +1140,7 @@ Cada entrevista se documenta con una ficha que contiene los datos del participan
 | Captura del video | ![Captura de la entrevista 1 - Segmento 1](assets/Chapter-6/entrevista-s1-1.png) |
 | URL en Microsoft Stream | [Ver grabación de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b120_upc_edu_pe/IQBn7KdW2xPaT4mLs9Rv0cEhAZ3yQoFj8uXnV1tHbGkMwDe) |
 | Timing de inicio y duración | Inicio: 00:00 / Duración: 15:27 |
-| Resumen | La participante está interesada en comprar un auto y, en general, la plataforma le gustó. Señaló que le parece segura y viable. Como oportunidades de mejora, pidió optimizar el proceso de inicio de sesión (login) y agilizar la sugerencia de autos según sus gustos y preferencias. |
+| Resumen | La participante, compradora interesada en adquirir su primer auto (nuevo o usado) con un presupuesto objetivo entre **$12,000 y $16,000 USD** y una disposición de pago mensual estimada de **S/ 1,100 a S/ 1,450** en financiamiento vehicular, completó el recorrido de validación comparando la plataforma funcional frente a su experiencia previa sin herramienta centralizada. Entendió con claridad la propuesta de valor en la Landing Page y localizó sin ayuda los botones principales, aunque experimentó fricción al exigírsele iniciar sesión antes de explorar el catálogo (SEQ 5/7 en acceso e inicio de sesión). Una vez dentro, filtró vehículos acordes a su rango de precio y valoró el detalle de las unidades (SEQ 6/7). En la pre-evaluación crediticia comprendió su score y capacidad máxima de endeudamiento tras leer el aviso sobre uso confidencial de datos (SEQ 6/7). En el simulador y comparador multi-banco interpretó la cuota mensual del método francés y las diferencias entre entidades financieras (SEQ 6/7), destacando que le queda claro que la aprobación final depende del banco (SEQ 7/7). Como oportunidades de mejora, pidió optimizar el proceso de inicio de sesión (*login*) para no interrumpir la exploración inicial y agilizar las sugerencias de autos según su presupuesto y preferencias de uso. **Disposición/rango de precio:** vehículo entre $12,000 y $16,000 USD (cuota mensual objetivo de S/ 1,100 a S/ 1,450). **NPS:** 9/10. **Palabras asociadas:** "clara", "segura", "práctica". **Prioridad de cambio:** permitir explorar el catálogo antes del inicio de sesión y agilizar el flujo de acceso. |
 
 **Entrevista 2**
 
@@ -1248,20 +1252,166 @@ Cada entrevista se documenta con una ficha que contiene los datos del participan
 
 ### 6.3.3. Evaluaciones según heurísticas.
 
-Para evaluar la usabilidad de la plataforma SmartFinance Drive antes del despliegue masivo, se realizó una evaluación heurística rigurosa basada en las **10 Heurísticas de Usabilidad de Jakob Nielsen**. La evaluación abarcó los flujos clave: búsqueda en el catálogo, pre-evaluación crediticia, simulación francesa y panel B2B de concesionarias.
+Con base en las observaciones registradas durante las **9 entrevistas de validación** (Sección `6.3.2`), el equipo aplicó una evaluación heurística estructurada siguiendo el formato oficial del **Anexo D** (*Usability – Inclusive Design – Information Architecture*), separando formalmente la identificación y severidad de cada hallazgo respecto de su recomendación de diseño.
 
-| Heurística de Nielsen | Evaluación en SmartFinance Drive | Severidad (0-4) | Oportunidad de Mejora / Solución Aplicada |
-| :--- | :--- | :---: | :--- |
-| **1. Visibilidad del estado del sistema** | El simulador crediticio y el flujo de pre-evaluación proporcionan indicadores visuales claros de carga (*spinners*) y barras de progreso por pasos. | 1 (Leve) | Se reforzó la confirmación visual inmediata cuando el usuario guarda una simulación o envía una solicitud a evaluación. |
-| **2. Correspondencia entre sistema y mundo real** | Se emplean términos comprensibles (cuota inicial, TCEA, plazo en meses, financiamiento vehicular) en lugar de jerga interna de base de datos. | 0 (Sin problema) | Cumple satisfactoriamente. Se añadió un glosario contextual (*tooltips*) para el término TCEA y gastos notariales. |
-| **3. Control y libertad del usuario** | El usuario puede reiniciar la simulación o modificar los parámetros de cuota y plazo en cualquier momento sin perder la sesión. | 1 (Leve) | Se implementó un modal de confirmación antes de eliminar simulaciones guardadas (US-21) para evitar borrados accidentales. |
-| **4. Consistencia y estándares** | La interfaz web y móvil mantienen la misma paleta cromática corporativa, tipografía (Inter/Arial) e iconografía estándar. | 1 (Leve) | Se unificaron los formatos de visualización de moneda (PEN y USD) en todas las fichas de vehículos. |
-| **5. Prevención de errores** | Los campos de entrada numérica (precio, ingresos, plazo) cuentan con validaciones reactivas en tiempo real y restricciones de valores mínimos y máximos. | 1 (Leve) | Se deshabilitó el botón de cálculo si el plazo seleccionado es inferior a 12 meses o superior a 72 meses. |
-| **6. Reconocimiento antes que recuerdo** | Las opciones de bancos, tasas sugeridas y filtros de marcas están visibles y seleccionables, reduciendo la carga cognitiva. | 0 (Sin problema) | El comparador multi-banco presenta las entidades bancarias en tarjetas comparativas claras. |
-| **7. Flexibilidad y eficiencia de uso** | Usuarios nuevos cuentan con un recorrido guiado, mientras que usuarios frecuentes y concesionarias disponen de filtros rápidos y accesos directos en el panel B2B. | 1 (Leve) | Se agregó un atajo rápido para que las concesionarias filtren vehículos por estado ("En venta", "Vendido"). |
-| **8. Diseño estético y minimalista** | Las pantallas evitan sobrecarga de información y respetan espacios en blanco, destacando la cuota mensual estimada y las fotos del vehículo. | 0 (Sin problema) | Diseño limpio con jerarquía visual adecuada en web y móvil. |
-| **9. Ayuda a reconocer y diagnosticar errores** | Los mensajes de error en formularios (ej. RUC no válido en SUNAT, correo duplicado) son explícitos, redactados en lenguaje claro y señalan el campo a corregir. | 1 (Leve) | Se mejoraron los textos descriptivos cuando la verificación de RUC en SUNAT demora por intermitencia del servicio externo. |
-| **10. Ayuda y documentación** | La landing page contiene una sección de preguntas frecuentes (acordeón interactivo) y los campos financieros cuentan con textos de ayuda. | 1 (Leve) | Se incorporaron textos explicativos sobre los requisitos solicitados por las entidades financieras. |
+```{=typst}
+#align(center)[
+  #text(size: 12pt, weight: "bold")[UX Heuristics & Principles Evaluation] \
+  #text(size: 10.5pt, weight: "bold")[Usability – Inclusive Design – Information Architecture]
+]
+```
+
+**CARRERA:** Ingeniería de Software
+
+**CURSO:** Diseño de Experimentos de Ingeniería de Software
+
+**NRC:** 9104
+
+**PROFESOR:** Noriega Melendez, Julio Manuel
+
+**AUDITOR / EVALUADOR:** Equipo tux-squad
+
+**CLIENTES:** Equipo tux-squad
+
+**SITE o APP A EVALUAR:** SmartFinance Drive – Web Application y Landing Page
+
+**TAREAS A EVALUAR:**
+
+El alcance de esta evaluación comprende las tareas recorridas por los compradores y representantes de concesionarias durante las 9 entrevistas de validación (`6.3.2`):
+
+1. Exploración de la Landing Page y acceso al catálogo vehicular.
+2. Búsqueda y filtrado de vehículos por presupuesto, marca y tipo de transmisión.
+3. Pre-evaluación crediticia (ingreso de ingresos y deudas) y simulación de crédito vehicular con consulta de moneda (PEN/USD) y TCEA.
+4. Comparación de cotizaciones multi-banco y consulta de la proyección de depreciación.
+5. Evaluación de los planes de membresía B2B en la Landing Page, publicación/edición de unidades y revisión de prospectos calificados.
+
+No están incluidas en esta evaluación las siguientes tareas, debido a que corresponden a integraciones externas fuera del entorno controlado de validación:
+
+1. Desembolso bancario real y emisión de aprobación crediticia oficial por parte de entidades financieras externas.
+2. Procesamiento de cobros con pasarela de pago en entorno de producción (los flujos de suscripción operan en modo pruebas de Stripe).
+
+**ESCALA DE SEVERIDAD:**
+
+Se emplea la escala oficial de **1 a 4** definida en el Anexo D:
+
+| Nivel | Clasificación | Definición operativa |
+| :---: | :--- | :--- |
+| **1** | **Problema superficial** | No impide ni retrasa significativamente completar la tarea; corresponde a mejoras estéticas o de pulido menores. |
+| **2** | **Problema menor** | Genera fricción moderada o dudas momentáneas, pero el usuario logra completar la tarea de manera autónoma; prioridad media de corrección. |
+| **3** | **Problema mayor** | Dificulta de forma importante el flujo, induce a confusión o reduce la confianza del usuario; requiere corrección prioritaria antes de escalar. |
+| **4** | **Problema muy grave** | Bloquea el recorrido principal o compromete la decisión central del usuario; debe corregirse obligatoriamente antes del lanzamiento. |
+
+**TABLA RESUMEN:**
+
+| # | Problema | Escala de severidad | Heurística/Principio violada(o) |
+| :---: | :--- | :---: | :--- |
+| 1 | Exigencia de inicio de sesión previo antes de poder explorar el catálogo vehicular desde la Landing Page | 4 | Usability: Control y libertad del usuario; Flexibilidad y eficiencia de uso; Information Architecture: Is it findable? |
+| 2 | Falta de visibilidad de precios, periodos de cobro y alcance concreto en las tarjetas de membresía B2B de la Landing Page | 3 | Usability: Visibilidad del estado del sistema; Coincidencia entre el sistema y el mundo real |
+| 3 | Ambigüedad y confusión entre monedas (PEN y USD) en los precios del catálogo, ingresos de pre-evaluación y cuotas del simulador | 3 | Usability: Consistencia y estándares; Prevención de errores |
+| 4 | Ausencia de etiquetas explícitas en campos del simulador y detalle poco visible de las tasas bancarias antes de enviar a evaluación | 3 | Usability: Ayuda y documentación; Inclusive Design: Prioriza el contenido y proporciona experiencias comparables |
+| 5 | Falta de filtro por tipo de transmisión (automática/manual) y filtros avanzados en el catálogo vehicular | 2 | Usability: Flexibilidad y eficiencia de uso; Coincidencia entre el sistema y el mundo real |
+| 6 | Ausencia de historial mecánico/papeletas en fichas de vehículos usados y de variantes de color/stock en unidades 0 km | 2 | Usability: Coincidencia entre el sistema y el mundo real; Prevención de errores |
+| 7 | Flujo de inicio de sesión poco ágil que interrumpe la navegación y demora el retorno a las recomendaciones por presupuesto | 2 | Usability: Diseño estético y minimalista; Flexibilidad y eficiencia de uso |
+
+Se identificaron **7 hallazgos reales** a partir de las 9 sesiones moderadas: **1 muy grave (4)**, **3 mayores (3)** y **3 menores (2)**. El problema #1 (severidad 4) afecta directamente la puerta de entrada del embudo de compradores, mientras que los problemas #2, #3 y #4 (severidad 3) inciden en la confianza financiera y en la decisión de contratación B2B.
+
+**DESCRIPCIÓN DE PROBLEMAS:**
+
+**PROBLEMA #1:** Exigencia de inicio de sesión previo antes de poder explorar el catálogo vehicular desde la Landing Page
+
+**Severidad:** 4
+
+**Heurística / Principio violado:** Usability: Control y libertad del usuario; Flexibilidad y eficiencia de uso; Information Architecture: Is it findable?
+
+**Problema:** Durante las entrevistas del Segmento 1 (especialmente en las sesiones con Andrea Arango y Alex Curi), se observó que al pulsar el botón «Explorar vehículos» en la Landing Page, el visitante es redirigido directamente a la pantalla de inicio de sesión (`Log In View`) en lugar de acceder al catálogo. Quien aún evalúa si la plataforma cuenta con unidades acordes a su presupuesto percibe el registro obligatorio como una barrera anticipada antes de comprobar el valor del producto.
+
+**Evidencia / Figura:** Vista inicial de la Landing Page con el botón «Explorar vehículos» y redirección hacia la pantalla de acceso documentadas en la Sección `5.2.2` (`LandingPage-1.png`) y la Sección `5.2.3` (`FrontEnd-1.png`), junto con la observación de la Entrevista 1 del Segmento 1 (`entrevista-s1-1.png`).
+
+![Landing Page con acceso directo bloqueado por inicio de sesión](assets/Chapter-5/LandingPage-1.png){width=65%}
+
+**Recomendación:** Habilitar la exploración pública del catálogo y de las fichas técnicas en modo invitado sin exigir cuenta previa, solicitando el registro o inicio de sesión únicamente cuando el usuario intente guardar una simulación o contactar a una concesionaria, conservando el vehículo y los parámetros elegidos.
+
+**PROBLEMA #2:** Falta de visibilidad de precios, periodos de cobro y alcance concreto en las tarjetas de membresía B2B de la Landing Page
+
+**Severidad:** 3
+
+**Heurística / Principio violado:** Usability: Visibilidad del estado del sistema; Coincidencia entre el sistema y el mundo real
+
+**Problema:** En las entrevistas a concesionarias de vehículos nuevos y usados (Segmentos 2 y 3: Angel Pariona, Esther Abigail Goñe, Fabian Sandoval, Fernando Garayar y Lupe De la Cruz), los participantes comprendieron la propuesta B2B pero señalaron que la sección de planes en la Landing Page no muestra el precio mensual, el periodo de facturación ni las condiciones de una prueba piloto antes de registrarse. Esta omisión impide que un gerente comercial o dueño de patio evalúe la conveniencia económica desde el primer contacto.
+
+**Evidencia / Figura:** Grilla de planes B2B sin precios visibles en la Landing Page (Sección `5.2.2`, `LandingPage-4.png`) y capturas de las sesiones con concesionarias en la Sección `6.3.2` (`entrevista-s2-1.png`, `entrevista-s2-2.png`, `entrevista-s3-3.png`).
+
+![Grilla de planes de membresía B2B sin montos ni condiciones de piloto visibles](assets/Chapter-5/LandingPage-4.png){width=65%}
+
+**Recomendación:** Mostrar explícitamente en la sección de membresías el precio de cada plan, su periodo de cobro y los beneficios incluidos, junto con un botón «Solicitar demo» orientado al piloto de 30 días sin cobro ni compromiso inicial.
+
+**PROBLEMA #3:** Ambigüedad y confusión entre monedas (PEN y USD) en los precios del catálogo, ingresos de pre-evaluación y cuotas del simulador
+
+**Severidad:** 3
+
+**Heurística / Principio violado:** Usability: Consistencia y estándares; Prevención de errores
+
+**Problema:** Durante las tareas de búsqueda y simulación financiera del Segmento 1, los compradores dudaron sobre la moneda en que debían ingresar sus ingresos mensuales y deudas frente a los precios de los vehículos publicados (habitualmente expresados en USD en el mercado peruano) y las cuotas calculadas (en PEN). La falta de un prefijo de divisa consistente y de una indicación de conversión automática aumenta el riesgo de ingresar montos erróneos en el cálculo de DTI.
+
+**Evidencia / Figura:** Vista del catálogo vehicular en la aplicación web (Sección `5.2.3`, `FrontEnd-3.png`) y registro de la Entrevista 2 del Segmento 1 (`entrevista-s1-2.png`).
+
+![Catálogo web donde los usuarios requirieron claridad entre montos en USD y PEN](assets/Chapter-5/FrontEnd-3.png){width=65%}
+
+**Recomendación:** Estandarizar el prefijo explícito de moneda (`PEN / S/` y `USD / $`) en todos los campos de entrada, tarjetas del catálogo y resultados del simulador, incorporando un selector de divisa con conversión coherente en la pre-evaluación y el cronograma.
+
+**PROBLEMA #4:** Ausencia de etiquetas explícitas en campos del simulador y detalle poco visible de las tasas bancarias antes de enviar a evaluación
+
+**Severidad:** 3
+
+**Heurística / Principio violado:** Usability: Ayuda y documentación; Inclusive Design: Prioriza el contenido y proporciona experiencias comparables
+
+**Problema:** En las entrevistas del Segmento 1 (Jefrey Moscol, Alex Curi y Andrea Arango), los participantes indicaron que algunos campos del simulador financiero carecían de etiquetas visibles permanentes o textos explicativos cercanos sobre la TEA/TCEA y los gastos incluidos antes de enviar una solicitud. Jefrey Moscol señaló específicamente la necesidad de ver con mayor detalle la tasa aplicada por cada banco antes de confirmar el envío, lo que también compromete la accesibilidad para usuarios que dependen de lectores de pantalla.
+
+**Evidencia / Figura:** Registro de las entrevistas del Segmento 1 en la Sección `6.3.2` (`entrevista-s1-2.png`) y hallazgos de accesibilidad documentados en la evaluación Lighthouse de la Sección `8.2.7`.
+
+![Evidencia de entrevista de validación del Segmento 1 sobre simulador y tasas bancarias](assets/Chapter-6/entrevista-s1-2.png){width=55%}
+
+**Recomendación:** Asociar etiquetas HTML (`<label>`) explícitas e invariables a cada campo del simulador y de la pre-evaluación, e incorporar un desglose desplegable en cada tarjeta bancaria del comparador multi-banco detallando TEA, TCEA, seguro de desgravamen y comisiones antes del envío.
+
+**PROBLEMA #5:** Falta de filtro por tipo de transmisión (automática/manual) y filtros avanzados en el catálogo vehicular
+
+**Severidad:** 2
+
+**Heurística / Principio violado:** Usability: Flexibilidad y eficiencia de uso; Coincidencia entre el sistema y el mundo real
+
+**Problema:** En la Entrevista 2 del Segmento 1 (Alex Curi, `SEQ 6/7` en búsqueda), el participante logró filtrar por marca y rango de precio, pero señaló como prioridad de cambio la ausencia de un filtro por tipo de transmisión (automática/manual) y criterios técnicos adicionales que utiliza normalmente para descartar opciones incompatibles desde el listado.
+
+**Evidencia / Figura:** Panel de filtros actuales del catálogo web en la Sección `5.2.3` (`FrontEnd-3.png`) y resumen de la Entrevista 2 del Segmento 1 en la Sección `6.3.2` (`entrevista-s1-2.png`).
+
+**Recomendación:** Agregar el selector de transmisión (*Automática / Manual*) y filtros técnicos complementarios (kilometraje máximo y tipo de combustible) en la barra lateral de filtros del catálogo vehicular.
+
+**PROBLEMA #6:** Ausencia de historial mecánico/papeletas en fichas de vehículos usados y de variantes de color/stock en unidades 0 km
+
+**Severidad:** 2
+
+**Heurística / Principio violado:** Usability: Coincidencia entre el sistema y el mundo real; Prevención de errores
+
+**Problema:** En los Segmentos 2 y 3, los representantes de concesionarias coincidieron en que la ficha técnica actual cubre los datos básicos pero omite atributos determinantes para el cierre comercial: Angel Pariona (Segmento 2) indicó la falta de colores y versiones disponibles en stock para unidades 0 km, mientras que Fernando Garayar y Lupe De la Cruz (Segmento 3) destacaron que en autos usados el comprador exige verificar historial de choques, papeletas o informe mecánico para confiar en la unidad.
+
+**Evidencia / Figura:** Registros de las entrevistas de concesionarias de vehículos nuevos y usados en la Sección `6.3.2` (`entrevista-s2-1.png` y `entrevista-s3-3.png`).
+
+![Evidencia de entrevista del Segmento 3 sobre indicadores de confianza en autos usados](assets/Chapter-6/entrevista-s3-3.png){width=55%}
+
+**Recomendación:** Incorporar en el formulario de publicación de vehículos campos opcionales estructurados para informe mecánico/verificación de historial (en unidades usadas) y selector de colores y versiones en stock (en unidades nuevas 0 km), mostrando el sello de verificación únicamente cuando exista un peritaje registrado.
+
+**PROBLEMA #7:** Flujo de inicio de sesión poco ágil que interrumpe la navegación y demora el retorno a las recomendaciones por presupuesto
+
+**Severidad:** 2
+
+**Heurística / Principio violado:** Usability: Diseño estético y minimalista; Flexibilidad y eficiencia de uso
+
+**Problema:** En la Entrevista 1 del Segmento 1 (Andrea Arango), la participante reportó que el proceso de inicio de sesión presenta pasos repetitivos y no recupera de inmediato el contexto o vehículo que el usuario deseaba consultar, obligándole a repetir la búsqueda por presupuesto después de autenticarse.
+
+**Evidencia / Figura:** Pantalla de inicio de sesión de la aplicación web en la Sección `5.2.3` (`FrontEnd-1.png`) y ficha de la Entrevista 1 del Segmento 1 en la Sección `6.3.2` (`entrevista-s1-1.png`).
+
+![Pantalla de inicio de sesión que interrumpe el flujo de exploración del comprador](assets/Chapter-5/FrontEnd-1.png){width=65%}
+
+**Recomendación:** Conservar la ruta de destino y los parámetros de búsqueda/simulación al redirigir al inicio de sesión para retornar automáticamente a la vista previa tras autenticarse, agilizando el acceso directo al catálogo filtrado por presupuesto.
 
 ## 6.4. Auditoría de Experiencias de Usuario
 
@@ -1271,26 +1421,348 @@ Como parte del proceso de aseguramiento de calidad y validación cruzada entre e
 
 #### 6.4.1.1. Información del grupo auditado.
 
-* **Startup auditada:** AutoMatch Perú (Grupo 4)
-* **Producto de software:** Plataforma web de subasta y cotización de repuestos automotrices.
-* **Integrantes auditados:** Representantes del equipo de desarrollo y diseño de AutoMatch.
-* **Objetivo de la auditoría:** Evaluar la facilidad de navegación en el catálogo de repuestos, el flujo de cotización y la claridad de las tarifas para compradores y talleres.
+| Campo | Detalle |
+|---|---|
+| Nombre del equipo (startup) | AuraCode |
+| Nombre del producto | HipoSim: simulador de créditos hipotecarios enfocado en el rubro inmobiliario, que facilita el cierre de una potencial venta |
+| NRC | 9104 |
+| Segmentos | Compradores interesados en un crédito hipotecario; inmobiliarias y sus asesores |
+| Productos | Landing Page (GitHub Pages), aplicación Android para compradores y portal web del asesor (Vue.js) |
+| Productos auditados | Landing Page, aplicación Android (modo demo) y portal web del asesor; informe del Avance 2 (AV2) |
+| URL de los productos | Landing Page: https://github.com/auracode-exp-design-1asi0732-2620-9104/hiposim-LandingPage <br> Portal web del asesor: https://github.com/auracode-exp-design-1asi0732-2620-9104/hiposim-webApp <br> Aplicación Android: https://github.com/auracode-exp-design-1asi0732-2620-9104/hiposim-app-mobile |
+
+**Integrantes del grupo auditado (AuraCode)**
+
+| Código | Apellidos y Nombres |
+|---|---|
+| U202216448 | Olivares Lao, Gustavo Alonso (Team Leader) |
+| U202219829 | Daga Chávez, Joaquín Leonardo |
+| U202315890 | Lopez Roman, Franco Mauricio |
+| U202323319 | Janampa Gutierrez, Jhoan Darner |
+| U202310949 | Bautista Rivera, Jose Diego |
+| U202224867 | Carlos Lavado, Ever Giusephi |
+
+**Integrantes del grupo auditor (tux-squad)**
+
+| Código | Apellidos y Nombres |
+|---|---|
+| U202219199 | Acosta Elera, Abraam Bernabe |
+| U202113229 | Castillo Yataco, Mauricio Sebastian |
+| U20231B120 | Cotrina Siclla, Sofia Alessandra |
+| U202312912 | Jonseck Choque, Oliver |
+| U202419485 | Machacca Soto, Aldo Jeanfranco |
 
 #### 6.4.1.2. Cronograma de auditoría realizada.
 
-| Actividad | Fecha | Responsables (tux-squad) | Participantes del Grupo Auditado |
-| :--- | :---: | :--- | :--- |
-| **Planificación y definición de casos de prueba UX** | 28/10/2026 | Cotrina Siclla, Sofia / Castillo Yataco, Mauricio | Representantes Grupo 4 |
-| **Sesión de evaluación heurística y prueba de tareas** | 30/10/2026 | Jonseck Choque, Oliver / Machacca Soto, Aldo | Integrantes Grupo 4 |
-| **Consolidación de hallazgos y emisión del informe** | 02/11/2026 | Cotrina Siclla, Sofia Alessandra | Product Owner Grupo 4 |
+| Actividad | Fecha | Responsables (tux-squad) | Participantes (AuraCode) |
+|---|---|---|---|
+| Revisión del informe AV2 de HipoSim frente al enunciado | 28/11/2026 | Acosta Elera, Abraam Bernabe / Castillo Yataco, Mauricio Sebastian / Cotrina Siclla, Sofia Alessandra / Jonseck Choque, Oliver / Machacca Soto, Aldo Jeanfranco | Equipo AuraCode |
+| Evaluación heurística de la aplicación móvil, el portal del asesor y la Landing Page | 28/11/2026 | Equipo tux-squad (los cinco integrantes) | - |
+| Consolidación de hallazgos y emisión de la versión actualizada del informe de auditoría | 28/11/2026 | Equipo tux-squad (los cinco integrantes) | - |
+| Entrega del informe de auditoría al grupo auditado | 02/12/2026 | Equipo tux-squad | Equipo AuraCode |
+
+**Método.** La evaluación se hizo en dos etapas. Primero se revisó el informe AV2 de AuraCode (texto y capturas) frente al enunciado del trabajo final; después se comprobaron los productos en funcionamiento. En esa verificación, el portal web del asesor funcionó y se comprobaron operativas las tareas del alcance (iniciar sesión, revisar la bandeja de leads, cambiar estado y registrar notas); la Landing Page y sus tareas también funcionaron. La aplicación Android se recorrió completa (las 8 tareas que le corresponden) en modo demo, con datos en memoria, y los hallazgos de la aplicación quedaron confirmados; la limitación es que el PDF real y el envío real a inmobiliarias solo se simulan en ese modo. Las verificaciones de la Landing Page y del portal no tienen captura adjunta. Los problemas de contenido y documentación (#1, #6, #7 y #8) siguen abiertos aunque las funciones operen, porque no dependen de que la función opere; el #3 y el #5 siguen pendientes de evidencia. Los problemas #2, #4 y #9 a #16 se confirmaron en la aplicación.
 
 #### 6.4.1.3. Contenido de auditoría realizada.
 
-Se evaluaron los recorridos principales de la plataforma auditada identificando los siguientes hallazgos:
-1. **Fricción en el registro:** El formulario de registro para talleres solicitaba demasiados campos obligatorios en una sola pantalla sin indicar el progreso, provocando abandono.
-2. **Falta de confirmación visual:** Al enviar una cotización de repuesto, no se mostraba un mensaje claro de éxito ni el tiempo estimado de respuesta.
-3. **Contraste insuficiente:** Algunos textos secundarios presentaban un contraste inferior al estándar WCAG 2.1 AA en dispositivos móviles.
-Se entregó al equipo auditado un reporte con capturas, nivel de severidad y recomendaciones de rediseño de interfaz.
+```{=typst}
+#align(center)[
+  #text(size: 12pt, weight: "bold")[UX Heuristics & Principles Evaluation] \
+  #text(size: 10.5pt, weight: "bold")[Usability – Inclusive Design – Information Architecture]
+]
+```
+
+**CARRERA:** Ingeniería de Software
+
+**CURSO:** Diseño de Experimentos de Ingeniería de Software
+
+**NRC:** 9104
+
+**PROFESOR:** Noriega Melendez, Julio Manuel
+
+**AUDITOR:** tux-squad
+
+**CLIENTE(S):** AuraCode
+
+**SITE o APP A EVALUAR:** HipoSim: Landing Page (GitHub Pages), aplicación Android para compradores y portal web del asesor (Vue.js).
+
+**TAREAS A EVALUAR:**
+
+El alcance de esta evaluación incluye la revisión de la usabilidad de las siguientes tareas:
+
+1. Simular un crédito hipotecario en la Landing Page y en la aplicación.
+2. Interpretar cuota, TCEA, VAN y TIR.
+3. Consultar el cronograma de pagos.
+4. Guardar escenarios y compararlos (dos o tres).
+5. Identificar la alternativa con menor cuota y menor costo total.
+6. Descargar el resumen PDF de una simulación.
+7. Enviar la simulación a una inmobiliaria con consentimiento.
+8. Enviar un mensaje desde el formulario de contacto de la Landing Page.
+9. Iniciar sesión como asesor, revisar la bandeja de leads, cambiar estado y registrar notas.
+
+No están incluidas en esta versión de la evaluación las siguientes tareas, por estar fuera del alcance documentado por HipoSim (secciones 1.3 y 5.2.3 de su informe):
+
+1. Registro de inmobiliarias y administración de parámetros del simulador.
+2. Reasignación de leads entre asesores.
+3. Comparación de inventario inmobiliario.
+4. Puntuación o validación crediticia real (SBS).
+5. Publicación en tiendas de aplicaciones.
+
+**ESCALA DE SEVERIDAD:** escala de 1 (problema superficial) a 4 (problema muy grave), según el Anexo D.
+
+**TABLA RESUMEN:**
+
+| # | Problema | Escala de severidad | Heurística/Principio violada(o) |
+|:-:|---|:-:|---|
+| 1 | La Landing promete «la TCEA real» y rotula «TCEA estimada» un valor que el propio informe define como TEA referencial | 4 | Usability: Consistencia y estándares; Coincidencia entre el sistema y el mundo real |
+| 2 | La Landing dice «incluye desgravamen» y la aplicación dice «capital e interés, sin seguros» para la misma simulación | 3 | Usability: Consistencia y estándares; Inclusive Design: Es consistente |
+| 3 | El formulario de contacto valida datos pero no envía nada a ningún backend | 3 | Usability: Visibilidad del estado del sistema; Prevención de errores |
+| 4 | TCEA, VAN y TIR se muestran juntos, con jerga, y la explicación va en texto muy pequeño | 3 | Usability: Coincidencia con el mundo real; Ayuda y documentación; Inclusive Design: Prioriza el contenido |
+| 5 | La accesibilidad se promete pero no se evidencia; tres colores de estado no llegan a AA como texto sobre blanco | 3 | Inclusive Design: Proporciona experiencias comparables |
+| 6 | El resumen y las notificaciones del portal se arman con datos existentes o de ejemplo y se validaron con asesores como si fueran funciones reales | 3 | Usability: Visibilidad del estado del sistema; Coincidencia entre el sistema y el mundo real |
+| 7 | El portal no permite registro y no documenta cómo recuperar el acceso | 2 | Usability: Control y libertad del usuario; Ayuda y documentación; Information Architecture: Is it findable? |
+| 8 | Los mock-ups web muestran funciones fuera de alcance y una ficha de lead muy densa | 2 | Usability: Diseño estético y minimalista; Consistencia entre diseño e implementación |
+| 9 | La lista de escenarios y la comparación muestran importes con distinta precisión | 2 | Usability: Consistencia y estándares |
+| 10 | Los importes largos se parten en varias líneas al comparar | 2 | Usability: Diseño estético y minimalista |
+| 11 | «Mis escenarios» se alcanza desde la pestaña «Historial» | 2 | Information Architecture: Is it findable?; Usability: Consistencia y estándares |
+| 12 | El botón «Enviar cotización a inmobiliarias» usa un término que sugiere una oferta formal | 2 | Usability: Coincidencia entre el sistema y el mundo real |
+| 13 | El botón «Comparar escenarios» deshabilitado tiene una ayuda en texto pequeño y de poco contraste | 2 | Usability: Prevención de errores; Inclusive Design: Considera la situación |
+| 14 | El aviso «Escenario guardado» se superpone a los enlaces legales | 1 | Usability: Diseño estético y minimalista |
+| 15 | Con fuente ampliada, las etiquetas de la barra inferior se parten a mitad de palabra y los botones crecen a tres o cuatro líneas | 2 | Inclusive Design: Considera la situación; Usability: Diseño estético y minimalista |
+| 16 | «Descargar resumen PDF» entrega un documento de prueba sin supuestos, cuota ni cronograma y sin avisar que es una demostración | 3 | Usability: Visibilidad del estado del sistema; Coincidencia entre el sistema y el mundo real |
+
+Se identificaron 16 problemas: 1 muy grave (4), 6 mayores (3), 8 menores (2) y 1 superficial (1). Los problemas #1, #2 y #3 afectan a la Landing Page; #1, #2, #4 y #9 a #16, a la aplicación Android; #6, #7 y #8, al portal del asesor, y el #5 abarca los tres productos. El problema de severidad 4 (#1) toca la promesa central del producto, el «costo real» del crédito, y según la escala debe corregirse antes del lanzamiento.
+
+**DESCRIPCIÓN DE PROBLEMAS:**
+
+**PROBLEMA #1:** La Landing promete «la TCEA real» y rotula «TCEA estimada» un valor que el propio informe define como TEA referencial
+
+**Severidad:** 4
+
+**Heurística violada:** Usability: Consistencia y estándares; Coincidencia entre el sistema y el mundo real
+
+**Problema:** el título principal invita a comparar «la TCEA real, seguros obligatorios y beneficios estatales», y el simulador muestra «TCEA estimada 8.85 %» con una nota de «TCEA referencial». La sección 5.2.2 del informe de HipoSim admite que esa tasa es una TEA y no una TCEA comprobada, porque el cálculo público no incorpora todos los seguros y gastos. TCEA es un término regulado: si no incluye costos, el usuario toma una decisión financiera con una etiqueta engañosa. Es la promesa central del producto («costo real»), por eso se clasifica como muy grave. La verificación en la aplicación muestra el mismo problema: Resultados presenta «TCEA 8.85 %» y, en los indicadores, «TIR 8.85 % Anual», con la cuota descrita como «Capital e interés, sin seguros». Según el README del repositorio de HipoSim, ese 8.85 % es la TEA de referencia fija del equipo, no una TCEA con seguros y gastos.
+
+![Resultados del crédito en la aplicación: cuota, TCEA, VAN y TIR, con la barra inferior («Historial»).](assets/Chapter-6/hiposim-resultados.png){width=35%}
+
+**Recomendación:** rotular el valor como «TEA referencial» hasta calcular una TCEA con seguros y gastos, y ajustar el título y la nota al pie. Aplicar el mismo criterio de rotulado en la aplicación.
+
+**PROBLEMA #2:** La Landing dice «incluye desgravamen» y la aplicación dice «capital e interés, sin seguros» para la misma simulación
+
+**Severidad:** 3
+
+**Heurística violada:** Usability: Consistencia y estándares; Inclusive Design: Es consistente
+
+**Problema:** para una simulación equivalente (S/ 280 000, 20 años, con bono) la cuota es S/ 1 909 en la Landing (sección 5.2.2 del informe de HipoSim) y en la aplicación (sección 5.2.4). La Landing la rotula «incluye desgravamen»; la aplicación, en Resultados, dice «Capital e interés, sin seguros» y muestra un seguro mensual de S/ 0.00. Una de las dos descripciones es incorrecta o ambas dependen de configuraciones distintas. La versión 2.0.25 del registro de versiones menciona un análisis de consistencia entre canales, pero el informe no presenta su resultado. La verificación confirma que la aplicación rotula la cuota como «Capital e interés, sin seguros» (misma pantalla de la figura del problema #1).
+
+**Recomendación:** unificar el texto y documentar en el informe qué incluye la cuota en cada canal.
+
+**PROBLEMA #3:** El formulario de contacto valida datos pero no envía nada a ningún backend
+
+**Severidad:** 3
+
+**Heurística violada:** Usability: Visibilidad del estado del sistema; Prevención de errores
+
+**Problema:** según la sección 5.2.2 del informe de HipoSim, el formulario valida la entrada pero no tiene envío conectado a un backend. Si la interfaz confirma el envío, el visitante cree que contactó al equipo y no es así. Si no confirma nada, queda sin respuesta. En ambos casos la tarea no se completa. [POR CONFIRMAR: si al enviar el formulario en la Landing en producción el mensaje llega a algún destino, este hallazgo se cierra adjuntando la captura del envío y corrigiendo la sección 5.2.2 del informe de HipoSim; si no llega, se mantiene con severidad 3.]
+
+**Recomendación:** conectar el formulario a un servicio de recepción, o deshabilitar el envío y mostrar un mensaje claro hasta que exista. Probar el flujo completo antes de la presentación.
+
+**PROBLEMA #4:** TCEA, VAN y TIR se muestran juntos, con jerga, y la explicación va en texto muy pequeño
+
+**Severidad:** 3
+
+**Heurística violada:** Usability: Coincidencia con el mundo real; Ayuda y documentación; Inclusive Design: Prioriza el contenido
+
+**Problema:** la pantalla Resultados presenta cuota, TCEA, VAN y TIR a la vez. En la captura del informe de HipoSim, VAN aparece como «-S/ 17,405» y TIR repite el 8.85 % de la TCEA. Existe una nota que explica que un VAN negativo no es una pérdida para el comprador, pero está en letra muy pequeña. El análisis de entrevistas (sección 2.2.3 de su informe) indica que el 100 % de los compradores entrevistados no comprende con claridad la TCEA, de modo que el riesgo es alto en el segmento principal. Las entrevistas de validación con compradores siguen en «Pendiente», así que esto aún no está comprobado con usuarios. La verificación en la aplicación confirma que TCEA (8.85 %), VAN (-S/ 11,199) y TIR (8.85 %) se muestran juntos y que el texto explicativo es secundario y pequeño (misma pantalla de la figura del problema #1). El VAN ahora se rotula «lado del prestamista» con «Descontado al 10.00 % anual», lo que mejora la versión original.
+
+**Recomendación:** destacar cuota y total a pagar; explicar cada término con un toque (tooltip o ayuda); mover VAN y TIR a un bloque de «indicadores avanzados»; subir el tamaño de la nota del VAN.
+
+**PROBLEMA #5:** La accesibilidad se promete pero no se evidencia; tres colores de estado no llegan a AA como texto sobre blanco
+
+**Severidad:** 3
+
+**Heurística violada:** Inclusive Design: Proporciona experiencias comparables
+
+**Problema:** la guía de estilo exige contraste WCAG AA, y las historias de la Landing incluyen atributos ARIA y textos alternativos. El informe de HipoSim no muestra ninguna evidencia: ni una auditoría con Lighthouse o axe, ni pruebas con TalkBack, ni pruebas con tamaño de fuente ampliado en Android. El enunciado exige a11y para la Landing y las aplicaciones web, e i18n en todos los productos. Además, con los códigos hexadecimales de la sección 4.1.1 de su informe se calcularon estos contrastes sobre blanco: error #D64545 = 4.38:1 (menor que 4.5), éxito #2E9E6B = 3.38:1, advertencia #F5A524 = 2.04:1 y turquesa #3AAFA9 = 2.66:1. Los tres últimos no cumplen AA como texto, y el error queda levemente por debajo. La guía solo garantiza AA para texto blanco sobre #0E5C63 y #5F6B76, y texto oscuro sobre turquesa y ámbar. En la verificación en la aplicación, TalkBack responde adecuadamente en las tareas probadas [POR COMPLETAR: tareas probadas con TalkBack y versión de Android]; con la fuente ampliada se detectó el problema #15. Siguen abiertos Lighthouse o axe en la Landing y el portal, y la medición del contraste.
+
+**Recomendación:** usar los colores de estado solo como relleno o borde con texto oscuro o blanco (según contraste), o más oscuros para texto. Documentar una auditoría automática y una prueba con lector de pantalla por producto.
+
+**PROBLEMA #6:** El resumen y las notificaciones del portal se arman con datos existentes o de ejemplo y se validaron con asesores como si fueran funciones reales
+
+**Severidad:** 3
+
+**Heurística violada:** Usability: Visibilidad del estado del sistema; Coincidencia entre el sistema y el mundo real
+
+**Problema:** la sección 5.2.3 del informe de HipoSim indica que el resumen, las notificaciones y la configuración del portal son vistas construidas con datos que ya entrega la API, sin endpoints propios, y que por defecto el entorno de desarrollo usa datos de ejemplo en el navegador. En las entrevistas, ambos asesores elogiaron el dashboard y las notificaciones, y una de ellas pidió detalles de su funcionamiento. El informe no precisa si usaron datos de ejemplo o la API real, lo que afecta la validez de la validación. El portal funciona en producto; el hallazgo sigue abierto porque falta precisar qué modo de datos se usó en las entrevistas con asesores y rotular lo no implementado.
+
+**Recomendación:** indicar en la sección 6.3.2 de su informe el entorno y el modo de datos de cada sesión, y rotular como «demo» o «próximamente» lo que no esté implementado de verdad.
+
+**PROBLEMA #7:** El portal no permite registro y no documenta cómo recuperar el acceso
+
+**Severidad:** 2
+
+**Heurística violada:** Usability: Control y libertad del usuario; Ayuda y documentación; Information Architecture: Is it findable?
+
+**Problema:** la ruta de registro de inmobiliarias redirige al inicio de sesión y las cuentas las crea el equipo. La descripción del segmento (sección 1.3 de su informe) dice que la inmobiliaria «se registra e inicia sesión». Un asesor sin cuenta no tiene indicación de cómo obtenerla, y no se documenta la recuperación de contraseña.
+
+**Recomendación:** agregar en el inicio de sesión un texto «Solicita tu acceso» con un contacto, y documentar el procedimiento de recuperación.
+
+**PROBLEMA #8:** Los mock-ups web muestran funciones fuera de alcance y una ficha de lead muy densa
+
+**Severidad:** 2
+
+**Heurística violada:** Usability: Diseño estético y minimalista; Consistencia entre diseño e implementación
+
+**Problema:** el mock-up de la ficha de lead (sección 4.6.3 del informe de HipoSim) incluye «Match de inventario», «Capacidad financiera y ratios de aprobación» y «Reasignar lead comercial». La sección 1.3 declara explícitamente que estas funciones están fuera de alcance. Además, la ficha concentra más de seis tarjetas y varios botones de acción en una sola vista.
+
+**Recomendación:** actualizar los mock-ups al alcance implementado, o marcarlos como visión futura, y reducir la densidad de la ficha. Con el portal ya funcionando, comparar los mock-ups con las pantallas reales.
+
+**PROBLEMA #9:** La lista de escenarios y la comparación muestran importes con distinta precisión
+
+**Severidad:** 2
+
+**Heurística violada:** Usability: Consistencia y estándares
+
+**Problema:** coincide con el problema 4 identificado por el propio equipo de HipoSim. En la Figura 12 de su informe, la lista muestra «S/ 1,918» y la comparación «S/ 1,918.06». La verificación en la aplicación confirma la diferencia de decimales en la cuota (S/ 1,337.04 en la comparación frente a S/ 1,337 en Resultados). También difiere el porcentaje inicial: «81.3 %» en el formulario y «81 %» en Resultados.
+
+![Comparación de dos escenarios en la aplicación (S/ 800 000 y S/ 280 000, a 20 años).](assets/Chapter-6/hiposim-comparacion.png){width=35%}
+
+**Recomendación:** un único formato monetario con dos decimales en toda la aplicación.
+
+**PROBLEMA #10:** Los importes largos se parten en varias líneas al comparar
+
+**Severidad:** 2
+
+**Heurística violada:** Usability: Diseño estético y minimalista
+
+**Problema:** coincide con el problema 3 identificado por el propio equipo de HipoSim. En la Figura 12 de su informe, importes largos como «S/ 575,418.00» se parten en dos líneas. La verificación en la aplicación confirma el salto de línea en «+S/ 179,187.12 más» (misma pantalla de la figura del problema #9).
+
+**Recomendación:** usar columnas o tamaños de texto que eviten el salto de línea.
+
+**PROBLEMA #11:** «Mis escenarios» se alcanza desde la pestaña «Historial»
+
+**Severidad:** 2
+
+**Heurística violada:** Information Architecture: Is it findable?; Usability: Consistencia y estándares
+
+**Problema:** según la sección 5.2.4 del informe de HipoSim, el comprador consulta los escenarios guardados desde la pestaña «Historial», pero la pantalla se llama «Mis escenarios», y el mensaje de guardado también usa ese nombre. Quien busca «escenarios» puede no asociarlo con «Historial». La verificación confirma que la barra inferior dice «Historial» y la pantalla se titula «Mis escenarios» (barra inferior visible en la figura del problema #1).
+
+**Recomendación:** alinear el nombre de la pestaña con el de la pantalla (por ejemplo, «Escenarios») y probarlo con compradores.
+
+**PROBLEMA #12:** El botón «Enviar cotización a inmobiliarias» usa un término que sugiere una oferta formal
+
+**Severidad:** 2
+
+**Heurística violada:** Usability: Coincidencia entre el sistema y el mundo real
+
+**Problema:** el botón principal de Resultados dice «Enviar cotización a inmobiliarias». El informe de HipoSim insiste en que la simulación no es una oferta ni una evaluación crediticia; «cotización» puede hacer creer al comprador que envía una oferta formal. La severidad subiría a 3 si las entrevistas con compradores lo confirman. La verificación confirma que el botón dice «Enviar cotización a inmobiliarias», que la hoja se titula «Envía tu simulación a una inmobiliaria» y que su botón dice «Enviar simulación». La pantalla de consentimiento se revisó: la casilla viene desmarcada y, sin autorizar, aparece «Debes autorizar el envío para compartir tu simulación». En modo demo, la confirmación solo simula el envío.
+
+```{=typst}
+#figure(
+  grid(
+    columns: 2,
+    gutter: 12pt,
+    image("assets/Chapter-6/hiposim-envio-consentimiento.png", width: 65%),
+    image("assets/Chapter-6/hiposim-envio-confirmacion.png", width: 65%),
+  ),
+  caption: [Hoja de envío a una inmobiliaria: consentimiento desmarcado y aviso de autorización requerida (izquierda) y confirmación del envío en modo demo (derecha).]
+)
+```
+
+**Recomendación:** usar «Compartir mi simulación con una inmobiliaria» y mantener visible el texto de consentimiento antes del envío.
+
+**PROBLEMA #13:** El botón «Comparar escenarios» deshabilitado tiene una ayuda en texto pequeño y de poco contraste
+
+**Severidad:** 2
+
+**Heurística violada:** Usability: Prevención de errores; Inclusive Design: Considera la situación
+
+**Problema:** en «Mis escenarios», el botón «Comparar escenarios (0 de 3)» aparece deshabilitado con texto claro, y la instrucción «Elige 2 o 3 escenarios para compararlos» va en un texto muy pequeño sobre el botón. La verificación en la aplicación lo confirma.
+
+**Recomendación:** mostrar la instrucción con tamaño legible y contraste suficiente.
+
+**PROBLEMA #14:** El aviso «Escenario guardado» se superpone a los enlaces legales
+
+**Severidad:** 1
+
+**Heurística violada:** Usability: Diseño estético y minimalista
+
+**Problema:** en la Figura 11 del informe de HipoSim, el aviso «Escenario guardado · Ver» cubre los enlaces de Términos y Política de Privacidad mientras está visible. La verificación en la aplicación lo confirma.
+
+**Recomendación:** anclar el aviso por encima de los enlaces de Términos y Privacidad.
+
+**PROBLEMA #15:** Con fuente ampliada, las etiquetas de la barra inferior se parten a mitad de palabra y los botones crecen a tres o cuatro líneas
+
+**Severidad:** 2
+
+**Heurística violada:** Inclusive Design: Considera la situación; Usability: Diseño estético y minimalista
+
+**Problema:** con la fuente del sistema ampliada, las etiquetas de la barra inferior se parten a mitad de palabra («Historia / l», «Inmobili / arias»). Además, el botón principal «Enviar cotización a inmobiliarias» crece a cuatro líneas y «Descargar resumen PDF» a tres. El contenido sigue siendo operable, pero la lectura se vuelve incómoda para quien necesita texto grande, que es justo quien activa esta opción.
+
+![Resultados con la fuente del sistema ampliada: etiquetas de la barra inferior partidas.](assets/Chapter-6/hiposim-fuente-ampliada.png){width=35%}
+
+**Recomendación:** usar etiquetas más cortas en la barra inferior o permitir que el texto se ajuste sin cortar palabras, y probar la aplicación con la fuente al 200 %.
+
+**PROBLEMA #16:** «Descargar resumen PDF» entrega un documento de prueba sin supuestos, cuota ni cronograma y sin avisar que es una demostración
+
+**Severidad:** 3
+
+**Heurística violada:** Usability: Visibilidad del estado del sistema; Coincidencia entre el sistema y el mundo real
+
+**Problema:** al tocar «Descargar resumen PDF», la aplicación abre un documento con una sola línea en inglés, «HipoSim - demo report of simulation», seguida del identificador, en una hoja por lo demás vacía. No incluye los supuestos del cálculo, la cuota ni el cronograma. El código confirma que en esta versión el PDF lo genera un servicio de prueba (`FakeReportService`); el PDF real lo entrega el backend. El botón no avisa que es una demostración, así que el usuario cree que recibió su resumen y no es así. En esta versión la tarea 6 («Descargar el resumen PDF de una simulación») no se puede completar de forma útil.
+
+![Resumen PDF generado en la versión demo.](assets/Chapter-6/hiposim-pdf-demo.png){width=35%}
+
+**Recomendación:** rotular el PDF como demo o deshabilitar el botón con un aviso «Próximamente» mientras se use el servicio de prueba. Verificar además el PDF real contra el backend y adjuntar su captura; si trae los supuestos, este hallazgo se cierra.
+
+**AUDITORÍA DOCUMENTAL DEL INFORME FRENTE AL ENUNCIADO**
+
+Además del producto, se contrastó el informe AV2 de HipoSim con la estructura y las indicaciones del enunciado del Trabajo Final.
+
+| ID | Sección | Hallazgo | Recomendación |
+|---|---|---|---|
+| D-01 | 6.4 Auditoría de Experiencias de Usuario | No existe la sección «Auditoría de Experiencias de Usuario» (realizada y recibida), requerida para AV2. | Agregar la sección 6.4 con el formato del Anexo D. |
+| D-02 | Tabla de contenidos | Omite 6.2, 6.3, 6.4, 7.4 y el Capítulo VIII, que sí aparecen en el cuerpo. | Regenerar la tabla de contenidos desde los encabezados. |
+| D-03 | 5.2 | La tabla de contenidos lista 5.2.4 «Acuerdo de Servicio – SaaS», pero el cuerpo salta a 5.2.4 Native-Mobile y la numeración se corre hasta 5.2.7. El contenido del acuerdo SaaS no figura en el cuerpo. | Corregir la numeración e incluir el acuerdo SaaS o retirarlo del índice. |
+| D-04 | Capítulo VIII (8.3 a 8.6) | Las secciones 8.3 a 8.6 son solo títulos vacíos. | Completar las secciones. |
+| D-05 | 6.3.2 Entrevistas de validación | Compradores: dos fichas en «Pendiente». Inmobiliarias: dos entrevistas. El enunciado pide de 3 a 5 por segmento. Ambas entrevistas reportan cero problemas y el resumen incluye marcado crudo pegado en el PDF. | Completar las entrevistas por segmento y usar tareas con observación (tasa de éxito, tiempo, errores), no solo preguntas de opinión. |
+| D-06 | 6.3.3 Evaluación heurística | Usa una escala de 1 a 5 en lugar de la de 1 a 4 del Anexo D, solo considera las heurísticas de Nielsen (faltan Inclusive Design e Information Architecture), no incluye la cabecera con Auditor y Cliente(s), no lista las tareas no incluidas y repite una misma captura en varios problemas. | Rehacer la sección con la estructura del Anexo D y una captura propia por problema. |
+| D-07 | Student Outcome y registro de versiones | No aparece ninguna entrada etiquetada AV2; las acciones están como AV1 y TB1, y la última versión es del 10/10/2026 aunque el PDF se exportó a mediados de noviembre. | Registrar las acciones y versiones de AV2. |
+| D-08 | Terminología del Anexo E (secciones 5.1.1, 5.2.3, 5.2.6 y 8.1.1) | Se usa «requerimiento» como columna de requisitos (5.2.3 y 5.2.6) y «requerimientos» en 5.1.1; corresponde «requisito». En 8.1.1 aparece «aplicativo móvil»; corresponde «aplicación móvil». | Reemplazar por los términos del Anexo E. |
+| D-09 | Tipografía (secciones 4.1.1 y 5.2.2) | La sección 4.1.1 define Poppins y Roboto; la 5.2.2 indica Outfit y Roboto Flex. | Unificar la tipografía declarada. |
+| D-10 | 5.2.3 Evidencia web | No incluye capturas del portal y reconoce que las de US22 a US25 están pendientes; no se acredita una URL pública. | Agregar las capturas pendientes y acreditar una URL pública. |
+
+**FORTALEZAS IDENTIFICADAS**
+
+- El error de rango del periodo de gracia (1 a 12 meses) aparece junto al campo.
+- El formulario de simulación muestra el rango válido bajo cada campo y explica por qué el bono no se aplica sin tratarlo como error.
+- El diálogo de guardado explica el beneficio: «No tendrás que volver a ingresar los datos».
+- El cronograma marca las cuotas de gracia.
+- La comparación resalta correctamente la cifra más baja, y las diferencias mostradas coinciden con las cuotas y los totales.
+- El envío a inmobiliarias requiere sesión y consentimiento expreso, que viene desmarcado y avisa si falta; el registro de eventos es anónimo y está informado en el pie legal.
+- Ya se corrigieron el redondeo de importes y el resaltado de valores mínimos empatados.
+
+```{=typst}
+#figure(
+  grid(
+    columns: 2,
+    gutter: 12pt,
+    image("assets/Chapter-6/hiposim-formulario.png", width: 65%),
+    image("assets/Chapter-6/hiposim-cronograma.png", width: 65%),
+  ),
+  caption: [Formulario de simulación con el rango válido bajo cada campo (izquierda) y cronograma de pagos de la aplicación, 240 cuotas por método francés (derecha).]
+)
+```
+
+**RECOMENDACIONES PRIORIZADAS**
+
+| Prioridad | Acción recomendada | Hallazgos relacionados |
+|---|---|---|
+| Inmediata (antes del lanzamiento) | Rotular el valor como «TEA referencial» en la Landing y en la aplicación, y ajustar el título y la nota al pie. | #1 |
+| Alta | Unificar qué incluye la cuota en cada canal; conectar el formulario de contacto o deshabilitar el envío; destacar cuota y total a pagar y mover VAN y TIR a indicadores avanzados; documentar auditorías de accesibilidad y corregir el contraste de los colores de estado; rotular lo simulado en el portal y precisar el modo de datos de las entrevistas; rotular el PDF como demo o deshabilitar el botón. | #2, #3, #4, #5, #6, #16 |
+| Alta | Corregir las observaciones documentales del informe AV2 de HipoSim. | D-01 a D-10 |
+| Media | Agregar «Solicita tu acceso» y documentar la recuperación; actualizar los mock-ups; unificar el formato de importes y evitar saltos de línea; alinear «Historial» con «Mis escenarios»; usar «Compartir mi simulación»; mostrar legible la ayuda del botón deshabilitado; ajustar la barra inferior con fuente ampliada. | #7, #8, #9, #10, #11, #12, #13, #15 |
+| Baja | Anclar el aviso «Escenario guardado» por encima de los enlaces legales. | #14 |
 
 ### 6.4.2. Auditoría recibida.
 

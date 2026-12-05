@@ -88,4 +88,30 @@ La colaboración realizada durante el AV2 se evidencia mediante los commits y lo
 
 Las evidencias presentadas permiten visualizar la actividad registrada en el repositorio durante la elaboración del **Avance 2 (AV2)** y su relación con las modificaciones realizadas en el Project Report.
 
+**Trabajo Final (TB2)**
+
+Durante el **Trabajo Final (TB2)** se consolidó la versión final del Project Report, integrando la subsanación de observaciones de auditoría, la ejecución y análisis experimental To-Be, las entrevistas de validación To-Be, las evidencias técnicas de implementación y DevOps, el resumen con GEES Framework y el cierre del informe.
+
+- **Castillo Yataco, Mauricio Sebastian:** Desarrolló la sección de Student Outcome, la Matriz Ética, las evaluaciones heurísticas en formato Anexo D (`6.3.3`), la documentación de la auditoría con IoTech, el diseño de entrevistas To-Be (`8.3.4.1`), los To-Be Sprint Backlogs (`8.3.3.1`), el resumen con GEES Framework (`8.6.2`) y la reescritura de las conclusiones finales.
+
+- **Jonseck Choque, Oliver:** Ejecutó las pruebas de sistema (`ST-01` a `ST-18`), completó el cálculo de muestra (`8.2.5`), actualizó los resúmenes del Sprint 2, el registro de versiones, las métricas de entrevistas, las capturas de Collaboration Insights (`8.3.3.6`), la producción de los videos y el empaquetado final del entregable.
+
+- **Cotrina Siclla, Sofia Alessandra:** Se encargó de realizar y documentar las entrevistas de validación To-Be, las evidencias de pipelines DevOps y análisis estático, la actualización de pruebas y prototipos (`6.1` y `4.5`), las evidencias de implementación To-Be (`8.3.3.2`–`8.3.3.5`), el análisis de resultados y aprendizaje continuo (`8.4` y `8.5`), la subsanación antes/después de la auditoría (`6.4.2.4`) y la bibliografía.
+
+- **Machacca Soto, Aldo Jeanfranco:** Se encargó del desarrollo en la web, frontend y backend para implementar las *User Stories* del flujo To-Be.
+
+- **Acosta Elera, Abraam Bernabe:** Se encargó del desarrollo e implementación de las funcionalidades en la aplicación móvil (*mobile*).
+
+La colaboración realizada durante el TB2 se evidencia mediante los commits y los analíticos de colaboración registrados en el repositorio de GitHub del Project Report.
+
+**GitHub Collaboration Insights**
+
+[POR COMPLETAR: Captura de pantalla de Team Collaboration Insights - TB2]
+
+**GitHub Commits**
+
+[POR COMPLETAR: Captura de pantalla de GitHub Commits - TB2]
+
+Las evidencias presentadas permiten visualizar la actividad registrada en el repositorio durante la elaboración del **Trabajo Final (TB2)** y su relación con las modificaciones realizadas en el Project Report.
+
 La información presentada mantiene coherencia con el **Registro de Versiones del Informe**, permitiendo identificar la evolución del documento y las contribuciones realizadas por los integrantes durante esta entrega.
