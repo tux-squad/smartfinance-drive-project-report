@@ -37,7 +37,7 @@ En esta sección se documenta el video demostrativo de validación de **SmartFin
 En esta sección se presenta el video **About-the-Team** del equipo **tux-squad**, en el que los integrantes exponen su organización bajo el marco de trabajo Scrum, la distribución de roles técnicos en frontend, backend, diseño UX/UI, aseguramiento de calidad y prácticas DevOps, y las principales lecciones aprendidas durante el desarrollo de **SmartFinance Drive**.
 
 * **Integrantes participantes (`tux-squad`):**
-  * **Acosta Elera, Abraam Bernabe** (`@AbraamAcostae`) — Desarrollo Mobile.
+  * **Acosta Elera, Abraam Bernabe** (`@AbraamAcostae`) — Desarrollo Mobile (participación registrada en AV1 y TB1; sin actividad en AV2 ni TB2).
   * **Castillo Yataco, Mauricio Sebastian** (`@M4uricioCastillo`) — Calidad, Verificación, Auditoría UX, Ética y Diseño Experimental.
   * **Cotrina Siclla, Sofia Alessandra** (`@IamAndreek`) — Documentación, UX/UI, DevOps, Entrevistas To-Be y Experimentación.
   * **Jonseck Choque, Oliver** (`@Olizzy-upc`) — Pruebas de Sistema, Diseño Experimental, Métricas y Producción Audiovisual.

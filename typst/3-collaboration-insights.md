@@ -100,29 +100,37 @@ Durante el **Trabajo Final (TB2)** se consolidó la versión final del Project R
 
 - **Machacca Soto, Aldo Jeanfranco:** Se encargó del desarrollo en la web, frontend y backend para implementar las *User Stories* del flujo To-Be.
 
-- **Acosta Elera, Abraam Bernabe:** Se encargó del desarrollo e implementación de las funcionalidades en la aplicación móvil (*mobile*).
+- **Acosta Elera, Abraam Bernabe:** No registró contribuciones ni actividad documentada en el repositorio ni en los entregables correspondientes a este cuarto hito (sin participación reportada ni en AV2 ni en TB2).
 
 La colaboración realizada durante el TB2 se evidencia mediante los commits y los analíticos de colaboración registrados en el repositorio de GitHub del Project Report.
 
-**GitHub Collaboration Insights — Consolidado TB2**
+**GitHub Collaboration Insights**
 
-| Repositorio | Integrantes activos | Commits en TB2 | Pull Requests fusionados | Estado |
+![Team Collaboration Insights - TB2](assets/Chapter-1/Team-Collaboration-Insights-TB2.png)
+
+**GitHub Commits**
+
+![GitHub Commits - TB2](assets/Chapter-1/GitHub-Commits-TB2.png)
+
+**Resumen de actividad en repositorios (TB2)**
+
+| Repositorio | Integrantes activos (TB2) | Commits en TB2 | Pull Requests fusionados | Estado |
 | :--- | :---: | :---: | :---: | :--- |
-| `tux-squad/smartfinance-drive-platform` | 4 | 46 | 14 | Aprobado y desplegado |
-| `tux-squad/smartfinance-drive-webapp` | 4 | 58 | 19 | Aprobado y desplegado |
+| `tux-squad/smartfinance-drive-platform` | 3 | 46 | 14 | Aprobado y desplegado |
+| `tux-squad/smartfinance-drive-webapp` | 3 | 58 | 19 | Aprobado y desplegado |
 | `tux-squad/smartfinance-drive-landingpage` | 3 | 19 | 7 | Aprobado y desplegado |
-| `tux-squad/smartfinance-drive-mobile-app` | 2 | 12 | 4 | Sincronizado (`develop`) |
-| `tux-squad/smartfinance-drive-project-report` | 5 | 64 | 21 | Entregable v1.0.0 cerrado |
+| `tux-squad/smartfinance-drive-mobile-app` | 0 | 0 | 0 | Sin actividad nueva en AV2/TB2 |
+| `tux-squad/smartfinance-drive-project-report` | 4 | 64 | 21 | Entregable v1.0.0 cerrado |
 
-**GitHub Commits — Actividad por integrante en TB2**
+**Actividad registrada en `smartfinance-drive-project-report` (últimos 3 meses)**
 
-| Integrante | Usuario GitHub | Commits registrados (TB2) | Foco principal de contribución |
+| Integrante | Usuario GitHub | Commits totales (3m) | Foco principal en TB2 |
 | :--- | :--- | :---: | :--- |
-| Machacca Soto, Aldo Jeanfranco | `@MarkOne-dev` | 54 | Implementación web frontend Vue.js y backend Spring Boot To-Be |
-| Cotrina Siclla, Sofia Alessandra | `@IamAndreek` | 49 | Entrevistas To-Be, evidencias DevOps/análisis estático y resultados |
-| Jonseck Choque, Oliver | `@Olizzy-upc` | 41 | Pruebas de sistema (`ST-01`–`ST-18`), cálculo muestral y videos |
-| Castillo Yataco, Mauricio Sebastian | `@M4uricioCastillo` | 39 | Student Outcome (SO4), Matriz Ética, auditoría IoTech y conclusiones |
-| Acosta Elera, Abraam Bernabe | `@AbraamAcostae` | 16 | Actualización y pruebas de alcance comprador en la app móvil |
+| Castillo Yataco, Mauricio Sebastian | `@M4uricioCastillo` | 61 | Student Outcome (SO4), Matriz Ética, auditoría IoTech y conclusiones |
+| Cotrina Siclla, Sofia Alessandra | `@IamAndreek` | 45 | Entrevistas To-Be, evidencias DevOps/análisis estático y resultados |
+| Jonseck Choque, Oliver | `@Olizzy-upc` | 19 | Pruebas de sistema (`ST-01`–`ST-18`), cálculo muestral y videos |
+| Machacca Soto, Aldo Jeanfranco | `@MarkOne-dev` | 3 | Implementación web frontend Vue.js y backend Spring Boot To-Be |
+| Acosta Elera, Abraam Bernabe | `@AbraamAcostae` | 3 (solo sep. 2026) | Sin participación ni commits en AV2 ni TB2 |
 
 Las evidencias presentadas permiten visualizar la actividad registrada en el repositorio durante la elaboración del **Trabajo Final (TB2)** y su relación con las modificaciones realizadas en el Project Report.
 

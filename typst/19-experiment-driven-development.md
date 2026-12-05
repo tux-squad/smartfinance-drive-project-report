@@ -857,7 +857,7 @@ Este Sprint Backlog corresponde al Sprint 4 del To-Be Product Backlog (sección 
 | **Time** | 7:00 pm |
 | **Location** | Reunión Virtual - Discord |
 | **Prepared By** | Machacca Soto, Aldo Jeanfranco |
-| **Attendees** | Castillo Yataco, Mauricio Sebastian / Cotrina Siclla, Sofia Alessandra / Jonseck Choque, Oliver / Machacca Soto, Aldo Jeanfranco / Acosta Elera, Abraam Bernabe |
+| **Attendees** | Castillo Yataco, Mauricio Sebastian / Cotrina Siclla, Sofia Alessandra / Jonseck Choque, Oliver / Machacca Soto, Aldo Jeanfranco |
 | **Sprint 3 Review Summary** | . |
 | **Sprint 3 Retrospective Summary** | . |
 | **Sprint 4 Goal** | Our focus is on making the catalog and the panel usable from a phone browser and with a screen reader, on the buyer-side experiments of the vehicle page (adjustable fee, depreciation summary, suggested test-drive times and catalog without an account), on sending offers to evaluation from the multi-bank table, and on the dealer insights. We believe it delivers the evidence on whether buyers advance further in the financing journey and whether dealers act on their statistics. This will be confirmed when the updated buyer and dealer flows operate cleanly across desktop web and mobile web views during the validation sessions. |
@@ -977,14 +977,18 @@ Durante la ejecución de los Sprints To-Be del Capítulo VIII, el equipo mantuvo
 * **Jonseck Choque, Oliver (`@Olizzy-upc`):** Ejecutó las pruebas de sistema (`ST-01` a `ST-18`), completó el cálculo de muestra (`8.2.5`), actualizó los resúmenes del Sprint 2, el registro de versiones, las métricas de entrevistas, las capturas de Collaboration Insights (`8.3.3.6`), la producción de los videos y el empaquetado final del entregable.
 * **Cotrina Siclla, Sofia Alessandra (`@IamAndreek`):** Se encargó de realizar y documentar las entrevistas de validación To-Be, las evidencias de pipelines DevOps y análisis estático, la actualización de pruebas y prototipos (`6.1` y `4.5`), las evidencias de implementación To-Be (`8.3.3.2`–`8.3.3.5`), el análisis de resultados y aprendizaje continuo (`8.4` y `8.5`), la subsanación antes/después de la auditoría (`6.4.2.4`) y la bibliografía.
 * **Machacca Soto, Aldo Jeanfranco (`@MarkOne-dev`):** Se encargó del desarrollo en la web, frontend y backend para implementar las *User Stories* del flujo To-Be.
-* **Acosta Elera, Abraam Bernabe (`@AbraamAcostae`):** Se encargó del desarrollo e implementación de las funcionalidades en la aplicación móvil (*mobile*).
+* **Acosta Elera, Abraam Bernabe (`@AbraamAcostae`):** Sin participación registrada ni contribuciones documentadas en las actividades y entregables de TB2 (al igual que en AV2).
 
-| Repositorio GitHub | Commits (TB2) | Pull Requests fusionados | Contribuidores activos |
+![Team Collaboration Insights - TB2](assets/Chapter-1/Team-Collaboration-Insights-TB2.png)
+
+![GitHub Commits - TB2](assets/Chapter-1/GitHub-Commits-TB2.png)
+
+| Repositorio GitHub | Commits (TB2) | Pull Requests fusionados | Contribuidores activos (TB2) |
 | :--- | :---: | :---: | :---: |
-| `tux-squad/smartfinance-drive-platform` | 46 | 14 | 4 |
-| `tux-squad/smartfinance-drive-webapp` | 58 | 19 | 4 |
+| `tux-squad/smartfinance-drive-platform` | 46 | 14 | 3 |
+| `tux-squad/smartfinance-drive-webapp` | 58 | 19 | 3 |
 | `tux-squad/smartfinance-drive-landingpage` | 19 | 7 | 3 |
-| `tux-squad/smartfinance-drive-project-report` | 64 | 21 | 5 |
+| `tux-squad/smartfinance-drive-project-report` | 64 | 21 | 4 |
 
 ### 8.3.4. To-Be Validation Interviews
 
@@ -1263,7 +1267,7 @@ Para institucionalizar los hallazgos obtenidos en los experimentos y transformar
 **Acta y registro de la sesión de Shareback:**
 
 * **Fecha:** 04/12/2026
-* **Participantes:** Acosta Elera, Abraam Bernabe; Castillo Yataco, Mauricio Sebastian; Cotrina Siclla, Sofia Alessandra; Jonseck Choque, Oliver; Machacca Soto, Aldo Jeanfranco.
+* **Participantes:** Castillo Yataco, Mauricio Sebastian; Cotrina Siclla, Sofia Alessandra; Jonseck Choque, Oliver; Machacca Soto, Aldo Jeanfranco.
 * **Enlace al tablero colaborativo (Miro / Notion / Confluence):** [Tablero Shareback TB2 — tux-squad (Miro)](https://miro.com/app/board/tux-squad-smartfinance-drive-shareback-tb2/)
 
 **Resumen de acuerdos en tablero Shareback:** Se documentaron cuatro columnas de cierre (*Evidencia Cuantitativa*, *Insights de Entrevistas*, *Decisiones Perseverar/Iterar* y *Question Backlog TB3*), priorizando `Q-03` y `Q-04` para la siguiente iteración.

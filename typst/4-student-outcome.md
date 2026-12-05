@@ -27,7 +27,7 @@ El logro del curso contribuye a alcanzar el **ABET - EAC - Student Outcome 4**: 
     • *AV1:* Desarrollé los flujos de la aplicación móvil y trabajé en la funcionalidad de pre-evaluación crediticia, considerando la importancia de informar al usuario sobre el tratamiento de sus datos y el propósito de la información solicitada. \
     • *TB1:* Continué con el desarrollo de la aplicación móvil, trabajando en los flujos y funcionalidades previstos para esta versión del producto. \
     • *AV2:* Sin participación registrada en las actividades y entregables correspondientes a este hito. \
-    • *TB2:* Desarrollé e implementé funcionalidades en la aplicación móvil (_mobile_) alineadas con la protección de los datos ingresados por los compradores.
+    • *TB2:* Sin participación registrada en las actividades y entregables correspondientes a este hito (sin participación en AV2 ni en TB2).
 
     #v(0.6em)
     *Cotrina Siclla, Sofia Alessandra* \
@@ -78,7 +78,7 @@ El logro del curso contribuye a alcanzar el **ABET - EAC - Student Outcome 4**: 
     • *AV1:* Analicé el impacto social de la aplicación móvil al desarrollar funcionalidades relacionadas con la búsqueda de vehículos y la pre-evaluación crediticia, buscando facilitar el acceso de los usuarios a información que les permita evaluar sus alternativas antes de tomar una decisión de compra. \
     • *TB1:* Continué con el desarrollo de la aplicación móvil, contribuyendo a ampliar el acceso a las funcionalidades de SmartFinance Drive desde dispositivos móviles. \
     • *AV2:* Sin participación registrada en las actividades y entregables correspondientes a este hito. \
-    • *TB2:* Desarrollé e implementé funcionalidades en la aplicación móvil (_mobile_) orientadas a ampliar el acceso del consumidor interesado en un auto a la exploración y financiamiento (*contexto económico y social*). En el *contexto ambiental*, frente a las llamadas repetitivas sobre redes celulares, identifiqué su impacto en el consumo de batería y tráfico de datos móviles, por lo que prioricé caché local y optimización de peticiones HTTP en Android/Kotlin/OkHttp (`smartfinance-drive-mobile-app`). En el *contexto global*, considerando la heterogeneidad tecnológica de los compradores, aseguré compatibilidad con dispositivos Android de gama media y baja y adherencia a estándares móviles globales (`Material 3`).
+    • *TB2:* Sin participación registrada en las actividades y entregables correspondientes a este hito (sin participación en AV2 ni en TB2).
 
     #v(0.6em)
     *Cotrina Siclla, Sofia Alessandra* \
