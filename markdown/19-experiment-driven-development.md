@@ -87,6 +87,7 @@ No obstante, la plataforma aún no ha medido el comportamiento real de sus usuar
 | ¿Aumentará la cantidad de clientes que guardan una simulación si ven su **capacidad máxima de endeudamiento (pre-evaluación)** antes de simular? | 7 | 8 | 9 | 8 | **32** |
 | ¿Aumentarán los envíos a evaluación de la entidad financiera si el cliente puede **comparar cotizaciones multi-banco** y enviar la oferta elegida desde el mismo cuadro? | 7 | 7 | 9 | 8 | **31** |
 | ¿Iniciarán más compradores una **simulación desde la ficha** si pueden ajustar el plazo y la cuota inicial y el simulador se abre con esos valores, en web y móvil? | 7 | 7 | 9 | 8 | **31** |
+| ¿Iniciarán más compradores una **simulación desde la ficha** si pueden ajustar el plazo y la cuota inicial y el simulador se abre con esos valores, en web y móvil? | 7 | 7 | 9 | 8 | **31** |
 | ¿Están las concesionarias dispuestas a **pagar una membresía mensual** y a iniciar un piloto con la propuesta actual? | 5 | 9 | 9 | 7 | **30** |
 | ¿Podrán las concesionarias **gestionar autónomamente sus vehículos publicados** (publicar, consultar, editar y eliminar) desde el panel web? | 7 | 6 | 8 | 8 | **29** |
 | ¿Agendarán más compradores, y más rápido, una **prueba de manejo** si la ficha ofrece horarios sugeridos de un clic y un recordatorio? | 6 | 7 | 8 | 8 | **29** |
@@ -101,6 +102,7 @@ No obstante, la plataforma aún no ha medido el comportamiento real de sus usuar
 | --- | --- |
 | 8 | ¿Aumentará la cantidad de clientes que guardan una simulación si ven su capacidad máxima de endeudamiento (pre-evaluación) antes de simular? |
 | 5 | ¿Aumentarán los envíos a evaluación de la entidad financiera si el cliente puede comparar cotizaciones multi-banco y enviar la oferta elegida desde el mismo cuadro? |
+| 5 | ¿Iniciarán más compradores una simulación desde la ficha si pueden ajustar el plazo y la cuota inicial y el simulador se abre con esos valores, en web y móvil? |
 | 5 | ¿Iniciarán más compradores una simulación desde la ficha si pueden ajustar el plazo y la cuota inicial y el simulador se abre con esos valores, en web y móvil? |
 | 5 | ¿Están las concesionarias dispuestas a pagar una membresía mensual y a iniciar un piloto con la propuesta actual? |
 | 3 | ¿Actuarán las concesionarias sobre las estadísticas por vehículo y los datos de contacto de los clientes que simularon, ajustando precios y contactándolos? |
@@ -346,6 +348,7 @@ Dado que SmartFinance Drive se usa principalmente desde el celular, la calidad t
 ### 8.2.8. Web and Mobile Tracking Plan.
 
 Para SmartFinance Drive, el objetivo del plan de seguimiento es medir el comportamiento real de compradores y concesionarias en la aplicación web (Vue.js), la Landing Page y la aplicación móvil, de modo que las diez hipótesis de 8.2.1 se evalúen con datos y no con suposiciones. Hoy solo existen estadísticas por vehículo para la concesionaria; no se mide el recorrido del cliente entre búsqueda, detalle, pre-evaluación, simulación y envío a evaluación (ver 8.1.1). Este plan cubre ese vacío.
+Para SmartFinance Drive, el objetivo del plan de seguimiento es medir el comportamiento real de compradores y concesionarias en la aplicación web (Vue.js), la Landing Page y la aplicación móvil, de modo que las diez hipótesis de 8.2.1 se evalúen con datos y no con suposiciones. Hoy solo existen estadísticas por vehículo para la concesionaria; no se mide el recorrido del cliente entre búsqueda, detalle, pre-evaluación, simulación y envío a evaluación (ver 8.1.1). Este plan cubre ese vacío.
 
 El plan se ejecuta en dos etapas, igual que las condiciones de 8.2.4:
 
@@ -358,6 +361,7 @@ El plan se ejecuta en dos etapas, igual que las condiciones de 8.2.4:
 - **Doble fuente.** Los eventos de producto se guardan en la base de datos propia (fuente oficial, tabla `experiment_events`) y los eventos de navegación web se espejan en Google Analytics 4. Si ambas fuentes difieren, prevalece la base de datos.
 - **Sin datos sensibles en analítica.** Los ingresos, deudas, DNI, RUC y correos **nunca** se envían como parámetros de eventos ni a GA4. Solo se envían categorías derivadas (por ejemplo, `risk_tier` y rango de DTI). El texto libre que escriba un usuario tampoco se registra, porque puede contener datos personales. Esto respeta la Ley N.° 29733 de Protección de Datos Personales y la responsabilidad ética declarada en el Student Outcome 4.
 - **Identificadores seudonimizados.** `user_hash` es un hash con sal del `userId`; los eventos de visitantes anónimos usan `anonymous_id` (cookie de primera parte) y solo se activan tras aceptar el aviso de cookies.
+- **Variante explícita.** Cada evento de los experimentos con versión de control (1, 2, 6, 7, 8, 9 y 10) lleva `variant` (`control` o `treatment`), asignada por el moderador o por paridad del código de participante, con orden alternado.
 - **Variante explícita.** Cada evento de los experimentos con versión de control (1, 2, 6, 7, 8, 9 y 10) lleva `variant` (`control` o `treatment`), asignada por el moderador o por paridad del código de participante, con orden alternado.
 
 **Herramientas**
@@ -378,6 +382,7 @@ El plan se ejecuta en dos etapas, igual que las condiciones de 8.2.4:
 | `event_name` | Nombre en `snake_case` (catálogo siguiente). |
 | `occurred_at` | Marca de tiempo UTC. |
 | `platform` | `web`, `landing` o `mobile`. |
+| `platform` | `web`, `landing` o `mobile`. |
 | `user_hash` / `anonymous_id` | Identificador seudonimizado. |
 | `role` | `buyer`, `dealer`, `financial_entity` o `visitor`. |
 | `session_id` | Identificador de sesión o de recorrido. |
@@ -393,7 +398,11 @@ El plan se ejecuta en dos etapas, igual que las condiciones de 8.2.4:
 | `journey_started` | web | El comprador abre el simulador o la pre-evaluación desde una ficha de vehículo. | `vehicle_id`, `entry_point` | 1 (S) línea de inicio |
 | `preeval_started` | web | El comprador abre el formulario de pre-evaluación. | `vehicle_id`, `prefilled` (bool) | 1 (P) denominador, 10 (P) |
 | `preeval_completed` | web | La pre-evaluación devuelve score y capacidad máxima. | `risk_tier`, `dti_bucket` (≤30 / 30–45 / >45), `elapsed_seconds` | 1 (P), 10 (P), 10 (S) |
+| `preeval_started` | web | El comprador abre el formulario de pre-evaluación. | `vehicle_id`, `prefilled` (bool) | 1 (P) denominador, 10 (P) |
+| `preeval_completed` | web | La pre-evaluación devuelve score y capacidad máxima. | `risk_tier`, `dti_bucket` (≤30 / 30–45 / >45), `elapsed_seconds` | 1 (P), 10 (P), 10 (S) |
 | `preeval_abandoned` | web | El comprador sale del formulario sin completarlo. | `last_field_touched` (solo nombre del campo) | 1 (P) diagnóstico |
+| `simulation_started` | web, mobile | El comprador inicia una simulación. | `vehicle_id`, `prefilled_max_installment` (bool) | 1 (S), 6 (P), 9 (P) |
+| `simulation_saved` | web, mobile | El comprador guarda una simulación. | `simulation_id`, `term_months`, `elapsed_seconds` desde `journey_started` | 1 (P) numerador, 1 (S), 2 (P) denominador |
 | `simulation_started` | web, mobile | El comprador inicia una simulación. | `vehicle_id`, `prefilled_max_installment` (bool) | 1 (S), 6 (P), 9 (P) |
 | `simulation_saved` | web, mobile | El comprador guarda una simulación. | `simulation_id`, `term_months`, `elapsed_seconds` desde `journey_started` | 1 (P) numerador, 1 (S), 2 (P) denominador |
 
@@ -403,6 +412,7 @@ El plan se ejecuta en dos etapas, igual que las condiciones de 8.2.4:
 |---|---|---|---|---|
 | `comparison_viewed` | web | Se muestra el cuadro de cotizaciones multi-banco. | `bank_count`, `simulation_id` | 2 (S) |
 | `simulation_submitted` | web | La simulación se envía a evaluación de una entidad financiera. | `simulation_id`, `financial_entity_id`, `origin` (`comparison_table` o `simulation_detail`), `elapsed_seconds` | 2 (P) numerador, 2 (S) |
+| `evaluation_result_viewed` | web, mobile | El comprador ve el resultado oficial. | `status` (`approved` o `rejected`) | Seguimiento |
 | `evaluation_result_viewed` | web, mobile | El comprador ve el resultado oficial. | `status` (`approved` o `rejected`) | Seguimiento |
 
 **Experimento 3: Disposición de pago de la membresía**
@@ -483,6 +493,9 @@ Los eventos `preeval_started` y `preeval_completed` del Experimento 1 alimentan 
 | `app_opened` | mobile | Se abre la aplicación. | `app_version`, `is_returning` |
 
 Los eventos `catalog_searched` y `vehicle_detail_viewed`, antes exclusivos del móvil, pasan a registrarse en ambas plataformas porque alimentan la métrica 6.
+| `app_opened` | mobile | Se abre la aplicación. | `app_version`, `is_returning` |
+
+Los eventos `catalog_searched` y `vehicle_detail_viewed`, antes exclusivos del móvil, pasan a registrarse en ambas plataformas porque alimentan la métrica 6.
 
 **Fórmulas de cálculo desde los eventos**
 
@@ -519,6 +532,7 @@ Los eventos `catalog_searched` y `vehicle_detail_viewed`, antes exclusivos del m
 **Etapa 2: Seguimiento continuo**
 
 - **Métricas casi en tiempo real:** consultas sobre `experiment_events` (vista `v_experiment_funnel`) y reportes de GA4.
+- **Segmentación:** por rol (comprador, concesionaria de nuevos, concesionaria de usados), por plataforma (web o móvil) y por variante.
 - **Segmentación:** por rol (comprador, concesionaria de nuevos, concesionaria de usados), por plataforma (web o móvil) y por variante.
 - **Retención:** el comprador que vuelve a la app móvil en 7 días (`app_opened` con `is_returning = true`) y la concesionaria que mantiene acciones semanales durante las 3 semanas del piloto.
 - **Informes:** un reporte semanal del equipo con las métricas primarias y secundarias, contrastadas con la escala de 8.2.5, y las decisiones (escalar, iterar o descartar) alimentan la toma de decisiones del equipo y la evolución del backlog de experimentos.
