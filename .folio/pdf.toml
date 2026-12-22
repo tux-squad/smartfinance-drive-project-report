@@ -1,0 +1,39 @@
+files = [
+    "typst/chapters/01-cover.typ",
+    "typst/chapters/02-report-version-log.typ",
+    "typst/chapters/03-collaboration-insights.typ",
+    "typst/chapters/04-student-outcome.typ",
+    "typst/chapters/05-content.typ",
+    "typst/chapters/07-startup-profile.typ",
+    "typst/chapters/08-solution-profile.typ",
+    "typst/chapters/09-target-segments.typ",
+    "typst/chapters/10-competitors.typ",
+    "typst/chapters/11-interviews.typ",
+    "typst/chapters/12-needfinding.typ",
+    "typst/chapters/13-ubiquitous-language.typ",
+    "typst/chapters/14-requirements-specification.typ",
+    "typst/chapters/15-product-design.typ",
+    "typst/chapters/16-product-implementation.typ",
+    "typst/chapters/17-product-verification-validation.typ",
+    "typst/chapters/18-devops-practices.typ",
+    "typst/chapters/19-experiment-driven-development.typ",
+    "typst/chapters/20-ethical-impact-matrix.typ",
+    "typst/chapters/98-conclusions.typ",
+    "typst/chapters/99-bibliography.typ",
+]
+paper = "a4"
+orientation = "portrait"
+margin = "normal"
+page_break_between_files = true
+show_page_numbers = true
+include_toc = false
+font_family = "Liberation Sans"
+font_size_tenths = 100
+style_template = "typst/templates/style.typ"
+leading_hundredths = 70
+justify = true
+accent_color = "#1E3A8A"
+text_color = "#1E293B"
+heading_style = "numbered"
+callout_style = "left_bar"
+show_header = true

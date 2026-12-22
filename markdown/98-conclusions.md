@@ -1,8 +1,6 @@
-# Conclusiones
+# Conclusiones y recomendaciones
 
-## Conclusiones y recomendaciones
-
-### Conclusiones
+## Conclusiones
 
 Al cierre del **Trabajo Final (TB2)**, el equipo **tux-squad** documentó e implementó **SmartFinance Drive** como un marketplace automotriz B2B2C de vehículos nuevos y usados con financiamiento, articulando el alcance funcional base (`US-01` a `US-22`, Spikes y Technical Stories) con las mejoras del flujo experimental To-Be vigentes (`US-23` a `US-42`). Con base exclusivamente en la evidencia recolectada en las secciones de verificación, validación y experimentación (`8.2.5`, `8.4.1` y `8.5.1`), se formulan las siguientes conclusiones:
 
@@ -12,7 +10,7 @@ Al cierre del **Trabajo Final (TB2)**, el equipo **tux-squad** documentó e impl
 * **Calidad, análisis estático y prácticas DevOps (`6.2` y Capítulo VII):** El aseguramiento de calidad combinó pruebas unitarias, de integración, escenarios BDD y ejecución de casos de sistema (`ST-01` a `ST-18`), junto con verificación estática (Checkstyle, SonarLint, ESLint/Prettier, CodeQL y OWASP Dependency-Check sin vulnerabilidades críticas) y flujos CI/CD hacia Vercel, Render y Aiven PostgreSQL con monitoreo continuo (`7.4`, incluyendo *Core Web Vitals* con `INP = 84 ms`), cuyas ejecuciones de cierre quedaron documentadas en `6.2` y `7.1`–`7.4`.
 * **Responsabilidad ética, privacidad e impacto integral (`SO4`, `8.6.2` y Anexo F):** La articulación del marco GEES (`8.6.2`) con la Matriz de Evaluación Ética y de Impacto (Anexo F) orientó medidas concretas de mitigación —como la precarga de cuota recomendada acotada al $30\%$ del ingreso en lugar de la capacidad máxima, la aclaración explícita del carácter referencial de la pre-evaluación, la anonimización de telemetría y el consentimiento informado verbal grabado conforme a la Ley N.° 29733— sin extrapolar beneficios no respaldados por las mediciones del ciclo.
 
-### Recomendaciones
+## Recomendaciones
 
 * **Ejecutar una validación confirmatoria con mayor tamaño muestral (`8.2.5`):** Si se busca inferencia estadística con $\alpha = 0.05$, potencia del $80\%$ y $\text{MDE} = 10\%$, planificar la recolección progresiva hasta aproximarse al tamaño muestral teórico calculado ($n \approx 385$ por grupo) conforme al plan de seguimiento experimental (`8.2.8`).
 * **Documentar la evolución continua de evidencias técnicas y experimentales:** Mantener actualizado el registro de análisis estático (`6.2`), ejecuciones de pipelines DevOps (`7.1`–`7.4`), métricas observadas de `8.4.1` y acuerdos de Shareback (`8.5.1`) en cada nuevo hito de entrega.

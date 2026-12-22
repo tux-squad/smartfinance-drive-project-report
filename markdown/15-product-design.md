@@ -13,11 +13,9 @@ El isotipo y logotipo reflejan la conexión digital entre la oferta y la demanda
 - **Isotipo:** Silueta de un vehículo fusionada con nodos de red, representando la inmediatez de la conexión B2B y B2C.
 - **Logotipo (Wordmark):** Texto "SmartFinance" seguido de "*Drive*" en itálica, enfatizando el dinamismo.
 
-<p align="center">
-  <img src="../assets/Chapter-4/logo.png" alt="Logotipo SmartFinance Drive" height="70" />
+  ![Logotipo SmartFinance Drive](../assets/images/Chapter-4/logo.png)
   &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="../assets/Chapter-4/Logo-letras.png" alt="Logotipo con letras" height="70" />
-</p>
+  ![Logotipo con letras](../assets/images/Chapter-4/Logo-letras.png)
 
 **B. Tipografía (Typography)**
 
@@ -27,9 +25,7 @@ Se utiliza la familia tipográfica **Inter** de Google Fonts en pesos de 400, 50
 - **Headings (H2, H3):** `Inter SemiBold (600)` para títulos de secciones modulares.
 - **Cuerpo (Body) y Metadatos:** `Inter Regular (400)` para descripciones largas y `Medium (500)` para etiquetas de UI y botones.
 
-<p align="center">
-  <img src="../assets/Chapter-4/Letras.jpeg" alt="Jerarquía Tipográfica" width="60%" />
-</p>
+  ![Jerarquía Tipográfica](../assets/images/Chapter-4/Letras.jpeg)
 
 **C. Paleta de Colores (Color Palette)**
 
@@ -40,9 +36,7 @@ La paleta se divide en colores de confianza y colores de acción, aplicados a tr
 - **Orange / Warm (`#F4A261`):** Color de contraste para conversiones principales. Se aplica en botones de llamada a la acción primarios (clase `btn--warm` y `badge--orange`).
 - **Off-White (`#F8F9FA`):** Fondo base neutral que reduce la fatiga visual (usado en la variable `--bg-light` o similar).
 
-<p align="center">
-  <img src="../assets/Chapter-4/colores-smartdrive.png" alt="Paleta de Colores" width="60%" />
-</p>
+  ![Paleta de Colores](../assets/images/Chapter-4/colores-smartdrive.png)
 
 **D. Micro-interacciones y Animaciones**
 
@@ -158,15 +152,15 @@ En esta sección se traducen la arquitectura de la información y las decisiones
 
 ### 4.3.1. Landing Page Wireframe
 
-![smartfinance-drive-landing-wireframe-part1](../assets/Chapter-4/smartfinance-drive-landing-wireframe-part1.png)
+![smartfinance-drive-landing-wireframe-part1](../assets/images/Chapter-4/smartfinance-drive-landing-wireframe-part1.png)
 
-![smartfinance-drive-landing-wireframe-part2](../assets/Chapter-4/smartfinance-drive-landing-wireframe-part2.png)
+![smartfinance-drive-landing-wireframe-part2](../assets/images/Chapter-4/smartfinance-drive-landing-wireframe-part2.png)
 
 ### 4.3.2. Landing Page Mock-up
 
-![smartfinance-drive-landing-mockup-part1](../assets/Chapter-4/smartfinance-drive-landing-mockup-part1.png)
+![smartfinance-drive-landing-mockup-part1](../assets/images/Chapter-4/smartfinance-drive-landing-mockup-part1.png)
 
-![smartfinance-drive-landing-mockup-part2](../assets/Chapter-4/smartfinance-drive-landing-mockup-part2.png)
+![smartfinance-drive-landing-mockup-part2](../assets/images/Chapter-4/smartfinance-drive-landing-mockup-part2.png)
 
 ## 4.4. Mobile Applications UX/UI Design
 
@@ -174,57 +168,57 @@ El alcance de diseño de la aplicación móvil se limita exclusivamente al **con
 
 ### 4.4.1. Mobile Applications Wireframes
 
-![mobile-wireframe-1](../assets/Chapter-4/mobile-wireframe-1.png)
+![mobile-wireframe-1](../assets/images/Chapter-4/mobile-wireframe-1.png)
 
-![mobile-wireframe-2](../assets/Chapter-4/mobile-wireframe-2.png)
+![mobile-wireframe-2](../assets/images/Chapter-4/mobile-wireframe-2.png)
 
-![mobile-wireframe-3](../assets/Chapter-4/mobile-wireframe-3.png)
+![mobile-wireframe-3](../assets/images/Chapter-4/mobile-wireframe-3.png)
 
-![mobile-wireframe-4](../assets/Chapter-4/mobile-wireframe-4.png)
+![mobile-wireframe-4](../assets/images/Chapter-4/mobile-wireframe-4.png)
 
-![mobile-wireframe-5](../assets/Chapter-4/mobile-wireframe-5.png)
+![mobile-wireframe-5](../assets/images/Chapter-4/mobile-wireframe-5.png)
 
-![mobile-wireframe-6](../assets/Chapter-4/mobile-wireframe-6.png)
+![mobile-wireframe-6](../assets/images/Chapter-4/mobile-wireframe-6.png)
 
-![mobile-wireframe-7](../assets/Chapter-4/mobile-wireframe-7.png)
+![mobile-wireframe-7](../assets/images/Chapter-4/mobile-wireframe-7.png)
 
-![mobile-wireframe-8](../assets/Chapter-4/mobile-wireframe-8.png)
+![mobile-wireframe-8](../assets/images/Chapter-4/mobile-wireframe-8.png)
 
-![mobile-wireframe-9](../assets/Chapter-4/mobile-wireframe-9.png)
+![mobile-wireframe-9](../assets/images/Chapter-4/mobile-wireframe-9.png)
 
-![mobile-wireframe-10](../assets/Chapter-4/mobile-wireframe-10.png)
+![mobile-wireframe-10](../assets/images/Chapter-4/mobile-wireframe-10.png)
 
-![mobile-wireframe-11](../assets/Chapter-4/mobile-wireframe-11.png)
+![mobile-wireframe-11](../assets/images/Chapter-4/mobile-wireframe-11.png)
 
-![mobile-wireframe-12](../assets/Chapter-4/mobile-wireframe-12.png)
+![mobile-wireframe-12](../assets/images/Chapter-4/mobile-wireframe-12.png)
 
-![mobile-wireframe-13](../assets/Chapter-4/mobile-wireframe-13.png)
+![mobile-wireframe-13](../assets/images/Chapter-4/mobile-wireframe-13.png)
 
-![mobile-wireframe-14](../assets/Chapter-4/mobile-wireframe-14.png)
+![mobile-wireframe-14](../assets/images/Chapter-4/mobile-wireframe-14.png)
 
-![mobile-wireframe-15](../assets/Chapter-4/mobile-wireframe-15.png)
+![mobile-wireframe-15](../assets/images/Chapter-4/mobile-wireframe-15.png)
 
-![mobile-wireframe-16](../assets/Chapter-4/mobile-wireframe-16.png)
+![mobile-wireframe-16](../assets/images/Chapter-4/mobile-wireframe-16.png)
 
-![mobile-wireframe-17](../assets/Chapter-4/mobile-wireframe-17.png)
+![mobile-wireframe-17](../assets/images/Chapter-4/mobile-wireframe-17.png)
 
-![mobile-wireframe-18](../assets/Chapter-4/mobile-wireframe-18.png)
+![mobile-wireframe-18](../assets/images/Chapter-4/mobile-wireframe-18.png)
 
-![mobile-wireframe-19](../assets/Chapter-4/mobile-wireframe-19.png)
+![mobile-wireframe-19](../assets/images/Chapter-4/mobile-wireframe-19.png)
 
-![mobile-wireframe-20](../assets/Chapter-4/mobile-wireframe-20.png)
+![mobile-wireframe-20](../assets/images/Chapter-4/mobile-wireframe-20.png)
 
-![mobile-wireframe-21](../assets/Chapter-4/mobile-wireframe-21.png)
+![mobile-wireframe-21](../assets/images/Chapter-4/mobile-wireframe-21.png)
 
-![mobile-wireframe-22](../assets/Chapter-4/mobile-wireframe-22.png)
+![mobile-wireframe-22](../assets/images/Chapter-4/mobile-wireframe-22.png)
 
-![mobile-wireframe-23](../assets/Chapter-4/mobile-wireframe-23.png)
+![mobile-wireframe-23](../assets/images/Chapter-4/mobile-wireframe-23.png)
 
-![mobile-wireframe-24](../assets/Chapter-4/mobile-wireframe-24.png)
+![mobile-wireframe-24](../assets/images/Chapter-4/mobile-wireframe-24.png)
 
-![mobile-wireframe-25](../assets/Chapter-4/mobile-wireframe-25.png)
+![mobile-wireframe-25](../assets/images/Chapter-4/mobile-wireframe-25.png)
 
-![mobile-wireframe-26](../assets/Chapter-4/mobile-wireframe-26.png)
+![mobile-wireframe-26](../assets/images/Chapter-4/mobile-wireframe-26.png)
 
 * **Enlace interactivo de Wireframes Móviles en Figma:** [https://www.figma.com/design/IsJBORA34fGF5Yn55ItYDy/SmartFinance-Drive?node-id=43-2&p=f&t=1a39oiBBrjhbTbCe-0](https://www.figma.com/design/IsJBORA34fGF5Yn55ItYDy/SmartFinance-Drive?node-id=43-2&p=f&t=1a39oiBBrjhbTbCe-0)
 
@@ -234,7 +228,7 @@ Esta sección presenta los Wireflows propuestos para la aplicación móvil. Cada
 
 **Wireflow 1: Descubrimiento y Pre-evaluación Crediticia Móvil**
 
-![mobile-wireflow-1](../assets/Chapter-4/mobile-wireflow-1.png)
+![mobile-wireflow-1](../assets/images/Chapter-4/mobile-wireflow-1.png)
 
 - **User Persona:** Carlos Mendoza (Comprador Interesado)
 
@@ -244,7 +238,7 @@ Esta sección presenta los Wireflows propuestos para la aplicación móvil. Cada
 
 **Wireflow 2: Monitoreo de Rendimiento y Creación de Campañas (B2B)**
 
-![mobile-wireflow-2](../assets/Chapter-4/mobile-wireflow-2.png)
+![mobile-wireflow-2](../assets/images/Chapter-4/mobile-wireflow-2.png)
 
 - **User Persona:** Valeria Rojas (Concesionaria de Autos Nuevos)
 
@@ -254,7 +248,7 @@ Esta sección presenta los Wireflows propuestos para la aplicación móvil. Cada
 
 **Wireflow 3: Gestión de Inventario y Certificación de Seminuevos (B2B)**
 
-![mobile-wireflow-3](../assets/Chapter-4/mobile-wireflow-3.png)
+![mobile-wireflow-3](../assets/images/Chapter-4/mobile-wireflow-3.png)
 
 - **User Persona:** Roberto García (Concesionaria de Autos Usados)
 
@@ -266,57 +260,57 @@ Esta sección presenta los Wireflows propuestos para la aplicación móvil. Cada
 
 ### 4.4.3. Mobile Applications Mock-ups
 
-![mobile-mockups-1](../assets/Chapter-4/mobile-mockups-1.png)
+![mobile-mockups-1](../assets/images/Chapter-4/mobile-mockups-1.png)
 
-![mobile-mockups-2](../assets/Chapter-4/mobile-mockups-2.png)
+![mobile-mockups-2](../assets/images/Chapter-4/mobile-mockups-2.png)
 
-![mobile-mockups-3](../assets/Chapter-4/mobile-mockups-3.png)
+![mobile-mockups-3](../assets/images/Chapter-4/mobile-mockups-3.png)
 
-![mobile-mockups-4](../assets/Chapter-4/mobile-mockups-4.png)
+![mobile-mockups-4](../assets/images/Chapter-4/mobile-mockups-4.png)
 
-![mobile-mockups-5](../assets/Chapter-4/mobile-mockups-5.png)
+![mobile-mockups-5](../assets/images/Chapter-4/mobile-mockups-5.png)
 
-![mobile-mockups-6](../assets/Chapter-4/mobile-mockups-6.png)
+![mobile-mockups-6](../assets/images/Chapter-4/mobile-mockups-6.png)
 
-![mobile-mockups-7](../assets/Chapter-4/mobile-mockups-7.png)
+![mobile-mockups-7](../assets/images/Chapter-4/mobile-mockups-7.png)
 
-![mobile-mockups-8](../assets/Chapter-4/mobile-mockups-8.png)
+![mobile-mockups-8](../assets/images/Chapter-4/mobile-mockups-8.png)
 
-![mobile-mockups-9](../assets/Chapter-4/mobile-mockups-9.png)
+![mobile-mockups-9](../assets/images/Chapter-4/mobile-mockups-9.png)
 
-![mobile-mockups-10](../assets/Chapter-4/mobile-mockups-10.png)
+![mobile-mockups-10](../assets/images/Chapter-4/mobile-mockups-10.png)
 
-![mobile-mockups-11](../assets/Chapter-4/mobile-mockups-11.png)
+![mobile-mockups-11](../assets/images/Chapter-4/mobile-mockups-11.png)
 
-![mobile-mockups-12](../assets/Chapter-4/mobile-mockups-12.png)
+![mobile-mockups-12](../assets/images/Chapter-4/mobile-mockups-12.png)
 
-![mobile-mockups-13](../assets/Chapter-4/mobile-mockups-13.png)
+![mobile-mockups-13](../assets/images/Chapter-4/mobile-mockups-13.png)
 
-![mobile-mockups-14](../assets/Chapter-4/mobile-mockups-14.png)
+![mobile-mockups-14](../assets/images/Chapter-4/mobile-mockups-14.png)
 
-![mobile-mockups-15](../assets/Chapter-4/mobile-mockups-15.png)
+![mobile-mockups-15](../assets/images/Chapter-4/mobile-mockups-15.png)
 
-![mobile-mockups-16](../assets/Chapter-4/mobile-mockups-16.png)
+![mobile-mockups-16](../assets/images/Chapter-4/mobile-mockups-16.png)
 
-![mobile-mockups-17](../assets/Chapter-4/mobile-mockups-17.png)
+![mobile-mockups-17](../assets/images/Chapter-4/mobile-mockups-17.png)
 
-![mobile-mockups-18](../assets/Chapter-4/mobile-mockups-18.png)
+![mobile-mockups-18](../assets/images/Chapter-4/mobile-mockups-18.png)
 
-![mobile-mockups-19](../assets/Chapter-4/mobile-mockups-19.png)
+![mobile-mockups-19](../assets/images/Chapter-4/mobile-mockups-19.png)
 
-![mobile-mockups-20](../assets/Chapter-4/mobile-mockups-20.png)
+![mobile-mockups-20](../assets/images/Chapter-4/mobile-mockups-20.png)
 
-![mobile-mockups-21](../assets/Chapter-4/mobile-mockups-21.png)
+![mobile-mockups-21](../assets/images/Chapter-4/mobile-mockups-21.png)
 
-![mobile-mockups-22](../assets/Chapter-4/mobile-mockups-22.png)
+![mobile-mockups-22](../assets/images/Chapter-4/mobile-mockups-22.png)
 
-![mobile-mockups-23](../assets/Chapter-4/mobile-mockups-23.png)
+![mobile-mockups-23](../assets/images/Chapter-4/mobile-mockups-23.png)
 
-![mobile-mockups-24](../assets/Chapter-4/mobile-mockups-24.png)
+![mobile-mockups-24](../assets/images/Chapter-4/mobile-mockups-24.png)
 
-![mobile-mockups-25](../assets/Chapter-4/mobile-mockups-25.png)
+![mobile-mockups-25](../assets/images/Chapter-4/mobile-mockups-25.png)
 
-![mobile-mockups-26](../assets/Chapter-4/mobile-mockups-26.png)
+![mobile-mockups-26](../assets/images/Chapter-4/mobile-mockups-26.png)
 
 * **Enlace interactivo de Mockups Móviles en Figma:** [https://www.figma.com/design/IsJBORA34fGF5Yn55ItYDy/SmartFinance-Drive?node-id=43-2&p=f&t=1a39oiBBrjhbTbCe-0](https://www.figma.com/design/IsJBORA34fGF5Yn55ItYDy/SmartFinance-Drive?node-id=43-2&p=f&t=1a39oiBBrjhbTbCe-0)
 
@@ -326,7 +320,7 @@ Esta sección detalla los flujos de usuario (User Flows) adaptados a la interfaz
 
 **Mobile User Flow 1: Pre-evaluación Crediticia Móvil**
 
-![mobile-userflow-1](../assets/Chapter-4/mobile-userflow-1.png)
+![mobile-userflow-1](../assets/images/Chapter-4/mobile-userflow-1.png)
 
 - **User Persona:** Carlos Mendoza (Comprador Interesado)
 
@@ -338,7 +332,7 @@ Esta sección detalla los flujos de usuario (User Flows) adaptados a la interfaz
 
 **Mobile User Flow 2: Gestión Móvil de Bonos y Campañas**
 
-![mobile-userflow-2](../assets/Chapter-4/mobile-userflow-2.png)
+![mobile-userflow-2](../assets/images/Chapter-4/mobile-userflow-2.png)
 
 - **User Persona:** Valeria Rojas (Concesionaria de Autos Nuevos)
 
@@ -350,7 +344,7 @@ Esta sección detalla los flujos de usuario (User Flows) adaptados a la interfaz
 
 **Mobile User Flow 3: Atención de Prospectos Móvil**
 
-![mobile-userflow-3](../assets/Chapter-4/mobile-userflow-3.png)
+![mobile-userflow-3](../assets/images/Chapter-4/mobile-userflow-3.png)
 
 - **User Persona:** Roberto García (Concesionaria de Autos Usados)
 
@@ -378,57 +372,57 @@ Esta sección detalla los flujos de usuario (User Flows) adaptados a la interfaz
 
 ### 4.6.1. Web Applications Wireframes
 
-![webapp-wireframe-1](../assets/Chapter-4/webapp-wireframe-1.png)
+![webapp-wireframe-1](../assets/images/Chapter-4/webapp-wireframe-1.png)
 
-![webapp-wireframe-2](../assets/Chapter-4/webapp-wireframe-2.png)
+![webapp-wireframe-2](../assets/images/Chapter-4/webapp-wireframe-2.png)
 
-![webapp-wireframe-3](../assets/Chapter-4/webapp-wireframe-3.png)
+![webapp-wireframe-3](../assets/images/Chapter-4/webapp-wireframe-3.png)
 
-![webapp-wireframe-4](../assets/Chapter-4/webapp-wireframe-4.png)
+![webapp-wireframe-4](../assets/images/Chapter-4/webapp-wireframe-4.png)
 
-![webapp-wireframe-5](../assets/Chapter-4/webapp-wireframe-5.png)
+![webapp-wireframe-5](../assets/images/Chapter-4/webapp-wireframe-5.png)
 
-![webapp-wireframe-6](../assets/Chapter-4/webapp-wireframe-6.png)
+![webapp-wireframe-6](../assets/images/Chapter-4/webapp-wireframe-6.png)
 
-![webapp-wireframe-7](../assets/Chapter-4/webapp-wireframe-7.png)
+![webapp-wireframe-7](../assets/images/Chapter-4/webapp-wireframe-7.png)
 
-![webapp-wireframe-8](../assets/Chapter-4/webapp-wireframe-8.png)
+![webapp-wireframe-8](../assets/images/Chapter-4/webapp-wireframe-8.png)
 
-![webapp-wireframe-9](../assets/Chapter-4/webapp-wireframe-9.png)
+![webapp-wireframe-9](../assets/images/Chapter-4/webapp-wireframe-9.png)
 
-![webapp-wireframe-10](../assets/Chapter-4/webapp-wireframe-10.png)
+![webapp-wireframe-10](../assets/images/Chapter-4/webapp-wireframe-10.png)
 
-![webapp-wireframe-11](../assets/Chapter-4/webapp-wireframe-11.png)
+![webapp-wireframe-11](../assets/images/Chapter-4/webapp-wireframe-11.png)
 
-![webapp-wireframe-12](../assets/Chapter-4/webapp-wireframe-12.png)
+![webapp-wireframe-12](../assets/images/Chapter-4/webapp-wireframe-12.png)
 
-![webapp-wireframe-13](../assets/Chapter-4/webapp-wireframe-13.png)
+![webapp-wireframe-13](../assets/images/Chapter-4/webapp-wireframe-13.png)
 
-![webapp-wireframe-14](../assets/Chapter-4/webapp-wireframe-14.png)
+![webapp-wireframe-14](../assets/images/Chapter-4/webapp-wireframe-14.png)
 
-![webapp-wireframe-15](../assets/Chapter-4/webapp-wireframe-15.png)
+![webapp-wireframe-15](../assets/images/Chapter-4/webapp-wireframe-15.png)
 
-![webapp-wireframe-16](../assets/Chapter-4/webapp-wireframe-16.png)
+![webapp-wireframe-16](../assets/images/Chapter-4/webapp-wireframe-16.png)
 
-![webapp-wireframe-17](../assets/Chapter-4/webapp-wireframe-17.png)
+![webapp-wireframe-17](../assets/images/Chapter-4/webapp-wireframe-17.png)
 
-![webapp-wireframe-18](../assets/Chapter-4/webapp-wireframe-18.png)
+![webapp-wireframe-18](../assets/images/Chapter-4/webapp-wireframe-18.png)
 
-![webapp-wireframe-19](../assets/Chapter-4/webapp-wireframe-19.png)
+![webapp-wireframe-19](../assets/images/Chapter-4/webapp-wireframe-19.png)
 
-![webapp-wireframe-20](../assets/Chapter-4/webapp-wireframe-20.png)
+![webapp-wireframe-20](../assets/images/Chapter-4/webapp-wireframe-20.png)
 
-![webapp-wireframe-21](../assets/Chapter-4/webapp-wireframe-21.png)
+![webapp-wireframe-21](../assets/images/Chapter-4/webapp-wireframe-21.png)
 
-![webapp-wireframe-22](../assets/Chapter-4/webapp-wireframe-22.png)
+![webapp-wireframe-22](../assets/images/Chapter-4/webapp-wireframe-22.png)
 
-![webapp-wireframe-23](../assets/Chapter-4/webapp-wireframe-23.png)
+![webapp-wireframe-23](../assets/images/Chapter-4/webapp-wireframe-23.png)
 
-![webapp-wireframe-24](../assets/Chapter-4/webapp-wireframe-24.png)
+![webapp-wireframe-24](../assets/images/Chapter-4/webapp-wireframe-24.png)
 
-![webapp-wireframe-25](../assets/Chapter-4/webapp-wireframe-25.png)
+![webapp-wireframe-25](../assets/images/Chapter-4/webapp-wireframe-25.png)
 
-![webapp-wireframe-26](../assets/Chapter-4/webapp-wireframe-26.png)
+![webapp-wireframe-26](../assets/images/Chapter-4/webapp-wireframe-26.png)
 
 * **Enlace interactivo de Wireframes Web en Figma:** [https://www.figma.com/design/IsJBORA34fGF5Yn55ItYDy/SmartFinance-Drive?node-id=43-2&p=f&t=1a39oiBBrjhbTbCe-0](https://www.figma.com/design/IsJBORA34fGF5Yn55ItYDy/SmartFinance-Drive?node-id=43-2&p=f&t=1a39oiBBrjhbTbCe-0)
 
@@ -438,7 +432,7 @@ Esta sección presenta los Wireflows propuestos para la aplicación web. Los flu
 
 **Wireflow 1: Búsqueda Multicanal y Solicitud de Pre-evaluación**
 
-![webapp-wireflow-1](../assets/Chapter-4/webapp-wireflow-1.png)
+![webapp-wireflow-1](../assets/images/Chapter-4/webapp-wireflow-1.png)
 
 - **User Persona:** Carlos Mendoza (Comprador Interesado)
 
@@ -448,7 +442,7 @@ Esta sección presenta los Wireflows propuestos para la aplicación web. Los flu
 
 **Wireflow 2: Panel de Rendimiento y Gestión de Bonos B2B**
 
-![webapp-wireflow-2](../assets/Chapter-4/webapp-wireflow-2.png)
+![webapp-wireflow-2](../assets/images/Chapter-4/webapp-wireflow-2.png)
 
 - **User Persona:** Valeria Rojas (Concesionaria de Autos Nuevos)
 
@@ -458,7 +452,7 @@ Esta sección presenta los Wireflows propuestos para la aplicación web. Los flu
 
 **Wireflow 3: Administración de Equipo de Ventas y Asignaciones**
 
-![webapp-wireflow-3](../assets/Chapter-4/webapp-wireflow-3.png)
+![webapp-wireflow-3](../assets/images/Chapter-4/webapp-wireflow-3.png)
 
 - **User Persona:** Administrador de Concesionaria / Gerente Comercial
 
@@ -470,57 +464,57 @@ Esta sección presenta los Wireflows propuestos para la aplicación web. Los flu
 
 ### 4.6.3. Web Applications Mock-ups
 
-![webapp-mockups-1](../assets/Chapter-4/webapp-mockups-1.png)
+![webapp-mockups-1](../assets/images/Chapter-4/webapp-mockups-1.png)
 
-![webapp-mockups-2](../assets/Chapter-4/webapp-mockups-2.png)
+![webapp-mockups-2](../assets/images/Chapter-4/webapp-mockups-2.png)
 
-![webapp-mockups-3](../assets/Chapter-4/webapp-mockups-3.png)
+![webapp-mockups-3](../assets/images/Chapter-4/webapp-mockups-3.png)
 
-![webapp-mockups-4](../assets/Chapter-4/webapp-mockups-4.png)
+![webapp-mockups-4](../assets/images/Chapter-4/webapp-mockups-4.png)
 
-![webapp-mockups-5](../assets/Chapter-4/webapp-mockups-5.png)
+![webapp-mockups-5](../assets/images/Chapter-4/webapp-mockups-5.png)
 
-![webapp-mockups-6](../assets/Chapter-4/webapp-mockups-6.png)
+![webapp-mockups-6](../assets/images/Chapter-4/webapp-mockups-6.png)
 
-![webapp-mockups-7](../assets/Chapter-4/webapp-mockups-7.png)
+![webapp-mockups-7](../assets/images/Chapter-4/webapp-mockups-7.png)
 
-![webapp-mockups-8](../assets/Chapter-4/webapp-mockups-8.png)
+![webapp-mockups-8](../assets/images/Chapter-4/webapp-mockups-8.png)
 
-![webapp-mockups-9](../assets/Chapter-4/webapp-mockups-9.png)
+![webapp-mockups-9](../assets/images/Chapter-4/webapp-mockups-9.png)
 
-![webapp-mockups-10](../assets/Chapter-4/webapp-mockups-10.png)
+![webapp-mockups-10](../assets/images/Chapter-4/webapp-mockups-10.png)
 
-![webapp-mockups-11](../assets/Chapter-4/webapp-mockups-11.png)
+![webapp-mockups-11](../assets/images/Chapter-4/webapp-mockups-11.png)
 
-![webapp-mockups-12](../assets/Chapter-4/webapp-mockups-12.png)
+![webapp-mockups-12](../assets/images/Chapter-4/webapp-mockups-12.png)
 
-![webapp-mockups-13](../assets/Chapter-4/webapp-mockups-13.png)
+![webapp-mockups-13](../assets/images/Chapter-4/webapp-mockups-13.png)
 
-![webapp-mockups-14](../assets/Chapter-4/webapp-mockups-14.png)
+![webapp-mockups-14](../assets/images/Chapter-4/webapp-mockups-14.png)
 
-![webapp-mockups-15](../assets/Chapter-4/webapp-mockups-15.png)
+![webapp-mockups-15](../assets/images/Chapter-4/webapp-mockups-15.png)
 
-![webapp-mockups-16](../assets/Chapter-4/webapp-mockups-16.png)
+![webapp-mockups-16](../assets/images/Chapter-4/webapp-mockups-16.png)
 
-![webapp-mockups-17](../assets/Chapter-4/webapp-mockups-17.png)
+![webapp-mockups-17](../assets/images/Chapter-4/webapp-mockups-17.png)
 
-![webapp-mockups-18](../assets/Chapter-4/webapp-mockups-18.png)
+![webapp-mockups-18](../assets/images/Chapter-4/webapp-mockups-18.png)
 
-![webapp-mockups-19](../assets/Chapter-4/webapp-mockups-19.png)
+![webapp-mockups-19](../assets/images/Chapter-4/webapp-mockups-19.png)
 
-![webapp-mockups-20](../assets/Chapter-4/webapp-mockups-20.png)
+![webapp-mockups-20](../assets/images/Chapter-4/webapp-mockups-20.png)
 
-![webapp-mockups-21](../assets/Chapter-4/webapp-mockups-21.png)
+![webapp-mockups-21](../assets/images/Chapter-4/webapp-mockups-21.png)
 
-![webapp-mockups-22](../assets/Chapter-4/webapp-mockups-22.png)
+![webapp-mockups-22](../assets/images/Chapter-4/webapp-mockups-22.png)
 
-![webapp-mockups-23](../assets/Chapter-4/webapp-mockups-23.png)
+![webapp-mockups-23](../assets/images/Chapter-4/webapp-mockups-23.png)
 
-![webapp-mockups-24](../assets/Chapter-4/webapp-mockups-24.png)
+![webapp-mockups-24](../assets/images/Chapter-4/webapp-mockups-24.png)
 
-![webapp-mockups-25](../assets/Chapter-4/webapp-mockups-25.png)
+![webapp-mockups-25](../assets/images/Chapter-4/webapp-mockups-25.png)
 
-![webapp-mockups-26](../assets/Chapter-4/webapp-mockups-26.png)
+![webapp-mockups-26](../assets/images/Chapter-4/webapp-mockups-26.png)
 
 * **Enlace interactivo de Mockups Web en Figma:** [https://www.figma.com/design/IsJBORA34fGF5Yn55ItYDy/SmartFinance-Drive?node-id=43-2&p=f&t=1a39oiBBrjhbTbCe-0](https://www.figma.com/design/IsJBORA34fGF5Yn55ItYDy/SmartFinance-Drive?node-id=43-2&p=f&t=1a39oiBBrjhbTbCe-0)
 
@@ -530,7 +524,7 @@ Esta sección presenta la propuesta de User Flows para la aplicación web. Se ha
 
 **Web User Flow 1: Solicitud de Pre-evaluación Crediticia**
 
-![webapp-userflow-1](../assets/Chapter-4/webapp-userflow-1.png)
+![webapp-userflow-1](../assets/images/Chapter-4/webapp-userflow-1.png)
 
 - **User Persona:** Carlos Mendoza (Comprador Interesado)
 
@@ -542,7 +536,7 @@ Esta sección presenta la propuesta de User Flows para la aplicación web. Se ha
 
 **Web User Flow 2: Aplicación de Campañas y Bonos**
 
-![webapp-userflow-2](../assets/Chapter-4/webapp-userflow-2.png)
+![webapp-userflow-2](../assets/images/Chapter-4/webapp-userflow-2.png)
 
 - **User Persona:** Valeria Rojas (Concesionaria de Autos Nuevos)
 
@@ -554,7 +548,7 @@ Esta sección presenta la propuesta de User Flows para la aplicación web. Se ha
 
 **Web User Flow 3: Gestión y Atención de Prospectos**
 
-![webapp-userflow-3](../assets/Chapter-4/webapp-userflow-3.png)
+![webapp-userflow-3](../assets/images/Chapter-4/webapp-userflow-3.png)
 
 - **User Persona:** Roberto García (Concesionaria de Autos Usados)
 
@@ -582,7 +576,7 @@ A continuación se presenta la documentación detallada de la arquitectura de so
 
 El diagrama de contexto (Nivel 1) ilustra la plataforma SmartFinance Drive como el sistema central que conecta la oferta y la demanda del sector automotriz. En este nivel se identifican las interacciones principales con los actores y sistemas externos:
 
-![Context Diagram](../assets/Chapter-4/ContextDiagram.png)
+![Context Diagram](../assets/images/Chapter-4/ContextDiagram.png)
 
 - **Comprador Interesado**: Usuario final que busca vehículos en el catálogo, realiza simulaciones de crédito y solicita pre-evaluaciones crediticias.
 
@@ -602,7 +596,7 @@ El diagrama de contexto (Nivel 1) ilustra la plataforma SmartFinance Drive como 
 
 El diagrama de contenedores (Nivel 2) desglosa el sistema SmartFinance Drive en sus aplicaciones principales y componentes de almacenamiento de datos. El sistema se estructura de la siguiente manera:
 
-![Container Diagram](../assets/Chapter-4/ContainerDiagram.png)
+![Container Diagram](../assets/images/Chapter-4/ContainerDiagram.png)
 
 - **Landing Page**: Aplicación web estática (HTML/CSS/JS) orientada a la presentación del producto y conversión de visitantes.
 
@@ -624,7 +618,7 @@ En el Nivel 3, se realiza un acercamiento a la estructura interna del Backend AP
 
 El contexto IAM encapsula la lógica de autenticación, autorización y control de acceso del sistema.
 
-![Component Diagram IAM](../assets/Chapter-4/ComponentDiagram_IAM.png)
+![Component Diagram IAM](../assets/images/Chapter-4/ComponentDiagram_IAM.png)
 
 - **Responsabilidad**: Gestión del ciclo de vida de identidades, tokens JWT, revocaciones y roles (Comprador, Concesionaria, Administrador).
 
@@ -634,7 +628,7 @@ El contexto IAM encapsula la lógica de autenticación, autorización y control 
 
 El contexto Profiles gestiona la información demográfica, de contacto y el historial operativo de los usuarios.
 
-![Component Diagram Profiles](../assets/Chapter-4/ComponentDiagram_Profiles.png)
+![Component Diagram Profiles](../assets/images/Chapter-4/ComponentDiagram_Profiles.png)
 
 - **Responsabilidad**: Administración de perfiles individuales de compradores y perfiles corporativos de concesionarias.
 
@@ -644,7 +638,7 @@ El contexto Profiles gestiona la información demográfica, de contacto y el his
 
 El contexto Catalog gestiona el inventario completo de vehículos nuevos y usados.
 
-![Component Diagram Catalog](../assets/Chapter-4/ComponentDiagram_Catalog.png)
+![Component Diagram Catalog](../assets/images/Chapter-4/ComponentDiagram_Catalog.png)
 
 - **Responsabilidad**: Mantenimiento de especificaciones técnicas, precios, imágenes, kilometraje y estado de disponibilidad de cada vehículo publicado.
 
@@ -654,7 +648,7 @@ El contexto Catalog gestiona el inventario completo de vehículos nuevos y usado
 
 El contexto Partners centraliza las integraciones con concesionarias y entidades financieras externas.
 
-![Component Diagram Partners](../assets/Chapter-4/ComponentDiagram_Partners.png)
+![Component Diagram Partners](../assets/images/Chapter-4/ComponentDiagram_Partners.png)
 
 - **Responsabilidad**: Administración de entidades bancarias asociadas, sus rangos de tasas (TEA/TCEA), comisiones de seguros y la integración con servicios gubernamentales.
 
@@ -664,7 +658,7 @@ El contexto Partners centraliza las integraciones con concesionarias y entidades
 
 El contexto Financing representa el Core Domain de la plataforma.
 
-![Component Diagram Financing](../assets/Chapter-4/ComponentDiagram_Financing.png)
+![Component Diagram Financing](../assets/images/Chapter-4/ComponentDiagram_Financing.png)
 
 - **Responsabilidad**: Orquesta la creación de planes de financiamiento, genera cronogramas de cuotas aplicando el método francés y calcula indicadores como VAN, TIR y TCEA.
 
@@ -674,7 +668,7 @@ El contexto Financing representa el Core Domain de la plataforma.
 
 El contexto Scoring se encarga del análisis de viabilidad crediticia.
 
-![Component Diagram Scoring](../assets/Chapter-4/ComponentDiagram_Scoring.png)
+![Component Diagram Scoring](../assets/images/Chapter-4/ComponentDiagram_Scoring.png)
 
 - **Responsabilidad**: Evalúa la capacidad de endeudamiento cruzando la cuota proyectada con los ingresos del usuario para calcular el Ratio de Cobertura de Deuda (DTI).
 
@@ -684,7 +678,7 @@ El contexto Scoring se encarga del análisis de viabilidad crediticia.
 
 El contexto Projections añade la capa de innovación para las decisiones inteligentes.
 
-![Component Diagram Projections](../assets/Chapter-4/ComponentDiagram_Projections.png)
+![Component Diagram Projections](../assets/images/Chapter-4/ComponentDiagram_Projections.png)
 
 - **Responsabilidad**: Estima la depreciación técnica y comercial del vehículo a lo largo del tiempo (2, 3 o 5 años).
 
@@ -694,7 +688,7 @@ El contexto Projections añade la capa de innovación para las decisiones inteli
 
 El contexto Billing gestiona la monetización y modelo de negocio de SmartFinance Drive.
 
-![Component Diagram Billing](../assets/Chapter-4/ComponentDiagram_Billing.png)
+![Component Diagram Billing](../assets/images/Chapter-4/ComponentDiagram_Billing.png)
 
 - **Responsabilidad**: Control de los planes de suscripción B2B (SaaS), facturación, y cobro de membresías a las concesionarias.
 
@@ -706,49 +700,49 @@ El contexto Billing gestiona la monetización y modelo de negocio de SmartFinanc
 
 El siguiente diagrama de clases general representa la estructura orientada a objetos de toda la plataforma SmartFinance. Se modelan las entidades principales del dominio y sus interacciones, promoviendo una separación clara de responsabilidades bajo el enfoque de Domain-Driven Design (DDD).
 
-![General Class Diagram](../assets/Chapter-4/oopgeneral.png "Diagrama de Clases General")
+![General Class Diagram](../assets/images/Chapter-4/oopgeneral.png "Diagrama de Clases General")
 
 **Bounded Context: Identity & Security**
 
 Este diagrama representa el contexto de Identity & Security, el cual centraliza la autenticación, autorización y administración de usuarios del sistema. En este contexto, el Aggregate Root es `User`, el cual contiene la información de acceso y sus vínculos directos con los roles del sistema (`Role`). Además, se gestionan los tokens revocados (`RevokedToken`) para garantizar la integridad y seguridad de las sesiones activas. El diseño separa claramente las responsabilidades de identidad de la información personal del usuario.
 
-![Class diagram identity](../assets/Chapter-4/oop1.png "Identity & Security")
+![Class diagram identity](../assets/images/Chapter-4/oop1.png "Identity & Security")
 
 **Bounded Context: Profile**
 
 El contexto Profile encapsula todo lo relacionado con la representación y datos demográficos de los usuarios en el sistema. El Aggregate Root es `Profile`, que contiene la información no sensible y de contacto (nombres, teléfono, país), así como datos críticos para el negocio como ingresos mensuales y estado laboral. Este diseño permite a los usuarios gestionar su identidad financiera y es el punto de integración principal con los módulos de evaluación crediticia.
 
-![Class diagram profile](../assets/Chapter-4/oop2.png "Profile")
+![Class diagram profile](../assets/images/Chapter-4/oop2.png "Profile")
 
 **Bounded Context: Subscriptions & Billing**
 
 El diagrama de clases presentado pertenece al contexto de Subscriptions & Billing, el cual representa el núcleo de las funcionalidades relacionadas con la gestión de planes SaaS y facturación. El Aggregate Root principal es `Subscription`, que vincula a un usuario con un `Plan` específico. La entidad `Invoice` encapsula los datos relacionados con el cobro, montos y fechas de pago. Este diseño refleja un enfoque modular preparado para integraciones con gateways de pago externos (como Stripe) mediante capas de infraestructura.
 
-![Class diagram subscriptions](../assets/Chapter-4/oop3.png "Subscriptions & Billing")
+![Class diagram subscriptions](../assets/images/Chapter-4/oop3.png "Subscriptions & Billing")
 
 **Bounded Context: Vehicle Catalog**
 
 Este esquema representa la lógica del contexto de Vehicle Catalog. La clase principal es `Vehicle`, que almacena los detalles técnicos, de marca, modelo, año de fabricación y precio de los automóviles disponibles para financiamiento. Su diseño flexible permite gestionar de manera eficiente el catálogo que los usuarios explorarán antes de realizar una cotización.
 
-![Class diagram vehicle catalog](../assets/Chapter-4/oop4.png "Vehicle Catalog")
+![Class diagram vehicle catalog](../assets/images/Chapter-4/oop4.png "Vehicle Catalog")
 
 **Bounded Context: Financial Configuration**
 
 Este diagrama enfoca su diseño en la parametrización del mercado a través del contexto Financial Configuration. El Aggregate Root es `FinancialEntity`, representando a los bancos, cajas o instituciones de crédito. Se relaciona con `RateBenchmark`, que modela las tasas de referencia (TEA, TCEA), tipos de interés y reglas de negocio vigentes que dictan las condiciones de financiamiento en la plataforma.
 
-![Class diagram financial config](../assets/Chapter-4/oop5.png "Financial Configuration")
+![Class diagram financial config](../assets/images/Chapter-4/oop5.png "Financial Configuration")
 
 **Bounded Context: Simulation**
 
 Este esquema representa el contexto Simulation, el motor matemático y central del sistema. El Aggregate Root es `Simulation`, que encapsula todas las variables ingresadas por el usuario (cuota inicial, plazo, tasa seleccionada, monto financiado). Se compone de múltiples instancias de `SimulationPaymentPeriod`, las cuales modelan el detalle individual de cada cuota del cronograma de pagos (amortización, interés, seguros y saldos).
 
-![Class diagram simulation](../assets/Chapter-4/oop6.png "Simulation")
+![Class diagram simulation](../assets/images/Chapter-4/oop6.png "Simulation")
 
 **Bounded Context: Planning**
 
 El contexto de Planning aborda la proyección y viabilidad de las decisiones del usuario. Modela clases analíticas como `CreditScore`, que evalúa la capacidad de endeudamiento, ratio DTI (Debt-to-Income) y el nivel de riesgo del perfil frente a una simulación; y `DepreciationProjection`, que encapsula el comportamiento del valor del vehículo a lo largo del tiempo, permitiendo generar recomendaciones estratégicas al usuario.
 
-![Class diagram planning](../assets/Chapter-4/oop7.png "Planning")
+![Class diagram planning](../assets/images/Chapter-4/oop7.png "Planning")
 
 ### 4.9.2. Class Dictionary
 
@@ -775,46 +769,46 @@ El contexto de Planning aborda la proyección y viabilidad de las decisiones del
 
 ### 4.10.1. Relational/Non-Relational Database Diagram
 
-![Database diagram general](../assets/Chapter-4/dbgeneral.png "Diagrama de base de datos general")
+![Database diagram general](../assets/images/Chapter-4/dbgeneral.png "Diagrama de base de datos general")
 
 **Bounded Context: Identity & Security**
 
 Este esquema representa la lógica del contexto de identidad y seguridad de SmartFinance. La tabla `users` almacena las credenciales de acceso y controles de bloqueo de los usuarios. Se apoya en las tablas `roles` y `user_roles` para la gestión de permisos, mientras que `revoked_tokens` maneja la invalidación de sesiones por seguridad.
 
-![Database diagram identity](../assets/Chapter-4/db1.png "Identity & Security")
+![Database diagram identity](../assets/images/Chapter-4/db1.png "Identity & Security")
 
 **Bounded Context: Profile**
 
 Este esquema representa el contexto de gestión de clientes. La tabla `profiles` concentra toda la información personal, financiera (ingresos mensuales) y laboral del usuario, la cual es indispensable para perfilar al cliente antes de una evaluación crediticia.
 
-![Database diagram profile](../assets/Chapter-4/db2.png "Profile")
+![Database diagram profile](../assets/images/Chapter-4/db2.png "Profile")
 
 **Bounded Context: Subscriptions & Billing**
 
 Este esquema controla el modelo de negocio SaaS de la plataforma. La tabla `plans` define los límites de simulaciones y vehículos por paquete. La tabla `subscriptions` vincula al usuario con un plan activo usando los identificadores de Stripe, y la tabla `invoices` registra el historial de facturación y cobros.
 
-![Database diagram subscriptions](../assets/Chapter-4/db3.png "Subscriptions & Billing")
+![Database diagram subscriptions](../assets/images/Chapter-4/db3.png "Subscriptions & Billing")
 
 **Bounded Context: Vehicle Catalog**
 
 Este esquema aísla la gestión del inventario automotriz. La tabla `vehicles` centraliza los datos técnicos, año de fabricación, marca, condición y precio del vehículo a financiar, estableciendo además su vínculo con una entidad financiera.
 
-![Database diagram vehicle catalog](../assets/Chapter-4/db4.png "Vehicle Catalog")
+![Database diagram vehicle catalog](../assets/images/Chapter-4/db4.png "Vehicle Catalog")
 
 **Bounded Context: Financial Configuration**
 
 Este esquema administra los parámetros macroeconómicos del sistema. La tabla `financial_entities` registra los bancos o financieras disponibles, mientras que `financial_entity_rate_benchmarks` almacena el historial de tasas referenciales aplicables a los créditos.
 
-![Database diagram financial config](../assets/Chapter-4/db5.png "Financial Configuration")
+![Database diagram financial config](../assets/images/Chapter-4/db5.png "Financial Configuration")
 
 **Bounded Context: Simulation**
 
 Este esquema define el núcleo de cálculo del sistema. La tabla `simulations` concentra todas las variables del crédito (TEA, TCEA, cuota inicial, seguros y montos a financiar). La tabla `simulation_payment_periods` desglosa el cronograma mes a mes, separando el capital, interés y los seguros aplicados en cada cuota.
 
-![Database diagram simulation](../assets/Chapter-4/db6.png "Simulation")
+![Database diagram simulation](../assets/images/Chapter-4/db6.png "Simulation")
 
 **Bounded Context: Planning**
 
 Este esquema se enfoca en el análisis predictivo y la viabilidad del crédito. La tabla `credit_scores` evalúa el riesgo financiero del perfil asociado a una simulación particular, determinando ratios de deuda e ingresos. La tabla `depreciation_projections` planifica el valor futuro del vehículo, calculando la depreciación anual para ofrecer acciones recomendadas al cliente.
 
-![Database diagram planning](../assets/Chapter-4/db7.png "Planning")
+![Database diagram planning](../assets/images/Chapter-4/db7.png "Planning")

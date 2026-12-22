@@ -26,11 +26,11 @@ La colaboración realizada durante el AV1 se evidencia mediante los commits y lo
 
 **GitHub Collaboration Insights**
 
-![Team Collaboration Insights - AV1](../assets/Chapter-1/Team-Collaboration-Insights-AV1.png)
+![Team Collaboration Insights - AV1](../assets/images/Chapter-1/Team-Collaboration-Insights-AV1.png)
 
 **GitHub Commits**
 
-![GitHub Commits - AV1](../assets/Chapter-1/GitHub-Commits-AV1.png)
+![GitHub Commits - AV1](../assets/images/Chapter-1/GitHub-Commits-AV1.png)
 
 Las evidencias presentadas permiten visualizar la actividad registrada en el repositorio durante la elaboración del **Avance 1 (AV1)** y su relación con las modificaciones realizadas en el Project Report.
 
@@ -54,11 +54,11 @@ La colaboración realizada durante el TB1 se evidencia mediante los commits y lo
 
 **GitHub Collaboration Insights**
 
-![Team Collaboration Insights - TB1](../assets/Chapter-1/Team-Collaboration-Insights-TB1.png)
+![Team Collaboration Insights - TB1](../assets/images/Chapter-1/Team-Collaboration-Insights-TB1.png)
 
 **GitHub Commits**
 
-![GitHub Commits - TB1](../assets/Chapter-1/GitHub-Commits-TB1.png)
+![GitHub Commits - TB1](../assets/images/Chapter-1/GitHub-Commits-TB1.png)
 
 Las evidencias presentadas permiten visualizar la actividad registrada en el repositorio durante la elaboración del **Trabajo Parcial (TB1)** y su relación con las modificaciones realizadas en el Project Report.
 
@@ -80,11 +80,11 @@ La colaboración realizada durante el AV2 se evidencia mediante los commits y lo
 
 **GitHub Collaboration Insights**
 
-![Team Collaboration Insights - AV2](../assets/Chapter-1/Team-Collaboration-Insights-AV2.png)
+![Team Collaboration Insights - AV2](../assets/images/Chapter-1/Team-Collaboration-Insights-AV2.png)
 
 **GitHub Commits**
 
-![GitHub Commits - AV2](../assets/Chapter-1/GitHub-Commits-AV2.png)
+![GitHub Commits - AV2](../assets/images/Chapter-1/GitHub-Commits-AV2.png)
 
 Las evidencias presentadas permiten visualizar la actividad registrada en el repositorio durante la elaboración del **Avance 2 (AV2)** y su relación con las modificaciones realizadas en el Project Report.
 
@@ -106,11 +106,11 @@ La colaboración realizada durante el TB2 se evidencia mediante los commits y lo
 
 **GitHub Collaboration Insights**
 
-![Team Collaboration Insights - TB2](../assets/Chapter-1/Team-Collaboration-Insights-TB2.png)
+![Team Collaboration Insights - TB2](../assets/images/Chapter-1/Team-Collaboration-Insights-TB2.png)
 
 **GitHub Commits**
 
-![GitHub Commits - TB2](../assets/Chapter-1/GitHub-Commits-TB2.png)
+![GitHub Commits - TB2](../assets/images/Chapter-1/GitHub-Commits-TB2.png)
 
 **Resumen de actividad en repositorios (TB2)**
 
