@@ -98,13 +98,11 @@ Esta sección incluye la relación de preguntas principales y complementarias di
 | **Apellidos** | Arango |
 | **Edad** | 28 años |
 | **Distrito** | San Juan de Lurigancho |
-| **Evidencia** | <div align="center"><img src="../assets/Chapter-2/andreaarango.png" alt="Entrevista Andrea Arango" width="250"></div> |
+| **Evidencia** | ![Entrevista Andrea Arango](../assets/images/Chapter-2/andreaarango.png) |
 | **Link** | [Enlace a la grabación (sl1nk)](https://sl1nk.com/shpkq16) |
 | **Timing donde inicia la entrevista** | 00:00 |
 | **Duración de la entrevista** | 11:53 |
 | **Resumen** | • **Perfil:**<br>Asistente administrativa interesada en comprar su primer auto (nuevo o usado) con un presupuesto de $10,000 a $18,000 para movilizarse con mayor comodidad y ahorrar tiempo.<br><br>• **Comportamiento y Necesidades:**<br>Su mayor dificultad es comparar opciones y aspectos técnicos al no tener experiencia, por lo que se abruma con la cantidad de modelos. Prefiere recibir recomendaciones guiadas basadas en sus necesidades (presupuesto, uso) antes de investigar por su cuenta. Valora una plataforma centralizada que ofrezca evaluaciones crediticias externas y filtros útiles.<br><br>• **Tecnología, Marcas y Canales:**<br>Busca en Google, páginas de concesionarios, Facebook Marketplace e Instagram, principalmente desde su celular. Prefiere el primer contacto vía WhatsApp por la rapidez. Confía en reseñas y recomendaciones de familiares/amigos por encima de los vendedores. |
-
-<br>
 
 **Entrevista 2: Alan Mamani Vilca**
 
@@ -114,13 +112,11 @@ Esta sección incluye la relación de preguntas principales y complementarias di
 | **Apellidos** | Mamani Vilca |
 | **Edad** | 24 años |
 | **Distrito** | Santiago de Surco |
-| **Evidencia** | <div align="center"><img src="../assets/Chapter-2/Entrevista_Alan.png" alt="Entrevista Alan" width="250"></div> |
+| **Evidencia** | ![Entrevista Alan](../assets/images/Chapter-2/Entrevista_Alan.png) |
 | **Link** | [Entrevista Alan (SharePoint)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b120_upc_edu_pe/IQDugpqXHnBeR4qox4TgER-QAZV2yRR0obxcxuOp1KrNCDs?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=pjgnJR) |
 | **Timing donde inicia la entrevista** | 00:00 |
 | **Duración de la entrevista** | 12:31 |
 | **Resumen** | • **Perfil:**<br>Estudiante de Ingeniería de Software de 24 años, enfocado en sus estudios. Actualmente se moviliza en transporte público en Lima, pero busca adquirir un vehículo (nuevo o usado) con un presupuesto aproximado de 30,000 a 50,000 soles. Está abierto a utilizar opciones de financiamiento o crédito.<br><br>• **Comportamiento y Necesidades:**<br>Su mayor dificultad al buscar autos es la sobrecarga de opciones y la incertidumbre de saber qué vehículo le conviene realmente y si el precio corresponde a su estado. Para decidir, filtra primero por presupuesto y luego evalúa el consumo de combustible, la seguridad, el costo de mantenimiento y la disponibilidad de repuestos. Valora positivamente la idea de una plataforma centralizada que agrupe ofertas de múltiples concesionarias en un solo lugar, ya que le ahorraría tiempo al no tener que visitar distintas webs o locales. Considera muy útil que la plataforma incluya evaluaciones crediticias para conocer sus opciones de financiamiento.<br><br>• **Tecnología, Marcas y Canales:**<br>Realiza búsquedas rápidas desde su smartphone y usa su laptop para comparar opciones detalladamente. Sus canales principales son Google, Facebook Marketplace, webs de concesionarias y YouTube (para ver reseñas de otros usuarios). Generan su confianza los anuncios con fotos reales sin edición e información precisa. Desconfía de precios demasiado bajos o anuncios que carecen de detalles. Prefiere guiarse por las recomendaciones de familiares o amigos con experiencia previa antes de aventurarse por su cuenta. |
-
-<br>
 
 **Entrevista 3: Jefrey Moscol**
 
@@ -130,13 +126,11 @@ Esta sección incluye la relación de preguntas principales y complementarias di
 | **Apellidos** | Moscol |
 | **Edad** | 25 años |
 | **Distrito** | Santiago de Surco |
-| **Evidencia** | <div align="center"><img src="../assets/Chapter-2/Entrevista_Jefrey.png" alt="Entrevista Jefrey" width="250"></div> |
+| **Evidencia** | ![Entrevista Jefrey](../assets/images/Chapter-2/Entrevista_Jefrey.png) |
 | **Link** | [Entrevista Jefrey (SharePoint)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b120_upc_edu_pe/IQAXbQBMzEWpQpnA97YU5Y67AeKAiXEKRkhA--MmZ__47bQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=b34Fzz) |
 | **Timing donde inicia la entrevista** | 00:00 |
 | **Duración de la entrevista** | 06:19 |
 | **Resumen** | • **Perfil:**<br>Joven de 25 años que trabaja en el área de sistemas para una empresa importadora. Actualmente no posee un vehículo, aunque tuvo una moto hace tres años, y busca adquirir un auto (nuevo o usado) con un presupuesto estimado de 30,000 a 35,000 soles. Su principal motivación de compra es agilizar su tiempo en el tráfico y poder acceder a lugares de trabajo más distantes.<br><br>• **Comportamiento y Necesidades:**<br>Al momento de evaluar un vehículo, prioriza el kilometraje, el cuidado general y que el auto no presente fallas críticas que representen un gasto extra. Su principal dificultad es dar con un vendedor que sea confiable y que acepte métodos de pago rápidos o brinde opciones de financiamiento. Ante el exceso de opciones, invierte su tiempo en comparar precios y revisar el historial o reseñas del vendedor. Descartaría un vehículo dependiendo del tiempo de uso y el cuidado que haya recibido. Le resulta muy práctica la idea de una plataforma centralizada y considera útil que incluya evaluaciones crediticias para conocer sus opciones de pago en cuotas. Prefiere adquirir modelos de marcas conocidas frente a vehículos de marcas chinas, por temor a la fragilidad de los repuestos.<br><br>• **Tecnología, Marcas y Canales:**<br>Su dispositivo principal para la búsqueda es el celular, utilizando una laptop como herramienta secundaria. Su proceso inicia pidiendo recomendaciones a amigos con vehículos y revisando páginas de ofertas en Google o Facebook. Prefiere establecer el contacto directo vía WhatsApp, ya que le permite tener un registro de la conversación y realizar videollamadas. Los anuncios que solo muestran fotos no le generan confianza; para sentirse seguro, exige ver videos del auto o realizar una videollamada en vivo con el vendedor. Para que se decida a usar una plataforma exclusiva, esta debe ofrecer fotos, videos y garantizar que los vendedores estén verificados y tengan un buen historial. |
-
-<br>
 
 **Segmento 2: Concesionarias de vehículos nuevos**
 
@@ -148,13 +142,11 @@ Esta sección incluye la relación de preguntas principales y complementarias di
 | **Apellidos** | Pariona |
 | **Edad** | 32 años |
 | **Distrito** | Pueblo Libre |
-| **Evidencia** | <div align="center"><img src="../assets/Chapter-2/Entrevista_Angel.png" alt="Entrevista Angel" width="250"></div> |
+| **Evidencia** | ![Entrevista Angel](../assets/images/Chapter-2/Entrevista_Angel.png) |
 | **Link** | [Entrevista Angel (SharePoint)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b120_upc_edu_pe/IQAkeU_1dLIjS4duxTRerP3QAUQXakatlKo1AU02Y0MUdvE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=bqHvg2) |
 | **Timing donde inicia la entrevista** | 00:00 |
 | **Duración de la entrevista** | 08:24 |
 | **Resumen** | • **Perfil:**<br>Asesor de ventas de vehículos nuevos con 4 años de experiencia en el rubro automotriz y 2 años trabajando en su actual concesionario.<br><br>• **Comportamiento y Necesidades:**<br>Se encarga de la atención en tienda, mostrar los vehículos, realizar pruebas de manejo y acompañar al cliente hasta la entrega del auto. La mayoría de sus clientes llegan físicamente al local o a través de campañas de marketing digital. Sus principales dificultades son lidiar con clientes que buscan colores raros o versiones de entrada que suelen estar agotadas, y la pérdida de tiempo gestionando solicitudes de compradores que finalmente no aprueban el financiamiento por tener un mal historial en Infocorp. Considera sumamente útil una plataforma que precalifique el crédito de los clientes para saber a quién darle prioridad. Además, busca que cualquier herramienta digital sea rápida, fácil de usar desde el celular y que no duplique el trabajo administrativo de los sistemas que ya utilizan.<br><br>• **Tecnología, Marcas y Canales:**<br>Usa una computadora de escritorio para cotizaciones formales, pero gestiona el 80% de sus ventas y comunicación a través de WhatsApp en su celular. Su concesionario capta clientes en línea mediante Facebook, Instagram, NeoAuto y MercadoLibre. |
-
-<br>
 
 **Entrevista 2: Esther Abigail Goñe Araccata**
 
@@ -164,13 +156,11 @@ Esta sección incluye la relación de preguntas principales y complementarias di
 | **Apellidos** | Goñe Araccata |
 | **Edad** | 20 años |
 | **Distrito** | Santiago de Surco |
-| **Evidencia** | <div align="center"><img src="../assets/Chapter-2/Entrevista_Abigail.png" alt="Entrevista Abigail" width="250"></div> |
+| **Evidencia** | ![Entrevista Abigail](../assets/images/Chapter-2/Entrevista_Abigail.png) |
 | **Link** | [Entrevista Abigail (SharePoint)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b120_upc_edu_pe/IQBuLVUlGjIuQKRElGfxpT2ZAWnmLm--UB8c2ahiZjgE3ZM?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=lHynVs) |
 | **Timing donde inicia la entrevista** | 00:00 |
 | **Duración de la entrevista** | 09:14 |
 | **Resumen** | • **Perfil:**<br>Asesora comercial e impulsadora de ventas de vehículos nuevos en una empresa familiar. Tiene 2 años y medio de experiencia en el sector automotriz y lleva un año y medio desempeñando su función actual.<br><br>• **Comportamiento y Necesidades:**<br>Su labor consiste en captar clientes, asesorarlos para que encuentren el modelo que se ajuste a sus necesidades y cerrar las ventas. Sus principales dificultades y frustraciones radican en los largos tiempos de aprobación de créditos vehiculares por parte de los bancos, las altas tasas de interés que desaniman a los compradores y la pérdida de tiempo con clientes "curiosos" que finalmente no califican para un crédito. Le resulta muy necesario contar con una plataforma que automatice el filtro inicial y precalifique crediticiamente a los prospectos, ya que esto reduciría drásticamente las tareas repetitivas de responder las mismas consultas básicas a compradores que no son serios.<br><br>• **Tecnología, Marcas y Canales:**<br>Utiliza un celular corporativo para respuestas rápidas y una laptop de escritorio para armar cotizaciones formales. Capta a sus clientes principalmente mediante campañas publicitarias en Facebook, Instagram, TikTok y en la propia página web de la empresa, centralizando el cierre de ventas por WhatsApp Business. |
-
-<br>
 
 **Entrevista 3: Fabian Sandoval Cueto**
 
@@ -180,13 +170,11 @@ Esta sección incluye la relación de preguntas principales y complementarias di
 | **Apellidos** | Sandoval Cueto |
 | **Edad** | 22 años |
 | **Distrito** | Jesús María |
-| **Evidencia** | <div align="center"><img src="../assets/Chapter-2/Entrevista_Fabian.png" alt="Entrevista Fabian" width="250"></div> |
+| **Evidencia** | ![Entrevista Fabian](../assets/images/Chapter-2/Entrevista_Fabian.png) |
 | **Link** | [Entrevista Fabian (SharePoint)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b120_upc_edu_pe/IQDml--HYp8gTaW6HQcYIdJPAbsCnzpXE24KzyPGweZ6Wy0?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=eLGEMT) |
 | **Timing donde inicia la entrevista** | 00:00 |
 | **Duración de la entrevista** | 07:34 |
 | **Resumen** | • **Perfil:**<br>Asesor de ventas en un concesionario ubicado en la Av. Argentina. Cuenta con 2 años de experiencia en ventas y previamente trabajó como asistente de mecánico.<br><br>• **Comportamiento y Necesidades:**<br>Atiende tanto a clientes que llegan presencialmente a la tienda como a prospectos digitales. Su mayor desafío es la fuerte competencia entre concesionarias en su zona y la gran cantidad de personas que solo entran a mirar o preguntar precios sin una intención real de compra. También señala que a veces sufren de falta de stock cuando ciertos modelos se vuelven virales por tendencias de internet. Valora enormemente una herramienta que le proporcione prospectos precalificados y serios, evitándole perder tiempo con curiosos. Exige que cualquier plataforma digital a utilizar tenga una interfaz gráfica (UI) muy fácil de usar, que no le sume trabajo administrativo extra y que incluya métricas visuales de cuántas personas están viendo su catálogo.<br><br>• **Tecnología, Marcas y Canales:**<br>Su principal dispositivo es el celular, el cual utiliza para el contacto constante con los clientes, y usa una computadora solo para trámites de papeleo. El concesionario para el que trabaja capta clientes mediante Meta Ads (Facebook e Instagram), TikTok Ads y Google Ads, y su canal preferido para concretar el contacto es WhatsApp. |
-
-<br>
 
 **Segmento 3: Concesionarias de vehículos usados**
 
@@ -198,13 +186,11 @@ Esta sección incluye la relación de preguntas principales y complementarias di
 | **Apellidos** | Quispe |
 | **Edad** | 28 años |
 | **Distrito** | Santiago de Surco |
-| **Evidencia** | <div align="center"><img src="../assets/Chapter-2/autosusados.png" alt="Entrevista Yarkin Quispe" width="250"></div> |
+| **Evidencia** | ![Entrevista Yarkin Quispe](../assets/images/Chapter-2/autosusados.png) |
 | **Link** | [Enlace a la grabación (sl1nk)](https://sl1nk.com/6rcxxop) |
 | **Timing donde inicia la entrevista** | 00:00 |
 | **Duración de la entrevista** | 11:16 |
 | **Resumen** | • **Perfil:**<br>Coordinador Comercial con 3 años de experiencia, encargado de supervisar un inventario de SUVs y sedanes seminuevos (5-7 años de antigüedad, menos de 70,000 km) en un concesionario de Chorrillos.<br><br>• **Comportamiento y Necesidades:**<br>Sus principales dificultades son el tiempo invertido en clientes sin intención real de compra y las demoras en las aprobaciones de financiamiento bancario. Además, actualizar el inventario en múltiples plataformas es pesado administrativamente. Necesita una herramienta que precalifique a los prospectos (filtrando por presupuesto, uso y cantidad de pasajeros) para generar *leads* de calidad. Está dispuesto a pagar una membresía si esto mejora la rotación de los vehículos.<br><br>• **Tecnología, Marcas y Canales:**<br>Utiliza su smartphone casi todo el día para contestar mensajes (WhatsApp Business) y tomar fotos, y una laptop en oficina para gestión administrativa. Publica en NeoAuto, MercadoLibre, Facebook, Instagram y TikTok. |
-
-<br>
 
 **Entrevista 2: Fernando Garayar**
 
@@ -214,13 +200,11 @@ Esta sección incluye la relación de preguntas principales y complementarias di
 | **Apellidos** | Garayar |
 | **Edad** | 24 años |
 | **Distrito** | Santiago de Surco |
-| **Evidencia** | <div align="center"><img src="../assets/Chapter-2/Entrevista_Fernando.png" alt="Entrevista Fernando" width="250"></div> |
+| **Evidencia** | ![Entrevista Fernando](../assets/images/Chapter-2/Entrevista_Fernando.png) |
 | **Link** | [Entrevista Fernando (SharePoint)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b120_upc_edu_pe/IQA-z6ksNWNtQJd-qzu94VCbAZRxeqLhWc4fXhzsz66-IBU?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=kqMNcA) |
 | **Timing donde inicia la entrevista** | 00:00 |
 | **Duración de la entrevista** | 07:34 |
 | **Resumen** | • **Perfil:**<br>Apoya desde hace 4 años en el concesionario de vehículos usados de su padre, encargándose principalmente de las ventas, el manejo de redes sociales y la atención al cliente.<br><br>• **Comportamiento y Necesidades:**<br>Comercializan mayormente sedanes familiares con un máximo de 10 años de antigüedad y en buen estado mecánico. Sus principales frustraciones son la alta competencia en la venta de autos de segunda mano, clientes que exigen descuentos irreales y lidiar con meses de bajas ventas. Le resulta indispensable que una plataforma de ventas cuente con filtros automatizados o precalificación para evitar a los "curiosos" y enfocarse en compradores serios; esto le ahorraría el tener que responder el mismo precio decenas de veces sin concretar ventas. Le resulta esencial poder mostrar su inventario de manera sencilla y directa.<br><br>• **Tecnología, Marcas y Canales:**<br>Su herramienta principal de trabajo es el celular, ya que le permite tomar fotos rápidas, subir anuncios y responder mensajes al instante. Lo complementa con una laptop para revisar precios y cuadros de Excel. Promociona sus vehículos publicando en Facebook Marketplace, NeoAuto, TikTok y a través de los estados de WhatsApp del negocio. |
-
-<br>
 
 **Entrevista 3: Lupe De la cruz**
 
@@ -230,13 +214,11 @@ Esta sección incluye la relación de preguntas principales y complementarias di
 | **Apellidos** | De la cruz |
 | **Edad** | 23 años |
 | **Distrito** | El Agustino |
-| **Evidencia** | <div align="center"><img src="../assets/Chapter-2/Entrevista_Yamile.png" alt="Entrevista Yamile" width="250"></div> |
+| **Evidencia** | ![Entrevista Yamile](../assets/images/Chapter-2/Entrevista_Yamile.png) |
 | **Link** | [Entrevista Yamile / Lupe (SharePoint)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b120_upc_edu_pe/IQCPC_9hEkEjSa0hunjwnuIuAWr9qRJMK-h4qqHo6wa6Puc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=jdRLjq) |
 | **Timing donde inicia la entrevista** | 00:00 |
 | **Duración de la entrevista** | 06:05 |
 | **Resumen** | • **Perfil:**<br>Joven de 23 años que se dedica a apoyar en el área de ventas de una concesionaria de autos usados, puesto en el que lleva entre 2 a 3 años.<br><br>• **Comportamiento y Necesidades:**<br>Comercializan principalmente marcas chinas y vehículos amplios con transmisión automática. Se enfrenta al desconocimiento y la desconfianza del público frente a la calidad y durabilidad de las marcas chinas, así como a las dificultades de vender autos de segunda mano que registran choques o papeletas previas. Otra de sus grandes frustraciones es atender a personas que invierten su tiempo preguntando, pero que en el fondo no cuentan con la capacidad de pago o tienen un mal historial crediticio. Por ello, considera de gran valor una plataforma que le brinde información sobre la capacidad socioeconómica o crediticia del comprador antes de iniciar el contacto.<br><br>• **Tecnología, Marcas y Canales:**<br>Para gestionar sus ventas utiliza celulares, laptops y computadoras de escritorio. Capta la atención de los compradores mediante anuncios en redes sociales y finaliza gran parte de su comunicación mediante Instagram, TikTok y WhatsApp. |
-
-<br>
 
 ### 2.2.3. Análisis de entrevistas
 
@@ -270,8 +252,6 @@ La confianza representa otro elemento relevante. El 100% de los entrevistados me
 
 Por lo tanto, el arquetipo del segmento puede caracterizarse como un comprador que busca reducir la incertidumbre y el tiempo dedicado a la búsqueda de un vehículo, necesita comparar alternativas de manera sencilla y requiere información confiable sobre el vehículo y el vendedor antes de establecer contacto o tomar una decisión.
 
-<br>
-
 **Segmento 2: Concesionarias de vehículos nuevos**
 
 El segmento está conformado por 3 entrevistados: Angel Pariona, Esther Abigail Goñe Araccata y Fabian Sandoval Cueto.
@@ -296,8 +276,6 @@ El principal patrón identificado es la dificultad para diferenciar entre prospe
 El financiamiento constituye otro aspecto transversal, debido a que las entrevistas evidencian dificultades relacionadas con aprobación crediticia, tasas de interés y calificación de compradores. Además, el 100% utiliza el smartphone como herramienta de trabajo y WhatsApp como canal comercial.
 
 En consecuencia, el arquetipo del segmento corresponde a un asesor comercial que busca optimizar su tiempo y concentrarse en prospectos con mayor potencial de compra, utilizando herramientas digitales sencillas que puedan incorporarse a su flujo de trabajo sin generar tareas administrativas adicionales.
-
-<br>
 
 **Segmento 3: Concesionarias de vehículos usados**
 
@@ -325,8 +303,6 @@ La gestión del inventario aparece en el 66.7% de las entrevistas. Yarkin identi
 
 Por lo tanto, el arquetipo del segmento puede caracterizarse como un vendedor de vehículos usados que busca mejorar la calidad de sus prospectos, reducir el tiempo dedicado a consultas sin intención de compra y facilitar la exposición de su inventario, utilizando principalmente dispositivos móviles y canales digitales.
 
-<br>
-
 **Conclusión general del análisis**
 
 El análisis de los **9 entrevistados** permite identificar patrones comunes y diferencias entre los tres segmentos objetivos. En el segmento de compradores, predomina la necesidad de reducir la complejidad y la incertidumbre durante la búsqueda de un vehículo. En los segmentos B2B, tanto de vehículos nuevos como usados, predomina la necesidad de filtrar y precalificar prospectos para optimizar el tiempo comercial.
@@ -343,5 +319,4 @@ El análisis de los **9 entrevistados** permite identificar patrones comunes y d
 | Preocupación por confiabilidad/información | 100% | — | 33.3% |
 
 Los resultados proporcionan el sustento estadístico para la construcción de los arquetipos de usuario, ya que permiten identificar las características que se repiten con mayor frecuencia dentro de cada segmento. Las características con porcentajes elevados representan patrones comunes y, por tanto, constituyen elementos centrales para definir las necesidades, comportamientos, frustraciones y objetivos de cada arquetipo. Las características con menor frecuencia funcionan como elementos complementarios que permiten representar particularidades del segmento sin considerarlas necesariamente como rasgos generales.
-
 

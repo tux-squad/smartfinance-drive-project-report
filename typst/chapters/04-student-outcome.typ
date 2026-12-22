@@ -1,8 +1,7 @@
-# Student Outcome
+= Student Outcome
+<student-outcome>
+El logro del curso contribuye a alcanzar el #strong[ABET - EAC - Student Outcome 4]: #emph[La capacidad de reconocer responsabilidades éticas y profesionales en situaciones de ingeniería y hacer juicios informados, que deben considerar el impacto de las soluciones de ingeniería en contextos globales, económicos, ambientales y sociales.] En el siguiente cuadro se describe las acciones realizadas y las conclusiones del equipo:
 
-El logro del curso contribuye a alcanzar el **ABET - EAC - Student Outcome 4**: *La capacidad de reconocer responsabilidades éticas y profesionales en situaciones de ingeniería y hacer juicios informados, que deben considerar el impacto de las soluciones de ingeniería en contextos globales, económicos, ambientales y sociales.* En el siguiente cuadro se describe las acciones realizadas y las conclusiones del equipo:
-
-```{=typst}
 #table(
   columns: (22%, 46%, 32%),
   align: (center + horizon, left + top, left + top),
@@ -115,4 +114,3 @@ El logro del curso contribuye a alcanzar el **ABET - EAC - Student Outcome 4**: 
   ]
 )
 #pagebreak()
-```

@@ -4,15 +4,15 @@
 
 **Segmento 1: Compradores interesados**
 
-![UserPersona-CarlosMendoza](../assets/Chapter-2/UserPersona-CarlosMendoza.png)
+![UserPersona-CarlosMendoza](../assets/images/Chapter-2/UserPersona-CarlosMendoza.png)
 
 **Segmento 2: Concesionarias de vehículos nuevos**
 
-![UserPersona-RobertoGarcía](../assets/Chapter-2/UserPersona-RobertoGarcía.png)
+![UserPersona-RobertoGarcía](../assets/images/Chapter-2/UserPersona-RobertoGarcía.png)
 
 **Segmento 3: Concesionarias de vehículos usados**
 
-![UserPersona-ValeriaRojas](../assets/Chapter-2/UserPersona-ValeriaRojas.png)
+![UserPersona-ValeriaRojas](../assets/images/Chapter-2/UserPersona-ValeriaRojas.png)
 
 ### 2.3.2. User Task Matrix
 
@@ -44,43 +44,43 @@ La principal diferencia entre las concesionarias radica en la actualización de 
 
 **Segmento 1: Compradores interesados**
 
-![journeymap-1](../assets/Chapter-2/journeymap-1.png)
+![journeymap-1](../assets/images/Chapter-2/journeymap-1.png)
 
 **Segmento 2: Concesionarias de vehículos nuevos**
 
-![journeymap-2](../assets/Chapter-2/journeymap-2.png)
+![journeymap-2](../assets/images/Chapter-2/journeymap-2.png)
 
 **Segmento 3: Concesionarias de vehículos usados**
 
-![journeymap-3](../assets/Chapter-2/journeymap-3.png)
+![journeymap-3](../assets/images/Chapter-2/journeymap-3.png)
 
 ### 2.3.4. Empathy Mapping
 
 **Segmento 1: Compradores interesados**
 
-![EmpathyMap-CarlosMendoza](../assets/Chapter-2/EmpathyMap-CarlosMendoza.png)
+![EmpathyMap-CarlosMendoza](../assets/images/Chapter-2/EmpathyMap-CarlosMendoza.png)
 
 **Segmento 2: Concesionarias de vehículos nuevos**
 
-![EmpathyMap-RobertoGarcía](../assets/Chapter-2/EmpathyMap-RobertoGarcía.png)
+![EmpathyMap-RobertoGarcía](../assets/images/Chapter-2/EmpathyMap-RobertoGarcía.png)
 
 **Segmento 3: Concesionarias de vehículos usados**
 
-![EmpathyMap-ValeriaRojas](../assets/Chapter-2/EmpathyMap-ValeriaRojas.png)
+![EmpathyMap-ValeriaRojas](../assets/images/Chapter-2/EmpathyMap-ValeriaRojas.png)
 
 ### 2.3.5. As-is Scenario Mapping
 
 **Segmento 1: Compradores interesados**
 
-![as-is-scenario-mapping-segmento-1](../assets/Chapter-2/as-is-scenario-mapping-segmento-1.png)
+![as-is-scenario-mapping-segmento-1](../assets/images/Chapter-2/as-is-scenario-mapping-segmento-1.png)
 
 **Segmento 2: Concesionarias de vehículos nuevos**
 
-![as-is-scenario-mapping-segmento-2](../assets/Chapter-2/as-is-scenario-mapping-segmento-2.png)
+![as-is-scenario-mapping-segmento-2](../assets/images/Chapter-2/as-is-scenario-mapping-segmento-2.png)
 
 **Segmento 3: Concesionarias de vehículos usados**
 
-![as-is-scenario-mapping-segmento-3](../assets/Chapter-2/as-is-scenario-mapping-segmento-3.png)
+![as-is-scenario-mapping-segmento-3](../assets/images/Chapter-2/as-is-scenario-mapping-segmento-3.png)
 
 * **Enlace interactivo del tablero en Miro:** [https://miro.com/app/board/uXjVHpkhWe4=/?share_link_id=221895309503](https://miro.com/app/board/uXjVHpkhWe4=/?share_link_id=221895309503)
 

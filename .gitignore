@@ -6,3 +6,8 @@
 # Generated Typst build outputs
 typst/informe_completo.md
 typst/informe_final.pdf
+
+# AI Agent files
+.agents/
+AGENTS.md
+.opencode/

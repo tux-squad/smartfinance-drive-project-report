@@ -1,4 +1,4 @@
-# Part III: Experiment-Driven Lifecycle
+> **PART III: Experiment-Driven Lifecycle**
 
 # Capítulo VIII: Experiment-Driven Development
 
@@ -874,7 +874,6 @@ Las To-Be User Stories traducen los diez experimentos de 8.1.5 y 8.2 en funciona
 | Description | Como Comprador, quiero que la pre-evaluación en la aplicación web (también utilizable en móvil) use los datos de mi perfil, para terminarla más rápido. |
 | Acceptance Criteria | **Escenario 1 — Precarga.** Dado que el comprador tiene el perfil completo, cuando inicia la pre-evaluación, entonces el DNI y los ingresos aparecen precargados y editables. **Escenario 2 — Perfil vacío.** Dado que el comprador tiene el perfil vacío, cuando inicia la pre-evaluación, entonces la plataforma solicita los datos dentro de la pre-evaluación (versión de control). **Escenario 3 — Medición.** Dado que el comprador completa la pre-evaluación, cuando el sistema registra el evento, entonces incluye el tiempo de completado y la variante, sin DNI ni ingresos. |
 
-
 #### US-38 — Confiar en la navegación y en los estados de la plataforma
 
 | Campo | Detalle |
@@ -935,7 +934,6 @@ Las To-Be User Stories traducen los diez experimentos de 8.1.5 y 8.2 en funciona
 | Description | Como Comprador, quiero ver migas de pan, textos, marcas y sellos coherentes en el catálogo de la aplicación web (también utilizable en móvil), para confiar en la información antes de decidir. |
 | Acceptance Criteria | **Escenario 1 — Orientación.** Dado que el comprador abre una vista, cuando la plataforma muestra la miga de pan y el título de la pestaña, entonces corresponden a la vista actual. **Escenario 2 — Idioma.** Dado que el comprador eligió un idioma, cuando navega, entonces ve los textos en ese idioma y sin códigos internos. **Escenario 3 — Marcas.** Dado que la concesionaria publica un vehículo, cuando elige la marca, entonces la selecciona de una lista cerrada y el catálogo la muestra bien escrita y sin repetirla en el título. **Escenario 4 — Sello de verificación.** Dado que el catálogo muestra el sello de verificación de un vehículo, cuando el comprador lo consulta, entonces el sello aparece solo si existe un peritaje registrado. |
 
-
 ### 8.3.2. To-Be Product Backlog
 
 El orden del Product Backlog responde al valor para el negocio y a su efecto sobre la validez de los experimentos: primero las correcciones sin las cuales las métricas medirían fallas técnicas y no comportamiento (hallazgos de la auditoría con severidad 3 y 4), y después los experimentos según el puntaje del Question Backlog (8.1.4). La escala de estimación es 1, 2, 3, 5 y 8.
@@ -972,10 +970,8 @@ Distribución por Sprint: el Sprint 3 (correcciones críticas de la auditoría y
 
 #### 8.3.3.1. To-Be Sprint Backlogs
 
-<p>
 Este Sprint Backlog corresponde al Sprint 4 del To-Be Product Backlog (sección 8.3.2) y toma las historias de los órdenes 9 a 20: US-41, US-29, US-24, US-30, US-31, US-34, US-35, US-26, US-27, US-32, US-33 y US-42. El sprint suma 35 story points. Cada historia se descompone en tareas con la misma nomenclatura
 del Capítulo V (<code>TS4-nn</code>); la asignación se realizará en la reunión de Sprint Planning.
-</p>
 
 **Sprint 4**
 
@@ -1050,9 +1046,7 @@ Se mantiene la matriz **LACX (Leader, Assistant, Collaborator, Executive)** defi
 </tbody>
 </table>
 
-<p>
 En total el Sprint 4 comprende 34 tareas y 106 horas estimadas. Las horas son estimaciones de planificación.
-</p>
 
 **Evidencia del Sprint Backlog 4 en Jira:** Tablero Scrum `SFD-TB2` en Atlassian Jira (`https://tux-squad.atlassian.net/jira/software/projects/SFD/boards/4`), con 34 subtareas (`TS4-01` a `TS4-34`) y 106 horas estimadas.
 
@@ -1116,9 +1110,9 @@ Durante la ejecución de los Sprints To-Be del Capítulo VIII, el equipo mantuvo
 * **Machacca Soto, Aldo Jeanfranco (`@MarkOne-dev`):** Se encargó del desarrollo en la web, frontend y backend para implementar las *User Stories* del flujo To-Be.
 * **Acosta Elera, Abraam Bernabe (`@AbraamAcostae`):** Sin participación registrada ni contribuciones documentadas en las actividades y entregables de TB2 (al igual que en AV2).
 
-![Team Collaboration Insights - TB2](../assets/Chapter-1/Team-Collaboration-Insights-TB2.png)
+![Team Collaboration Insights - TB2](../assets/images/Chapter-1/Team-Collaboration-Insights-TB2.png)
 
-![GitHub Commits - TB2](../assets/Chapter-1/GitHub-Commits-TB2.png)
+![GitHub Commits - TB2](../assets/images/Chapter-1/GitHub-Commits-TB2.png)
 
 | Repositorio GitHub | Commits (TB2) | Pull Requests fusionados | Contribuidores activos (TB2) |
 | :--- | :---: | :---: | :---: |
@@ -1131,20 +1125,16 @@ Durante la ejecución de los Sprints To-Be del Capítulo VIII, el equipo mantuvo
 
 #### 8.3.4.1. Diseño de Entrevistas
 
-<p>
 Las entrevistas de validación To-Be se realizan después de implementar las To-Be User Stories, para comprobar si los
 cambios introducidos para los experimentos se entienden y resultan útiles, y para obtener evidencia cualitativa que
 ayude a interpretar los resultados cuantitativos de la sección 8.4.1. Mantienen el formato de la sección 6.3.1:
 sesiones moderadas de aproximadamente 25 minutos, con grabación síncrona de pantalla y audio y la métrica de
-usabilidad <strong>Single Ease Question (SEQ)</strong> en los pasos clave. Se entrevista a representantes de los tres
+usabilidad **Single Ease Question (SEQ)** en los pasos clave. Se entrevista a representantes de los tres
 segmentos objetivo. Las sesiones con compradores incluyen los recorridos de los Experimentos 1, 2 y 6 a 10, y las
 sesiones con concesionarias, los de los Experimentos 3, 4 y 5, de modo que una misma sesión sirve para la entrevista
 y para la prueba.
-</p>
 
-<p>
-<strong>Elementos incluidos en la sesión de validación por segmento:</strong>
-</p>
+**Elementos incluidos en la sesión de validación por segmento:**
 
 | Elemento | Segmento 1: Compradores interesados | Segmentos 2 y 3: Concesionarias de vehículos nuevos y usados |
 |---|---|---|
@@ -1153,9 +1143,7 @@ y para la prueba.
 | Correo electrónico | Recordatorio de la prueba de manejo (US-33). | Notificaciones y seguimiento comercial sobre prospectos e inventario. |
 | Mobile Application | Alcance móvil exclusivo para el consumidor interesado en adquirir un vehículo (Segmento 1); la experiencia responsiva en navegador móvil se evalúa directamente sobre la aplicación web (`US-41`). | No aplica (rol exclusivo de la aplicación web). |
 
-<p>
-<strong>User flows que forman parte del proceso de validación:</strong>
-</p>
+**User flows que forman parte del proceso de validación:**
 
 | # | User flow | Aplicación | Segmento | Experimento relacionado |
 |---|---|---|---|---|
@@ -1437,7 +1425,7 @@ Para presentar la versión evolucionada (To-Be) de SmartFinance Drive de cara a 
 * **Enlace en Microsoft Stream / OneDrive:** [Ver video en OneDrive / Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b120_upc_edu_pe/IQCiIrxiigojTL50is6BsCv0AVvRZbQKkRdem_S82pVe6_Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=5SwUta)
 * **Enlace en YouTube (incrustado en la Landing Page):** [https://youtu.be/W6z82nCCfKE](https://youtu.be/W6z82nCCfKE)
 
-![Thumbnail Video About-the-Product To-Be](../assets/Chapter-6/abouttheproduct.png)
+![Thumbnail Video About-the-Product To-Be](../assets/images/Chapter-6/abouttheproduct.png)
 
 ### 8.6.2. Resumen usando GEES Framework
 

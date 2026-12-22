@@ -1,4 +1,4 @@
-# Part II: Verification, Validation & Pipeline
+> **PART II: Verification, Validation & Pipeline**
 
 # Capítulo VI: Product Verification & Validation
 
@@ -200,7 +200,7 @@ Para ejecutar solo las pruebas unitarias de los contextos core:
 | Shared | 2 | 16 | 16 | 0 |
 | **Total** | **12** | **62** | **62** | **0** |
 
-![Figura 6.1](../assets/Chapter-6/figura-6-1.png)
+![Figura 6.1](../assets/images/Chapter-6/figura-6-1.png)
 
 ### 6.1.2. Core Integration Tests
 
@@ -314,7 +314,7 @@ void lookupRequiresAuthentication() throws Exception {
 | Analytics | 1 | 10 | 10 | 0 |
 | **Total** | **9** | **51** | **51** | **0** |
 
-![Figura 6.2](../assets/Chapter-6/figura-6-2.png)
+![Figura 6.2](../assets/images/Chapter-6/figura-6-2.png)
 
 ### 6.1.3. Core Behavior-Driven Development
 
@@ -913,7 +913,7 @@ public class CreditApplicationSteps {
 | --- | ---: | ---: | ---: | ---: |
 | 5 features (IAM, Catalog, Financing, Scoring) | 19 | 19 | 0 | 0 |
 
-![Figura 6.3](../assets/Chapter-6/figura-6-3.png)
+![Figura 6.3](../assets/images/Chapter-6/figura-6-3.png)
 
 ### 6.1.4. Core System Tests
 
@@ -1009,9 +1009,9 @@ Las especificaciones de los casos de prueba de sistema definen las peticiones HT
 
 **Evidencia de ejecución**
 
-![Core System Tests 1](../assets/Chapter-6/CoreSystemTests-1.jpeg)
+![Core System Tests 1](../assets/images/Chapter-6/CoreSystemTests-1.jpeg)
 
-![Core System Tests 2](../assets/Chapter-6/CoreSystemTests-2.jpeg)
+![Core System Tests 2](../assets/images/Chapter-6/CoreSystemTests-2.jpeg)
 
 ## 6.2. Static testing & Verification
 
@@ -1143,7 +1143,7 @@ En concordancia con el diseño definido en `6.3.1`, las fichas de **Andrea Arang
 | Edad y distrito | 28 años, San Juan de Lurigancho |
 | Segmento | Compradores interesados |
 | Fecha y facilitador | 12 de Noviembre - Mauricio Castillo |
-| Captura del video | ![Captura de la entrevista 1 - Segmento 1](../assets/Chapter-6/entrevista-s1-1.png) |
+| Captura del video | ![Captura de la entrevista 1 - Segmento 1](../assets/images/Chapter-6/entrevista-s1-1.png) |
 | URL en Microsoft Stream | [Ver grabación de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b120_upc_edu_pe/IQBn7KdW2xPaT4mLs9Rv0cEhAZ3yQoFj8uXnV1tHbGkMwDe) |
 | Timing de inicio y duración | Inicio: 00:00 / Duración: 15:27 |
 | Resumen | La participante, compradora interesada en adquirir su primer auto (nuevo o usado) con un presupuesto objetivo entre **$12,000 y $16,000 USD** y una disposición de pago mensual estimada de **S/ 1,100 a S/ 1,450** en financiamiento vehicular, completó el recorrido de validación comparando la plataforma funcional frente a su experiencia previa sin herramienta centralizada. Entendió con claridad la propuesta de valor en la Landing Page y localizó sin ayuda los botones principales, aunque experimentó fricción al exigírsele iniciar sesión antes de explorar el catálogo (SEQ 5/7 en acceso e inicio de sesión). Una vez dentro, filtró vehículos acordes a su rango de precio y valoró el detalle de las unidades (SEQ 6/7). En la pre-evaluación crediticia comprendió su score y capacidad máxima de endeudamiento tras leer el aviso sobre uso confidencial de datos (SEQ 6/7). En el simulador y comparador multi-banco interpretó la cuota mensual del método francés y las diferencias entre entidades financieras (SEQ 6/7), destacando que le queda claro que la aprobación final depende del banco (SEQ 7/7). Como oportunidades de mejora, pidió optimizar el proceso de inicio de sesión (*login*) para no interrumpir la exploración inicial y agilizar las sugerencias de autos según su presupuesto y preferencias de uso. **Disposición/rango de precio:** vehículo entre $12,000 y $16,000 USD (cuota mensual objetivo de S/ 1,100 a S/ 1,450). **NPS:** 9/10. **Palabras asociadas:** "clara", "segura", "práctica". **Prioridad de cambio:** permitir explorar el catálogo antes del inicio de sesión y agilizar el flujo de acceso. |
@@ -1156,7 +1156,7 @@ En concordancia con el diseño definido en `6.3.1`, las fichas de **Andrea Arang
 | Edad y distrito | 22 años, San Martín de Porres |
 | Segmento | Compradores interesados |
 | Fecha y facilitador | 9 de Noviembre - Sofia Cotrina |
-| Captura del video | ![Captura de la entrevista 2 - Segmento 1](../assets/Chapter-6/entrevista-s1-2.png) |
+| Captura del video | ![Captura de la entrevista 2 - Segmento 1](../assets/images/Chapter-6/entrevista-s1-2.png) |
 | URL en Microsoft Stream | [Ver grabación de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b120_upc_edu_pe/IQC4xTmP7LwQe2NaYd0VhRsKjB9fZuHo5cGtMnXrEyAbW1k) |
 | Timing de inicio y duración | Inicio: 00:00 / Duración: 12:48 |
 | Resumen | El participante, estudiante de Ingeniería de Software, entendió la propuesta de valor de la landing page en pocos segundos y ubicó sin ayuda el acceso al catálogo y al registro (SEQ 7/7). Los filtros por marca y precio le llevaron a opciones acordes a su presupuesto, aunque esperaba un filtro por tipo de transmisión (SEQ 6/7). En la pre-evaluación crediticia explicó con sus propias palabras qué significan el score y la capacidad de endeudamiento, y señaló que pondría datos reales siempre que se aclare que la plataforma no aprueba créditos (SEQ 6/7). Comprendió la cuota mensual del método francés y describió la TCEA como "lo que realmente termina pagando por año" (SEQ 6/7). Valoró la comparación entre bancos y enviaría la simulación al banco de menor TCEA (SEQ 7/7). Usaría la plataforma antes que Facebook Marketplace por la centralización de información. NPS: 9. Palabras asociadas: "claro", "rápido", "confiable". Prioridad de cambio: agregar más filtros avanzados. |
@@ -1183,7 +1183,7 @@ En concordancia con el diseño definido en `6.3.1`, las fichas de **Andrea Arang
 | Edad y distrito | 32 años, Pueblo Libre |
 | Segmento | Concesionarias de vehículos nuevos |
 | Fecha y facilitador | 10 de Noviembre - Sofia Cotrina |
-| Captura del video | ![Captura de la entrevista 1 - Segmento 2](../assets/Chapter-6/entrevista-s2-1.png) |
+| Captura del video | ![Captura de la entrevista 1 - Segmento 2](../assets/images/Chapter-6/entrevista-s2-1.png) |
 | URL en Microsoft Stream | [Ver grabación de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b120_upc_edu_pe/IQDm9VcXeHtL4sBqYa1NoPgRuT7wKjZf3EiMnWdSh6yAbC2) |
 | Timing de inicio y duración | Inicio: 00:00 / Duración: 13:42 |
 | Resumen | El participante, asesor de ventas con 4 años en el rubro, entendió que la plataforma conecta compradores con crédito pre-evaluado y concesionarias. Los planes de membresía le resultaron claros (SEQ 6/7) y comprendió que se solicite el RUC para verificar la empresa en SUNAT (SEQ 6/7). Elegiría el plan intermedio y quisiera ver un caso de resultados antes de pagar. Publicó una unidad 0 km con facilidad; consideró completa la ficha técnica, pero sugirió agregar colores y versiones disponibles en stock (SEQ 6/7). Cambió el precio y marcó un vehículo como vendido sin dificultad (SEQ 7/7). Con las métricas tomaría la decisión de lanzar promociones en los modelos con más visitas (SEQ 6/7). Calificó como muy útil el lead que simuló un crédito (SEQ 7/7) y lo contactaría por WhatsApp dentro de las primeras 24 horas. Precio (Van Westendorp): muy barata S/ 90; conveniente S/ 250; cara pero aceptable S/ 420; demasiado cara S/ 650. Disposición de pago: sí tomaría la prueba de 30 días y renovaría si recibe al menos 10 contactos calificados en el primer mes. NPS: 9. Palabras asociadas: "rápida", "útil", "moderna". Prioridad de cambio: integración con el CRM que ya usan. |
@@ -1196,7 +1196,7 @@ En concordancia con el diseño definido en `6.3.1`, las fichas de **Andrea Arang
 | Edad y distrito | 20 años, Santiago de Surco |
 | Segmento | Concesionarias de vehículos nuevos |
 | Fecha y facilitador | 10 de Noviembre - Sofia Cotrina |
-| Captura del video | ![Captura de la entrevista 2 - Segmento 2](../assets/Chapter-6/entrevista-s2-2.png) |
+| Captura del video | ![Captura de la entrevista 2 - Segmento 2](../assets/images/Chapter-6/entrevista-s2-2.png) |
 | URL en Microsoft Stream | [Ver grabación de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b120_upc_edu_pe/IQBz3NfYkUoR6tHaPe2WcMgDsV8xLjQi5ZnEyTbCh1rAwK4) |
 | Timing de inicio y duración | Inicio: 00:00 / Duración: 14:25 |
 | Resumen | La participante, asesora comercial en una empresa familiar, entendió de inmediato que la landing B2B ofrece exposición y contactos pre-evaluados. Comprendió los beneficios de la membresía (SEQ 6/7) y el registro con RUC no le generó fricción (SEQ 7/7). Elegiría el plan básico para empezar y espera ver estadísticas de visitas antes de pagar el siguiente nivel. Consideró que la ficha de un 0 km es completa (SEQ 6/7) y preguntó si la casa matriz permite publicar promociones en un portal externo; indicó que lo autoriza la gerencia. Gestionó el inventario con facilidad (SEQ 7/7) y valoró el panel de métricas para decidir ajustes de precio (SEQ 6/7). Calificó el lead pre-evaluado como superior a los de Facebook Ads, porque reduce las consultas de curiosos (SEQ 7/7). Precio (Van Westendorp): muy barata S/ 70; conveniente S/ 200; cara pero aceptable S/ 350; demasiado cara S/ 550. Disposición de pago: tomaría la prueba de 30 días y cancelaría si los contactos no avanzan a prueba de manejo. NPS: 9. Palabras asociadas: "práctica", "confiable", "ordenada". Prioridad de cambio: notificaciones en WhatsApp cuando llegue un prospecto nuevo. |
@@ -1223,7 +1223,7 @@ En concordancia con el diseño definido en `6.3.1`, las fichas de **Andrea Arang
 | Edad y distrito | 28 años, Chorrillos |
 | Segmento | Concesionarias de vehículos usados |
 | Fecha y facilitador | 11 de Noviembre - Mauricio Castillo |
-| Captura del video | ![Captura de la entrevista 1 - Segmento 3](../assets/Chapter-6/entrevista-s3-1.png) |
+| Captura del video | ![Captura de la entrevista 1 - Segmento 3](../assets/images/Chapter-6/entrevista-s3-1.png) |
 | URL en Microsoft Stream | [Ver grabación de la entrevista](https://1drv.ms/v/c/bb1bb7d896cb1613/IQAm7syVnbNjQoUTJ65IqCC6AcMexMP8Fns131mBI--oxS5Y?e=yTZ0cv) |
 | Timing de inicio y duración | Inicio: 00:00 / Duración: 12:14 |
 | Resumen | El participante es vendedor de autos usados en una concesionaria. Sus respuestas fueron generales y mostró pocas dudas durante el recorrido. Su valoración de la plataforma fue neutral: no expresó rechazo, pero tampoco un entusiasmo marcado ni observaciones específicas de mejora. |
@@ -1248,7 +1248,7 @@ En concordancia con el diseño definido en `6.3.1`, las fichas de **Andrea Arang
 | Edad y distrito | 23 años, El Agustino |
 | Segmento | Concesionarias de vehículos usados |
 | Fecha y facilitador | 13 de Noviembre - Sofia Cotrina |
-| Captura del video | ![Captura de la entrevista 3 - Segmento 3](../assets/Chapter-6/entrevista-s3-3.png) |
+| Captura del video | ![Captura de la entrevista 3 - Segmento 3](../assets/images/Chapter-6/entrevista-s3-3.png) |
 | URL en Microsoft Stream | [Ver grabación de la entrevista](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b120_upc_edu_pe/IQDk4RsYoMtN8vXaWe2BcLgFuP6zTjHq1ZiEnUdCh9yAbS3) |
 | Timing de inicio y duración | Inicio: 00:00 / Duración: 11:52 |
 | Resumen | La participante, que apoya en ventas de una concesionaria de autos usados con marcas chinas, entendió que la plataforma da visibilidad al inventario y entrega prospectos con información crediticia. Comprendió los planes (SEQ 6/7) y la verificación con RUC (SEQ 6/7). Destacó que la ficha del usado debería mostrar si el vehículo tiene choques o papeletas previas para generar confianza en el comprador (SEQ 5/7). Marcó un vehículo como vendido y ajustó el precio sin dificultad (SEQ 7/7). Valoró el panel de analítica para detectar unidades con poco interés (SEQ 6/7). Consideró muy valioso conocer la capacidad crediticia del comprador antes del contacto, porque evita atender a personas sin capacidad de pago (SEQ 7/7). Precio (Van Westendorp): muy barata S/ 50; conveniente S/ 150; cara pero aceptable S/ 280; demasiado cara S/ 450. Disposición de pago: tomaría la prueba de 30 días y renovaría si le llegan contactos con financiamiento viable. NPS: 9. Palabras asociadas: "confiable", "clara", "moderna". Prioridad de cambio: agregar una sección que explique la calidad de las marcas chinas a los compradores. |
@@ -1257,10 +1257,8 @@ En concordancia con el diseño definido en `6.3.1`, las fichas de **Andrea Arang
 
 Con base en las observaciones registradas durante las **9 entrevistas de validación** (Sección `6.3.2`), el equipo aplicó una evaluación heurística estructurada siguiendo el formato oficial del **Anexo D** (*Usability – Inclusive Design – Information Architecture*), separando formalmente la identificación y severidad de cada hallazgo respecto de su recomendación de diseño.
 
-<div align="center">
   <h2>UX Heuristics &amp; Principles Evaluation</h2>
   <h3>Usability – Inclusive Design – Information Architecture</h3>
-</div>
 
 **CARRERA:** Ingeniería de Software
 
@@ -1328,7 +1326,7 @@ Se identificaron **7 hallazgos reales** a partir de las 9 sesiones moderadas: **
 
 **Evidencia / Figura:** Vista inicial de la Landing Page con el botón «Explorar vehículos» y redirección hacia la pantalla de acceso documentadas en la Sección `5.2.2` (`LandingPage-1.png`) y la Sección `5.2.3` (`FrontEnd-1.png`), junto con la observación de la Entrevista 1 del Segmento 1 (`entrevista-s1-1.png`).
 
-![Landing Page con acceso directo bloqueado por inicio de sesión](../assets/Chapter-5/LandingPage-1.png)
+![Landing Page con acceso directo bloqueado por inicio de sesión](../assets/images/Chapter-5/LandingPage-1.png)
 
 **Recomendación:** Habilitar la exploración pública del catálogo y de las fichas técnicas en modo invitado sin exigir cuenta previa, solicitando el registro o inicio de sesión únicamente cuando el usuario intente guardar una simulación o contactar a una concesionaria, conservando el vehículo y los parámetros elegidos.
 
@@ -1342,7 +1340,7 @@ Se identificaron **7 hallazgos reales** a partir de las 9 sesiones moderadas: **
 
 **Evidencia / Figura:** Grilla de planes B2B sin precios visibles en la Landing Page (Sección `5.2.2`, `LandingPage-4.png`) y capturas de las sesiones con concesionarias en la Sección `6.3.2` (`entrevista-s2-1.png`, `entrevista-s2-2.png`, `entrevista-s3-3.png`).
 
-![Grilla de planes de membresía B2B sin montos ni condiciones de piloto visibles](../assets/Chapter-5/LandingPage-4.png)
+![Grilla de planes de membresía B2B sin montos ni condiciones de piloto visibles](../assets/images/Chapter-5/LandingPage-4.png)
 
 **Recomendación:** Mostrar explícitamente en la sección de membresías el precio de cada plan, su periodo de cobro y los beneficios incluidos, junto con un botón «Solicitar demo» orientado al piloto de 30 días sin cobro ni compromiso inicial.
 
@@ -1356,7 +1354,7 @@ Se identificaron **7 hallazgos reales** a partir de las 9 sesiones moderadas: **
 
 **Evidencia / Figura:** Vista del catálogo vehicular en la aplicación web (Sección `5.2.3`, `FrontEnd-3.png`) y registro de la Entrevista 2 del Segmento 1 (`entrevista-s1-2.png`).
 
-![Catálogo web donde los usuarios requirieron claridad entre montos en USD y PEN](../assets/Chapter-5/FrontEnd-3.png)
+![Catálogo web donde los usuarios requirieron claridad entre montos en USD y PEN](../assets/images/Chapter-5/FrontEnd-3.png)
 
 **Recomendación:** Estandarizar el prefijo explícito de moneda (`PEN / S/` y `USD / $`) en todos los campos de entrada, tarjetas del catálogo y resultados del simulador, incorporando un selector de divisa con conversión coherente en la pre-evaluación y el cronograma.
 
@@ -1370,7 +1368,7 @@ Se identificaron **7 hallazgos reales** a partir de las 9 sesiones moderadas: **
 
 **Evidencia / Figura:** Registro de las entrevistas del Segmento 1 en la Sección `6.3.2` (`entrevista-s1-2.png`) y hallazgos de accesibilidad documentados en la evaluación Lighthouse de la Sección `8.2.7`.
 
-![Evidencia de entrevista de validación del Segmento 1 sobre simulador y tasas bancarias](../assets/Chapter-6/entrevista-s1-2.png)
+![Evidencia de entrevista de validación del Segmento 1 sobre simulador y tasas bancarias](../assets/images/Chapter-6/entrevista-s1-2.png)
 
 **Recomendación:** Asociar etiquetas HTML (`<label>`) explícitas e invariables a cada campo del simulador y de la pre-evaluación, e incorporar un desglose desplegable en cada tarjeta bancaria del comparador multi-banco detallando TEA, TCEA, seguro de desgravamen y comisiones antes del envío.
 
@@ -1396,7 +1394,7 @@ Se identificaron **7 hallazgos reales** a partir de las 9 sesiones moderadas: **
 
 **Evidencia / Figura:** Registros de las entrevistas de concesionarias de vehículos nuevos y usados en la Sección `6.3.2` (`entrevista-s2-1.png` y `entrevista-s3-3.png`).
 
-![Evidencia de entrevista del Segmento 3 sobre indicadores de confianza en autos usados](../assets/Chapter-6/entrevista-s3-3.png)
+![Evidencia de entrevista del Segmento 3 sobre indicadores de confianza en autos usados](../assets/images/Chapter-6/entrevista-s3-3.png)
 
 **Recomendación:** Incorporar en el formulario de publicación de vehículos campos opcionales estructurados para informe mecánico/verificación de historial (en unidades usadas) y selector de colores y versiones en stock (en unidades nuevas 0 km), mostrando el sello de verificación únicamente cuando exista un peritaje registrado.
 
@@ -1410,7 +1408,7 @@ Se identificaron **7 hallazgos reales** a partir de las 9 sesiones moderadas: **
 
 **Evidencia / Figura:** Pantalla de inicio de sesión de la aplicación web en la Sección `5.2.3` (`FrontEnd-1.png`) y ficha de la Entrevista 1 del Segmento 1 en la Sección `6.3.2` (`entrevista-s1-1.png`).
 
-![Pantalla de inicio de sesión que interrumpe el flujo de exploración del comprador](../assets/Chapter-5/FrontEnd-1.png)
+![Pantalla de inicio de sesión que interrumpe el flujo de exploración del comprador](../assets/images/Chapter-5/FrontEnd-1.png)
 
 **Recomendación:** Conservar la ruta de destino y los parámetros de búsqueda/simulación al redirigir al inicio de sesión para retornar automáticamente a la vista previa tras autenticarse, agilizando el acceso directo al catálogo filtrado por presupuesto.
 
@@ -1462,8 +1460,7 @@ Como parte del proceso de aseguramiento de calidad y validación cruzada entre e
 | Consolidación de hallazgos y emisión de la versión actualizada del informe de auditoría | 28/11/2026 | Equipo tux-squad (los cinco integrantes) | - |
 | Entrega del informe de auditoría al grupo auditado | 02/12/2026 | Equipo tux-squad | Equipo AuraCode |
 
-<p>
-<strong>Método.</strong> La evaluación se hizo en dos etapas. Primero se revisó el informe AV2 de AuraCode (texto y
+**Método.** La evaluación se hizo en dos etapas. Primero se revisó el informe AV2 de AuraCode (texto y
 capturas) frente al enunciado del trabajo final; después se comprobaron los productos en funcionamiento. En esa
 verificación, el portal web del asesor funcionó y se comprobaron operativas las tareas del alcance (iniciar sesión,
 revisar la bandeja de leads, cambiar estado y registrar notas); la Landing Page y sus tareas también funcionaron. La
@@ -1473,21 +1470,18 @@ se simulan en ese modo. Las verificaciones de la Landing Page y del portal no ti
 contenido y documentación (#1, #6, #7 y #8) siguen abiertos aunque las funciones operen, porque no dependen de que
 la función opere; el #3 y el #5 siguen pendientes de evidencia. Los problemas #2, #4 y #9 a #16 se confirmaron en la
 aplicación.
-</p>
 
 #### 6.4.1.3. Contenido de auditoría realizada.
 
-<div align="center">
   <h2>UX Heuristics & Principles Evaluation</h2>
   <h3>Usability – Inclusive Design – Information Architecture</h3>
-</div>
 
-<p><strong>CARRERA:</strong> Ingeniería de Software</p>
-<p><strong>CURSO:</strong> Diseño de Experimentos de Ingeniería de Software</p>
-<p><strong>NRC:</strong> 9104</p>
-<p><strong>PROFESOR:</strong> Noriega Melendez, Julio Manuel</p>
-<p><strong>AUDITOR:</strong> tux-squad</p>
-<p><strong>CLIENTE(S):</strong> AuraCode</p>
+**CARRERA:** Ingeniería de Software
+**CURSO:** Diseño de Experimentos de Ingeniería de Software
+**NRC:** 9104
+**PROFESOR:** Noriega Melendez, Julio Manuel
+**AUDITOR:** tux-squad
+**CLIENTE(S):** AuraCode
 
 **SITE o APP A EVALUAR:** HipoSim: Landing Page (GitHub Pages), aplicación Android para compradores y portal web del asesor (Vue.js).
 
@@ -1515,7 +1509,6 @@ No están incluidas en esta versión de la evaluación las siguientes tareas, po
 
 **ESCALA DE SEVERIDAD:** escala de 1 (problema superficial) a 4 (problema muy grave), según el Anexo D.
 
-
 **TABLA RESUMEN:**
 
 | # | Problema | Escala de severidad | Heurística/Principio violada(o) |
@@ -1537,12 +1530,10 @@ No están incluidas en esta versión de la evaluación las siguientes tareas, po
 | 15 | Con fuente ampliada, las etiquetas de la barra inferior se parten a mitad de palabra y los botones crecen a tres o cuatro líneas | 2 | Inclusive Design: Considera la situación; Usability: Diseño estético y minimalista |
 | 16 | «Descargar resumen PDF» entrega un documento de prueba sin supuestos, cuota ni cronograma y sin avisar que es una demostración | 3 | Usability: Visibilidad del estado del sistema; Coincidencia entre el sistema y el mundo real |
 
-<p>
 Se identificaron 16 problemas: 1 muy grave (4), 6 mayores (3), 8 menores (2) y 1 superficial (1). Los problemas #1, #2
 y #3 afectan a la Landing Page; #1, #2, #4 y #9 a #16, a la aplicación Android; #6, #7 y #8, al portal del asesor, y
 el #5 abarca los tres productos. El problema de severidad 4 (#1) toca la promesa central del producto, el «costo
 real» del crédito, y según la escala debe corregirse antes del lanzamiento.
-</p>
 
 **DESCRIPCIÓN DE PROBLEMAS:**
 
@@ -1561,10 +1552,8 @@ la aplicación muestra el mismo problema: Resultados presenta «TCEA 8.85 %» y,
 con la cuota descrita como «Capital e interés, sin seguros». Según el README del repositorio de HipoSim, ese 8.85 % es
 la TEA de referencia fija del equipo, no una TCEA con seguros y gastos.
 
-<p align="center">
-  <img src="../assets/Chapter-6/hiposim-resultados.png" alt="Resultados del crédito en la aplicación con cuota, TCEA, VAN y TIR" width="35%">
-</p>
-<p align="center"><em>Figura. Resultados del crédito en la aplicación: cuota, TCEA, VAN y TIR, con la barra inferior («Historial»).</em></p>
+  ![Resultados del crédito en la aplicación con cuota, TCEA, VAN y TIR](../assets/images/Chapter-6/hiposim-resultados.png)
+*Figura. Resultados del crédito en la aplicación: cuota, TCEA, VAN y TIR, con la barra inferior («Historial»).*
 
 **Recomendación:** rotular el valor como «TEA referencial» hasta calcular una TCEA con seguros y gastos, y ajustar el
 título y la nota al pie. Aplicar el mismo criterio de rotulado en la aplicación.
@@ -1691,10 +1680,8 @@ lista muestra «S/ 1,918» y la comparación «S/ 1,918.06». La verificación e
 decimales en la cuota (S/ 1,337.04 en la comparación frente a S/ 1,337 en Resultados). También difiere el porcentaje
 inicial: «81.3 %» en el formulario y «81 %» en Resultados.
 
-<p align="center">
-  <img src="../assets/Chapter-6/hiposim-comparacion.png" alt="Comparación de dos escenarios con importes que se parten en varias líneas" width="35%">
-</p>
-<p align="center"><em>Figura. Comparación de dos escenarios en la aplicación (S/ 800 000 y S/ 280 000, a 20 años).</em></p>
+  ![Comparación de dos escenarios con importes que se parten en varias líneas](../assets/images/Chapter-6/hiposim-comparacion.png)
+*Figura. Comparación de dos escenarios en la aplicación (S/ 800 000 y S/ 280 000, a 20 años).*
 
 **Recomendación:** un único formato monetario con dos decimales en toda la aplicación.
 
@@ -1738,11 +1725,9 @@ inmobiliaria» y que su botón dice «Enviar simulación». La pantalla de conse
 desmarcada y, sin autorizar, aparece «Debes autorizar el envío para compartir tu simulación». En modo demo, la
 confirmación solo simula el envío.
 
-<p align="center">
-  <img src="../assets/Chapter-6/hiposim-envio-consentimiento.png" alt="Hoja de envío a una inmobiliaria con consentimiento desmarcado" width="30%">
-  <img src="../assets/Chapter-6/hiposim-envio-confirmacion.png" alt="Confirmación del envío a una inmobiliaria en modo demo" width="30%">
-</p>
-<p align="center"><em>Figura. Hoja de envío a una inmobiliaria: consentimiento desmarcado y aviso de autorización requerida (izquierda) y confirmación del envío en modo demo (derecha).</em></p>
+  ![Hoja de envío a una inmobiliaria con consentimiento desmarcado](../assets/images/Chapter-6/hiposim-envio-consentimiento.png)
+  ![Confirmación del envío a una inmobiliaria en modo demo](../assets/images/Chapter-6/hiposim-envio-confirmacion.png)
+*Figura. Hoja de envío a una inmobiliaria: consentimiento desmarcado y aviso de autorización requerida (izquierda) y confirmación del envío en modo demo (derecha).*
 
 **Recomendación:** usar «Compartir mi simulación con una inmobiliaria» y mantener visible el texto de consentimiento
 antes del envío.
@@ -1781,10 +1766,8 @@ y Política de Privacidad mientras está visible. La verificación en la aplicac
 líneas y «Descargar resumen PDF» a tres. El contenido sigue siendo operable, pero la lectura se vuelve incómoda para
 quien necesita texto grande, que es justo quien activa esta opción.
 
-<p align="center">
-  <img src="../assets/Chapter-6/hiposim-fuente-ampliada.png" alt="Resultados con la fuente del sistema ampliada y etiquetas partidas" width="35%">
-</p>
-<p align="center"><em>Figura. Resultados con la fuente del sistema ampliada: etiquetas de la barra inferior partidas.</em></p>
+  ![Resultados con la fuente del sistema ampliada y etiquetas partidas](../assets/images/Chapter-6/hiposim-fuente-ampliada.png)
+*Figura. Resultados con la fuente del sistema ampliada: etiquetas de la barra inferior partidas.*
 
 **Recomendación:** usar etiquetas más cortas en la barra inferior o permitir que el texto se ajuste sin cortar
 palabras, y probar la aplicación con la fuente al 200 %.
@@ -1802,10 +1785,8 @@ de prueba (`FakeReportService`); el PDF real lo entrega el backend. El botón no
 el usuario cree que recibió su resumen y no es así. En esta versión la tarea 6 («Descargar el resumen PDF de una
 simulación») no se puede completar de forma útil.
 
-<p align="center">
-  <img src="../assets/Chapter-6/hiposim-pdf-demo.png" alt="Resumen PDF generado en la versión demo con una sola línea de texto" width="35%">
-</p>
-<p align="center"><em>Figura. Resumen PDF generado en la versión demo.</em></p>
+  ![Resumen PDF generado en la versión demo con una sola línea de texto](../assets/images/Chapter-6/hiposim-pdf-demo.png)
+*Figura. Resumen PDF generado en la versión demo.*
 
 **Recomendación:** rotular el PDF como demo o deshabilitar el botón con un aviso «Próximamente» mientras se use el
 servicio de prueba. Verificar además el PDF real contra el backend y adjuntar su captura; si trae los supuestos, este
@@ -1813,10 +1794,8 @@ hallazgo se cierra.
 
 **AUDITORÍA DOCUMENTAL DEL INFORME FRENTE AL ENUNCIADO**
 
-<p>
 Además del producto, se contrastó el informe AV2 de HipoSim con la estructura y las indicaciones del enunciado del
 Trabajo Final.
-</p>
 
 | ID | Sección | Hallazgo | Recomendación |
 |---|---|---|---|
@@ -1841,11 +1820,9 @@ Trabajo Final.
 - El envío a inmobiliarias requiere sesión y consentimiento expreso, que viene desmarcado y avisa si falta; el registro de eventos es anónimo y está informado en el pie legal.
 - Ya se corrigieron el redondeo de importes y el resaltado de valores mínimos empatados.
 
-<p align="center">
-  <img src="../assets/Chapter-6/hiposim-formulario.png" alt="Formulario de simulación con el rango válido bajo cada campo" width="30%">
-  <img src="../assets/Chapter-6/hiposim-cronograma.png" alt="Cronograma de pagos de la aplicación con 240 cuotas por método francés" width="30%">
-</p>
-<p align="center"><em>Figura. Formulario de simulación con el rango válido bajo cada campo (izquierda) y cronograma de pagos de la aplicación, 240 cuotas por método francés (derecha).</em></p>
+  ![Formulario de simulación con el rango válido bajo cada campo](../assets/images/Chapter-6/hiposim-formulario.png)
+  ![Cronograma de pagos de la aplicación con 240 cuotas por método francés](../assets/images/Chapter-6/hiposim-cronograma.png)
+*Figura. Formulario de simulación con el rango válido bajo cada campo (izquierda) y cronograma de pagos de la aplicación, 240 cuotas por método francés (derecha).*
 
 **RECOMENDACIONES PRIORIZADAS**
 
@@ -1943,7 +1920,7 @@ Trabajo Final.
 **Severidad:** 4 · **Heurística violada:** Usability: Libertad y control del usuario
 **Problema:** Al recargar el navegador o abrir directamente una ruta interna (`/vehicles` o `/simulations/new`), Vercel responde HTTP 404 («This page doesn't exist»), haciendo perder el contexto al usuario porque el enrutamiento depende del cliente.
 
-![Figura 1. Recarga de /vehicles en producción: la plataforma responde 404 de Vercel.](../assets/Chapter-6/auditoria-iotech/iotech-fig-1.jpg)
+![Figura 1. Recarga de /vehicles en producción: la plataforma responde 404 de Vercel.](../assets/images/Chapter-6/auditoria-iotech/iotech-fig-1.jpg)
 
 **Recomendación:** Agregar en `vercel.json` una regla de reescritura hacia `index.html` y añadir un caso de prueba de sistema que recargue una ruta interna.
 
@@ -1951,7 +1928,7 @@ Trabajo Final.
 **Severidad:** 3 · **Heurística violada:** Usability: Visibilidad del estado del sistema
 **Problema:** Con la API suspendida por inactividad en Render, el catálogo muestra «0 vehículos disponibles» y un indicador de carga durante más de 40 segundos sin mensaje de activación ni botón de reintento.
 
-![Figura 2. Catálogo con indicador de carga permanente y contador «0 vehículos disponibles».](../assets/Chapter-6/auditoria-iotech/iotech-fig-2.jpg)
+![Figura 2. Catálogo con indicador de carga permanente y contador «0 vehículos disponibles».](../assets/images/Chapter-6/auditoria-iotech/iotech-fig-2.jpg)
 
 **Recomendación:** Definir tiempo máximo de espera, mostrar un estado de error con «Reintentar», diferenciar estado vacío de carga y advertir cuando el servicio se está activando.
 
@@ -1959,7 +1936,7 @@ Trabajo Final.
 **Severidad:** 3 · **Heurística violada:** Usability: Diseño estético y minimalista
 **Problema:** En la esquina inferior derecha aparece permanentemente la etiqueta roja «Invalid PrimeUI License», cubriendo contenido en móvil y restando confianza en una plataforma financiera.
 
-![Figura 3. Pantalla de inicio de sesión con el aviso de licencia y los accesos de demostración por rol.](../assets/Chapter-6/auditoria-iotech/iotech-fig-3.jpg)
+![Figura 3. Pantalla de inicio de sesión con el aviso de licencia y los accesos de demostración por rol.](../assets/images/Chapter-6/auditoria-iotech/iotech-fig-3.jpg)
 
 **Recomendación:** Retirar el componente o configurar la licencia correctamente antes del despliegue y verificarlo en el checklist de release.
 
@@ -1972,7 +1949,7 @@ Trabajo Final.
 **Severidad:** 3 · **Heurística violada:** Usability: Coincidencia entre el sistema y el mundo real
 **Problema:** La cabecera muestra «Comprador Pre-aprobado» mientras la tarjeta de Score indica «Sin evaluar · Sin registro» y la capacidad figura «Pendiente», contradiciendo que solo la entidad financiera aprueba créditos.
 
-![Figura 4. Panel del comprador: etiqueta «Comprador Pre-aprobado» junto a «Sin evaluar» y miga de pan «Catálogo General de Vehículos» en la vista de inicio.](../assets/Chapter-6/auditoria-iotech/iotech-fig-4.jpg)
+![Figura 4. Panel del comprador: etiqueta «Comprador Pre-aprobado» junto a «Sin evaluar» y miga de pan «Catálogo General de Vehículos» en la vista de inicio.](../assets/images/Chapter-6/auditoria-iotech/iotech-fig-4.jpg)
 
 **Recomendación:** Mostrar el estado real («Sin pre-evaluación», «Pre-evaluado – Tier A», etc.) y reservar cualquier término de aprobación para decisiones emitidas por la entidad financiera.
 
@@ -1980,7 +1957,7 @@ Trabajo Final.
 **Severidad:** 3 · **Heurística violada:** Usability: Ayuda a los usuarios a reconocer, diagnosticar y recuperarse de errores
 **Problema:** El simulador muestra «Error al obtener el historial de simulaciones.» mientras el panel lateral declara de forma estática «Servicios Conectados: Scoring API & Catálogo Online».
 
-![Figura 5. Simulador: error genérico al cargar el historial mientras el panel declara los servicios conectados.](../assets/Chapter-6/auditoria-iotech/iotech-fig-5.jpg)
+![Figura 5. Simulador: error genérico al cargar el historial mientras el panel declara los servicios conectados.](../assets/images/Chapter-6/auditoria-iotech/iotech-fig-5.jpg)
 
 **Recomendación:** Consultar realmente `/actuator/health` y redactar errores con causa probable y botón de reintento.
 
@@ -2003,7 +1980,7 @@ Trabajo Final.
 **Severidad:** 3 · **Heurística violada:** Inclusive Design: Considera la situación
 **Problema:** En `375 px` de ancho, el menú lateral izquierdo y «Acciones rápidas» a la derecha comprimen y recortan el área principal.
 
-![Figura 6. Panel del comprador en emulación móvil (375 × 812 px).](../assets/Chapter-6/auditoria-iotech/iotech-fig-6.jpg)
+![Figura 6. Panel del comprador en emulación móvil (375 × 812 px).](../assets/images/Chapter-6/auditoria-iotech/iotech-fig-6.jpg)
 
 **Recomendación:** Ocultar menú y panel lateral bajo un botón de menú en pantallas pequeñas y validar entre `360` y `414 px`.
 
@@ -2031,7 +2008,7 @@ Trabajo Final.
 **Severidad:** 2 · **Heurística violada:** Information Architecture: Is it findable?
 **Problema:** La versión auditada mostraba un bloque «Vista previa del producto · próximamente» sin el video demostrativo incrustado.
 
-![Figura 7. Landing Page publicada (vista de escritorio).](../assets/Chapter-6/auditoria-iotech/iotech-fig-7.jpg)
+![Figura 7. Landing Page publicada (vista de escritorio).](../assets/images/Chapter-6/auditoria-iotech/iotech-fig-7.jpg)
 
 **Recomendación:** Incrustar el video About-the-Product en «Cómo funciona» y sustituir textos provisionales por capturas reales de la aplicación.
 
@@ -2049,7 +2026,7 @@ Trabajo Final.
 **Severidad:** 2 · **Heurística violada:** Usability: Consistencia y estándares
 **Problema:** Filtros y tarjetas mostraban «mitsubish», «wolsvagens», marcas duplicadas en el título, sellos de peritaje genéricos y recorte derecho en `~800 px`.
 
-![Figura 8. Catálogo con la API activa: marcas «mitsubish» y «wolsvagens» y tarjetas recortadas a la derecha.](../assets/Chapter-6/auditoria-iotech/iotech-fig-8.jpg)
+![Figura 8. Catálogo con la API activa: marcas «mitsubish» y «wolsvagens» y tarjetas recortadas a la derecha.](../assets/images/Chapter-6/auditoria-iotech/iotech-fig-8.jpg)
 
 **Recomendación:** Normalizar marcas con lista cerrada, condicionar el sello a peritaje registrado y corregir el grid entre `768` y `1024 px`.
 
