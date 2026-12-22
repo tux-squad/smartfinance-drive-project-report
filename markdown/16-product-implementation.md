@@ -179,13 +179,13 @@ Utilizamos 4 espacios para la sangría en lugar de tabulaciones en los archivos 
 <header class="site-header" data-site-header>
     <div class="site-header__inner">
         <a class="site-header__brand" href="#home" data-hover>
-            <img src="./assets/logos/mark-white.png" alt="" class="site-header__mark" />
+            ![](./assets/logos/mark-white.png)
             <span class="site-header__wordmark">SmartFinance<em>Drive</em></span>
         </a>
         <nav class="site-header__nav liquid-glass liquid-glass--deep" data-nav>
-            <a href="#home" class="site-header__link site-header__link--active" data-hover data-nav-link data-i18n="nav.home">Inicio</a>
-            <a href="#producto" class="site-header__link" data-hover data-nav-link data-i18n="nav.how">Cómo funciona</a>
-            <a href="#precios" class="site-header__link" data-hover data-nav-link data-i18n="nav.pricing">Membresías</a>
+            [Inicio](#home)
+            [Cómo funciona](#producto)
+            [Membresías](#precios)
         </nav>
     </div>
 </header>
@@ -212,9 +212,9 @@ Utilizamos 4 espacios para la sangría en lugar de tabulaciones en los archivos 
     <span></span><span></span>
 </button>
 
-<a href="#cta" class="site-header__cta liquid-glass liquid-glass--teal" data-hover data-liquid-glass data-i18n="nav.cta">
+[
     Comenzar
-</a>
+](#cta)
 ```
 
 **CSS3 - Estilos para Landing Page**
@@ -334,9 +334,7 @@ En esta sección se documenta la gestión del tiempo, tareas y recursos mediante
 
 **Sprint 1**
 
-
 **Sprint Planning 1**
-
 
 En este primer hito, el equipo definió como objetivo principal sentar las bases arquitectónicas de la plataforma y desarrollar la interfaz responsiva inicial de la Landing Page promocional para presentar el valor del producto al mercado.
 
@@ -355,7 +353,6 @@ En este primer hito, el equipo definió como objetivo principal sentar las bases
 
 **Aspects Leader Collaboration**
 
-
 Se estableció la matriz **LACX (Leader, Assistant, Collaborator, Executive)** para delegar responsabilidades técnicas específicas sobre los distintos componentes arquitectónicos del sistema y la documentación. Esto asegura la participación activa y estructurada de todo el equipo de ingeniería.
 
 | **Team Member** | **GitHub Username** | **Backend Services** | **Frontend** | **Native Mobile Application** | **Software Documentation & Reporting** |
@@ -367,7 +364,6 @@ Se estableció la matriz **LACX (Leader, Assistant, Collaborator, Executive)** p
 | Jonseck Choque, Oliver | **\@Olizzy-upc** | Collaborator (C) | Collaborator (C) | Collaborator (C) | Collaborator (C) |
 
 **Sprint Backlog 1**
-
 
 | **User Story Id** | **Title** | **Work-Item / Task Id** | **Title / Description** | **Estimation (Hours)** | **Assigned To** | **Status** |
 | :--- | :--- | :--- | :--- | ---: | :--- | :--- |
@@ -389,13 +385,11 @@ Se estableció la matriz **LACX (Leader, Assistant, Collaborator, Executive)** p
 
 **Evidencia del Sprint Backlog 1 en Jira:**
 
-![Sprint Backlog 1](../assets/Chapter-5/Sprint1-jira.png)
+![Sprint Backlog 1](../assets/images/Chapter-5/Sprint1-jira.png)
 
 El tablero de control del Sprint 1 se encuentra disponible de manera pública en el siguiente enlace de Jira: [https://smartdrive-finance.atlassian.net/jira/software/projects/PB/boards/2/backlog](https://smartdrive-finance.atlassian.net/jira/software/projects/PB/boards/2/backlog)
 
-
 **Development Evidence for Sprint Review**
-
 
 La implementación en los repositorios oficiales del proyecto se rigió por el modelo GitFlow y la nomenclatura de Conventional Commits, dejando la siguiente evidencia técnica en las ramas principales de la Landing Page, Backend y aplicación móvil nativa:
 
@@ -414,9 +408,7 @@ La implementación en los repositorios oficiales del proyecto se rigió por el m
 
 **Sprint 2**
 
-
 **Sprint Planning 2**
-
 
 En este primer hito, el equipo definió como objetivo principal sentar las bases arquitectónicas de la plataforma y desarrollar la interfaz responsiva inicial de la Landing Page promocional para presentar el valor del producto al mercado.
 
@@ -435,7 +427,6 @@ En este primer hito, el equipo definió como objetivo principal sentar las bases
 
 **Aspects Leader Collaboration**
 
-
 Se estableció la matriz **LACX (Leader, Assistant, Collaborator, Executive)** para delegar responsabilidades técnicas específicas sobre los distintos componentes arquitectónicos del sistema y la documentación. Esto asegura la participación activa y estructurada de todo el equipo de ingeniería.
 
 | **Team Member** | **GitHub Username** | **Backend Services** | **Frontend** | **Native Mobile Application** | **Software Documentation & Reporting** |
@@ -447,7 +438,6 @@ Se estableció la matriz **LACX (Leader, Assistant, Collaborator, Executive)** p
 | Jonseck Choque, Oliver | **\@Olizzy-upc** | Collaborator (C) | Collaborator (C) | Collaborator (C) | Collaborator (C) |
 
 **Sprint Backlog 2**
-
 
 Durante el Sprint 2, el equipo se enfocó en implementar los módulos de gestión de perfiles, inventario de vehículos, publicación, consulta y eliminación de simulaciones, evaluación de solicitudes de crédito e integraciones externas.
 
@@ -484,13 +474,11 @@ Durante el Sprint 2, el equipo se enfocó en implementar los módulos de gestió
 
 **Evidencia del Sprint Backlog 2 en Jira:**
 
-![Sprint Backlog 2](../assets/Chapter-5/Sprint2-jira.png)
+![Sprint Backlog 2](../assets/images/Chapter-5/Sprint2-jira.png)
 
 El tablero de control del Sprint 2 se encuentra disponible de manera pública en el siguiente enlace de Jira: [https://smartdrive-finance.atlassian.net/jira/software/projects/PB/boards/2/backlog](https://smartdrive-finance.atlassian.net/jira/software/projects/PB/boards/2/backlog)
 
-
 **Development Evidence for Sprint Review**
-
 
 | Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -523,38 +511,33 @@ A continuación, se presentan las capturas de pantalla del producto real en func
 
 **1. Home / Hero Section**
 
-
 La pantalla inicial presenta la propuesta de valor principal **"Tu próximo auto está más cerca"**, junto con botones de llamado a la acción claros (**"Explorar vehículos"** y **"Soy concesionaria"**) y una barra de navegación superior (*Sticky Navbar*) que incluye un selector de idioma.
 
-![Landing Page 1](../assets/Chapter-5/LandingPage-1.png)
+![Landing Page 1](../assets/images/Chapter-5/LandingPage-1.png)
 
 **2. Sección del Problema (Acordeón Interactivo)**
 
-
 Se implementó un componente de acordeón interactivo en JavaScript que desglosa las fricciones del proceso actual de búsqueda y comercialización de vehículos, permitiendo al usuario desplegar preguntas como **"Qué problema existe"** o **"Cuándo ocurre"**.
 
-![Landing Page 2](../assets/Chapter-5/LandingPage-2.png)
+![Landing Page 2](../assets/images/Chapter-5/LandingPage-2.png)
 
 **3. Perfiles y Segmentos Objetivo**
 
-
 Se implementó un carrusel interactivo estructurado con botones de navegación que detalla los tres perfiles de la plataforma. En la imagen se aprecia la vista enfocada en la oferta B2B para **"Concesionarias de autos usados"**, detallando sus puntos de dolor y necesidades.
 
-![Landing Page 3](../assets/Chapter-5/LandingPage-3.png)
+![Landing Page 3](../assets/images/Chapter-5/LandingPage-3.png)
 
 **4. Membresías B2B (Pricing)**
 
-
 Se desarrolló una grilla de planes estructurada con **CSS Grid** y convención **BEM**. Esta sección muestra claramente el modelo de negocio para las concesionarias, resaltando visualmente en el centro la tarjeta del **"Panel de gestión B2B"**, aplicable a ambos planes de venta (**Nueva** y **Usada**).
 
-![Landing Page 4](../assets/Chapter-5/LandingPage-4.png)
+![Landing Page 4](../assets/images/Chapter-5/LandingPage-4.png)
 
 **5. Equipo (Team Slider)**
 
-
 Se presenta a los miembros del equipo *tux-squad*. Se implementó un slider horizontal arrastrable (*draggable*) con JavaScript que permite visualizar las fotografías, nombres, códigos universitarios y roles de los estudiantes de Ingeniería de Software involucrados en el desarrollo.
 
-![Landing Page 5](../assets/Chapter-5/LandingPage-5.png)
+![Landing Page 5](../assets/images/Chapter-5/LandingPage-5.png)
 
 **URL de Despliegue en Producción**
 
@@ -575,15 +558,15 @@ La aplicación concentra las funcionalidades orientadas a los cuatro roles del e
 
 **Log In View**
 
-![FrontEnd_1](../assets/Chapter-5/FrontEnd-1.png)
+![FrontEnd_1](../assets/images/Chapter-5/FrontEnd-1.png)
 
 **Account creation view**
 
-![FrontEnd_2](../assets/Chapter-5/FrontEnd-2.png)
+![FrontEnd_2](../assets/images/Chapter-5/FrontEnd-2.png)
 
 **Catalogue view**
 
-![FrontEnd_3](../assets/Chapter-5/FrontEnd-3.png)
+![FrontEnd_3](../assets/images/Chapter-5/FrontEnd-3.png)
 
 ### 5.2.4. Acuerdo de Servicio - SaaS
 
@@ -612,10 +595,10 @@ La aplicación móvil fue desarrollada como una solución nativa para Android, p
 
 **Evidencia visual de la aplicación móvil**
 
-![Mobile App 1](../assets/Chapter-5/mobile1.jpeg)
-![Mobile App 1](../assets/Chapter-5/mobile2.jpeg)
-![Mobile App 1](../assets/Chapter-5/mobile3.jpeg)
-![Mobile App 1](../assets/Chapter-5/mobile4.jpeg)
+![Mobile App 1](../assets/images/Chapter-5/mobile1.jpeg)
+![Mobile App 1](../assets/images/Chapter-5/mobile2.jpeg)
+![Mobile App 1](../assets/images/Chapter-5/mobile3.jpeg)
+![Mobile App 1](../assets/images/Chapter-5/mobile4.jpeg)
 
 ### 5.2.6. Implemented RESTful API and/or Serverless Backend Evidence
 
@@ -630,41 +613,41 @@ El backend de SmartFinance Drive está desarrollado utilizando el framework Spri
 
 Aquí se presenta el backend del proyecto completamente desplegado y documentado siguiendo el estándar de especificación OpenAPI (v3) a través de la interfaz gráfica de Swagger UI. Esta herramienta permite visualizar, comprender y probar de forma interactiva todos los endpoints de la API RESTful directamente desde el navegador web.
 
-![Swager 1](../assets/Chapter-5/Swager-1.png)
+![Swager 1](../assets/images/Chapter-5/Swager-1.png)
 
-![Swager 2](../assets/Chapter-5/Swager-2.png)
+![Swager 2](../assets/images/Chapter-5/Swager-2.png)
 
-![Swager 3](../assets/Chapter-5/Swager-3.png)
+![Swager 3](../assets/images/Chapter-5/Swager-3.png)
 
-![Swager 4](../assets/Chapter-5/Swager-4.png)
+![Swager 4](../assets/images/Chapter-5/Swager-4.png)
 
-![Swager 5](../assets/Chapter-5/Swager-5.png)
+![Swager 5](../assets/images/Chapter-5/Swager-5.png)
 
-![Swager 6](../assets/Chapter-5/Swager-6.png)
+![Swager 6](../assets/images/Chapter-5/Swager-6.png)
 
-![Swager 7](../assets/Chapter-5/Swager-7.png)
+![Swager 7](../assets/images/Chapter-5/Swager-7.png)
 
-![Swager 8](../assets/Chapter-5/Swager-8.png)
+![Swager 8](../assets/images/Chapter-5/Swager-8.png)
 
-![Swager 9](../assets/Chapter-5/Swager-9.png)
+![Swager 9](../assets/images/Chapter-5/Swager-9.png)
 
 ### 5.2.8. Team Collaboration Insights
 
 * **Landing Page**
 
-![Team Collaboration Insights 1 - Landing](../assets/Chapter-5/TeamCollaborationInsightsLanding-1.png)
+![Team Collaboration Insights 1 - Landing](../assets/images/Chapter-5/TeamCollaborationInsightsLanding-1.png)
 
 * **Backend**
 
-![Team Collaboration Insights 1 - Backend](../assets/Chapter-5/TeamCollaborationInsightsBackend-1.png)
+![Team Collaboration Insights 1 - Backend](../assets/images/Chapter-5/TeamCollaborationInsightsBackend-1.png)
 
-![Team Collaboration Insights 2 - Backend](../assets/Chapter-5/TeamCollaborationInsightsBackend-2.png)
+![Team Collaboration Insights 2 - Backend](../assets/images/Chapter-5/TeamCollaborationInsightsBackend-2.png)
 
 * **Frontend**
 
-![Team Collaboration Insights 1 - Frontend](../assets/Chapter-5/TeamCollaborationInsightsFrontend-1.png)
+![Team Collaboration Insights 1 - Frontend](../assets/images/Chapter-5/TeamCollaborationInsightsFrontend-1.png)
 
-![Team Collaboration Insights 2 - Frontend](../assets/Chapter-5/TeamCollaborationInsightsFrontend-2.png)
+![Team Collaboration Insights 2 - Frontend](../assets/images/Chapter-5/TeamCollaborationInsightsFrontend-2.png)
 
 ## 5.3. Video About-the-Product
 
@@ -674,4 +657,4 @@ El equipo **tux-squad** produjo el video demostrativo **About-the-Product** de *
 * **Enlace en Microsoft Stream / OneDrive:** [Ver video en OneDrive / Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20231b120_upc_edu_pe/IQCiIrxiigojTL50is6BsCv0AVvRZbQKkRdem_S82pVe6_Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=5SwUta)
 * **Enlace en YouTube:** [https://youtu.be/W6z82nCCfKE](https://youtu.be/W6z82nCCfKE)
 
-![Video About-the-Product](../assets/Chapter-6/abouttheproduct.png)
+![Video About-the-Product](../assets/images/Chapter-6/abouttheproduct.png)
